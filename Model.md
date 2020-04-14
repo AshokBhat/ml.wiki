@@ -2,7 +2,7 @@
 * The representation of what a [[machine learning]] system has learned from the [[training]] data
 
 ## FAQ
-- **What is a model?**?
+- **What is a model?**
   - An artifact created by the [[training]] process
 - **What does it consist of?**
   - Graph
