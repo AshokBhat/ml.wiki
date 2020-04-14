@@ -1,5 +1,12 @@
-model
-The representation of what a machine learning system has learned from the training data. Within TensorFlow, model is an overloaded term, which can have either of the following two related meanings:
+## Description
+* The representation of what a [[machine learning]] system has learned from the [[training]] data
 
-The TensorFlow graph that expresses the structure of how a prediction will be computed.
-The particular weights and biases of that TensorFlow graph, which are determined by training.
+## FAQ
+- **What is a model?**?
+  - An artifact created by the [[training]] process
+- **What does it consist of?**
+  - Graph
+  - Weights and Biases within the graph
+## See also
+* [[Inference]] | [[Training]]
+
