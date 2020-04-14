@@ -1,1 +1,5 @@
-Welcome to the ml wiki!
+Machine learning
+
+* [[Training]] | [[Inference]]
+* [[Supervised Learning]] | [[Classification]] | [[Regression]] 
+* [[Unsupervised Learning]] | [[Clustering]] 
