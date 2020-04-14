@@ -6,6 +6,7 @@
 ## FAQ
 - **What are the different types of Supervised Learning**?
   - [[Classification]] and [[Regression]]
-
+- **Is the input data labeled?**
+  - Yes
 ## See also
-* 
+* [[Unsupervised Learning]] 
