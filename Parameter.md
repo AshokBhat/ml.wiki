@@ -3,7 +3,12 @@
 * For example, [[weights]] are parameters whose values the machine learning system gradually learns through successive [[training]] iterations
 
 ## FAQ
-
+- **What is a parameter?**
+  - Model's variable that is learnt during [[training]]
+- **Who decides the value of a parameter?**
+  - Learnt automatically during the [[training]] process
+- **Example parameters?**
+  - [[Weight]]
 
 ## See also
 * [[Hyperparameter]]
