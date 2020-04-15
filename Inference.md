@@ -1,5 +1,5 @@
 ## Description
-* Process of making predictions by applying the trained [[model]] to [[unlabeled examples]]
+* Process of making predictions by applying the trained [[model]] to [[unlabeled example]]s
 
 ## FAQ
 - **What is the inference?**?
