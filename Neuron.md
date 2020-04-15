@@ -5,7 +5,7 @@
 * Output is either sent to other neurons for further processing or it is the final output.
 
 ## FAQ
-- **What does a nueron do**?
+- **What does a neuron do**?
   - Processes the input and generates an output
 ## See also
 * [[Neural Network]] 
