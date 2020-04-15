@@ -1,8 +1,11 @@
-## About
 ## Description
-* TBD
+* An input variable used in making predictions
 ## FAQ
-- **Q1**?
-  - A1
+- **Who decides on the features**?
+  - Trainer
+- **What does the [[training]] process do to the feature**?
+  - Decides the ideal [[weight]] for the feature. Lower the weight, lower the contribution.
+
 ## See also
-* [[Template]] 
+* [[Inference]] 
+
