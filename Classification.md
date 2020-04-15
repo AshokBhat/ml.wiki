@@ -1,5 +1,6 @@
 ## Description
-* A type of machine learning model for distinguishing among two or more discrete classes
+* [[Machine learning]] [[model]] for distinguishing among two or more discrete classes
+* A type of [[Supervised learning]]
 ## FAQ
 - **What is a classification model**?
   - The model used to predict amongst two or more discrete classes
