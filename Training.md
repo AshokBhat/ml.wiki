@@ -2,7 +2,11 @@
 * The process of determining the ideal [[parameter]]s comprising a [[model]]
 
 ## FAQ
-- **TBD**
-  - ...
+- **What is training**?
+  - Process of determining the ideal model parameters.
+- **What are different kinds of training methods**?
+  - [[Supervised Learning]], [[Unsupervised Learning]]
+
 ## See also
 * [[Inference]] 
+* [[Supervised Learning]] | [[Unsupervised Learning]]
