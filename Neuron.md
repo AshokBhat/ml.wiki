@@ -9,3 +9,4 @@
   - Processes the input and generates an output
 ## See also
 * [[Neural Network]] 
+* [[Weight]] | [[Bias]] | [[Activation function]]
