@@ -6,7 +6,10 @@
   - Process of determining the ideal parameters comprising a model
 - **What are different kinds of training methods**?
   - Supervised Learning, Unsupervised Learning,...
-
+- **How does it relate to inference**?
+  - Inference uses the model and its parameters to make predictions
+- **Which is computationally intensive**?
+  - Training is far more computationally intensive than inference.
 ## See also
 * [[Inference]] 
 * [[Supervised Learning]] | [[Unsupervised Learning]]
