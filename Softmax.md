@@ -1,8 +1,18 @@
-## About
+![Softmax Layer](https://developers.google.com/machine-learning/crash-course/images/SoftmaxLayer.svg)
 ## Description
-* TBD
+* An [[activation function]]
+* Turns numbers aka [[logit]]s into probabilities that sum to one
+* Output is a vector that represents the probability distributions of a list of potential outcomes.
+
+## Usage  
+* Deep learning classification
+
 ## FAQ
-- **Q1**?
-  - A1
+- **What is SoftMax**?
+  - An activation function
+- **What does it do**?
+  - Turns input [[logits]] into probabilities that sum to one
+- **What does the output represent**?
+  - A vector that represents probability distributions of a list of potential outcomes.
 ## See also
-* [[Template]] 
+* [[Activation function]] | [[ReLU]]
