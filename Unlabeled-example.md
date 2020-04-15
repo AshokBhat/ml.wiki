@@ -1,7 +1,13 @@
 ## Description
-* TBD
+* An [[example]] that contains [[feature]]s but no [[label]]
+* Unlabeled examples are the input to [[inference]]
+* In semi-supervised and unsupervised learning, unlabeled examples are used during [[training]].
+
 ## FAQ
-- **Q1**?
-  - A1
+- **What does unlabeled example contain**?
+  - Only feature. No label.
+- **Where is it used**?
+  - Inference's input is an unlabeled example
+
 ## See also
-* [[Template]] 
+* [[inference]] 
