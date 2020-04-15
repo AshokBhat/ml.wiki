@@ -10,4 +10,4 @@
   - Inference's input is an unlabeled example
 
 ## See also
-* [[inference]] 
+* [[Inference]] 
