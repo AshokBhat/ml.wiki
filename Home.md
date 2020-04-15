@@ -6,7 +6,7 @@
 * [[Inference]]
 
 Terms
-* [[Dataset]] | [[Label]] | [[Example]] | [[Labeled example]] | [[Unlabeled example]]
+* [[Model]] | [[Parameter]] | [[Feature]] | [[Label]]
+* [[Dataset]] | [[Example]] | [[Labeled example]] | [[Unlabeled example]]
 * [[Neural network]] : [[Neuron]] | [[Weight]] | [[Bias]] | [[Layer]] 
-* [[Model]] [[Parameter]] 
 * [[Hyperparameter]] : [[Learning rate]]
