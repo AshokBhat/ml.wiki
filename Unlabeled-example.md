@@ -4,7 +4,7 @@
 * In semi-supervised and unsupervised learning, unlabeled examples are used during [[training]].
 
 ## FAQ
-- **What does unlabeled example contain**?
+- **What does an unlabeled example contain**?
   - Only feature. No label.
 - **Where is it used**?
   - Inference's input is an unlabeled example
