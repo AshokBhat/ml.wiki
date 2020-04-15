@@ -3,7 +3,7 @@
 
 ## FAQ
 - **What is the inference?**?
-  - Process of making predictions
+  - Process of making [[prediction]]s
 - **How?**
   - Running the trained [[model]] on the input to produce an output
 - **Is the input labeled?**
