@@ -6,7 +6,7 @@
   - An artifact created by the [[training]] process
 - **What does it consist of?**
   - Graph
-  - Weights and Biases within the graph
+  - [[Weight]]s and [[Bias]]es within the graph
 ## See also
 * [[Inference]] | [[Training]]
 
