@@ -10,4 +10,4 @@
 - **Who decides the learning parameter**?
   - It is a [[hyperparameter]] decided by the trainer 
 ## See also
-* [[HyperParameter]] 
+* [[Hyperparameter]] 
