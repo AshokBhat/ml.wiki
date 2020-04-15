@@ -8,6 +8,6 @@
 - **What happens during gradient descent**?
   - During each iteration, the training algorithm multiplies _gradient_ by the _learning rate_ producing [[gradient step]]
 - **Who decides the learning parameter**?
-  - It is a hyperparameter decided by the trainer 
+  - It is a [[hyperparameter]] decided by the trainer 
 ## See also
 * [[HyperParameter]] 
