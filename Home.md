@@ -1,4 +1,4 @@
-Machine learning
+[[Machine learning]]
 
 * [[Training]] | [[Inference]]
 * [[Supervised Learning]] | [[Classification]] | [[Regression]] 
