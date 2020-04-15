@@ -4,4 +4,4 @@
 - **What does a neural network consist of**?
   - Layers of [[nueron]]s
 ## See also
-* [[Nueron]] 
+* [[Neuron]] 
