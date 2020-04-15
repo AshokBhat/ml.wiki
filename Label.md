@@ -10,7 +10,7 @@
 - **What is a label**?
   - In supervised learning, it is the answer/result portion of an example.
 - **Example labels**?
-  - House price, in the case of housing dataset
+  - House price in the case of housing dataset
   - Spam/Not-Spam in the case of spam detection dataset
 ## See also
 * [[Feature]] 
