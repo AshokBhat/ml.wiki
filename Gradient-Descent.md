@@ -4,7 +4,10 @@
 * Used in Machine learning to update the parameters of our model
 
 ## FAQ
-- **Q1**?
-  - A1
+- **What is the algorithm**?
+  - To minimize a function
+  - Iterative 
+- **How is it used in machine learning**?
+  - During [[training]] to update the [[parameter]]s of the [[model]]
 ## See also
 * [[Template]] 
