@@ -1,6 +1,5 @@
-## About
 ## Description
-* TBD
+* [[Activation function]]
 ## FAQ
 - **Q1**?
   - A1
