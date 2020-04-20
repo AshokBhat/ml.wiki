@@ -7,6 +7,9 @@
   - Yes, they are non-linear functions
 - **What are common activation functions**?
   - [[Sigmoid]], [[ReLU]] and [[Softmax]]
+
+## Example activation functions
+![](https://res.cloudinary.com/dyd911kmh/image/upload/f_auto,q_auto:best/v1547672259/4_jouacz.png)
 ## See also
 * [[Neuron]] | [[Neural network]]
 * [[Activation function]] : [[ReLU]] | [[Softmax]] | [[Sigmoid]] | [[Tanh]]
