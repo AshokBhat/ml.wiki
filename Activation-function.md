@@ -9,3 +9,4 @@
   - [[Sigmoid]], [[ReLU]] and [[Softmax]]
 ## See also
 * [[Neuron]] | [[Neural network]]
+* [[Activation function]] | [[ReLU]] | [[Softmax]] | [[Sigmoid]] | [[tanh]]
