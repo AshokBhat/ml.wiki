@@ -6,7 +6,8 @@
 - **What is a parameter?**
   - [[Model]]'s variable that is learned during [[training]]
 - **Who decides the value of a parameter?**
-  - Learned automatically during the [[training]] process
+  - Learned automatically
+  - During the [[training]] process
 - **Example parameters?**
   - [[Weight]]
 
