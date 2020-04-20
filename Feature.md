@@ -4,7 +4,7 @@
 ## FAQ
 - **What is a feature**?
   - Chosen properties of the input used to make a prediction
-  - e.g. Age and Sex of a boy when predicting his height
+  - e.g. The `age` and `sex` of a boy when predicting his height
 - **Who decides on the features**?
   - Trainer chooses which features to use
 - **What does the [[training]] process do to the feature**?
