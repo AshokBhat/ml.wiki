@@ -6,7 +6,7 @@
 ## Illustration
 ![](https://course.elementsofai.com/static/4_1-mnist-9fe2c1b5d633ca5e9d592a0e0b8262d4.svg)
 
-In this example, each image of a letter is an [[example]], the corresponding letter is a [[label]] and the entire set of images and letters is the [[dataset]]
+Here, each image of a letter is an [[example]], the corresponding letter is a [[label]] and the entire set of images and letters is the [[dataset]]
 
 ## See also
 * [[Example]] 
