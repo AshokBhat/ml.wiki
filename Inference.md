@@ -5,7 +5,7 @@
 - **What is the inference?**?
   - Making [[prediction]]s
 - **How?**
-  - Running a trained [[model]] to predict
+  - Running a [[trained|training]] [[model]] to predict
 - **Is the input labeled?**
   - No
 ## See also
