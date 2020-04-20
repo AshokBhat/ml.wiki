@@ -1,4 +1,4 @@
-## About
+![](https://akashsethi24.files.wordpress.com/2017/09/perceptron.png)
 ## Description
 * TBD
 ## FAQ
