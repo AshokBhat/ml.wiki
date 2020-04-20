@@ -1,9 +1,10 @@
 [[Machine learning]]
 
-* [[Training]] 
+* [[Training]] | [[Inference]]
 * [[Supervised Learning]] : [[Classification]] | [[Regression]] 
 * [[Unsupervised Learning]] : [[Clustering]] 
-* [[Inference]]
+* [[Federated learning]]
+
 
 Terms
 * [[Model]] | [[Parameter]]
