@@ -5,6 +5,6 @@
 ## FAQ
 - **What does an example contain**?
   - One or more [[features|feature]]
-  - Can also contain a [[label]]
+  - Possibly [[label]]
 ## See also
 * [[Labeled example]] | [[Unlabeled example]] 
