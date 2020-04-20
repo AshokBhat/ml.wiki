@@ -1,4 +1,4 @@
-![](https://akashsethi24.files.wordpress.com/2017/09/perceptron.png)
+![](https://pathmind.com/images/wiki/perceptron_node.png)
 ## Description
 * TBD
 ## FAQ
