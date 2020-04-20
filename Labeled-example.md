@@ -3,8 +3,8 @@
 * In [[supervised learning]], [[model]]s learn from labeled examples.
 ## FAQ
 - **What does a labeled example contain**?
-  - Features and a label
+  - [[Feature]]s and a [[label]]
 - **When is it used**?
-  - During supervised training
+  - During [[supervised training]]
 ## See also
 * [[Example]] | [[Unlabeled example]]
