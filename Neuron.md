@@ -9,7 +9,8 @@
   - Processes the input (one or more values) and generates an output
 - **How does a neuron generate output**?
   - Applies an [[activation function]] to a weighted sum of input values
-## Human neuron vs Artificial neuron
+
+### Human neuron vs Artificial neuron
 ![](https://cdn-images-1.medium.com/freeze/max/1000/1*mzWqY5snL5pYrKo7r5-HZg.png)
 
 ## See also
