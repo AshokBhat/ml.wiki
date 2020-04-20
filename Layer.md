@@ -1,3 +1,4 @@
+![](https://i.imgur.com/McMOhuQ.png)
 ## Description
 * A set of [[neuron]]s in a [[neural network]] that process a set of input [[feature]]s, or the output of those neurons.
 ## FAQ
