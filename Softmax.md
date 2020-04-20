@@ -11,7 +11,7 @@
 - **What is SoftMax**?
   - An activation function
 - **What does it do**?
-  - Turns input [[logits]] into probabilities that sum to one
+  - Turns input [[logit]]s into probabilities that sum to one
 - **What does the output represent**?
   - A vector that represents probability distributions of a list of potential outcomes.
 ## See also
