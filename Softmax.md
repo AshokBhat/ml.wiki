@@ -15,4 +15,4 @@
 - **What does the output represent**?
   - A vector that represents probability distributions of a list of potential outcomes.
 ## See also
-* [[Activation function]] | [[ReLU]] | [[Softmax]] | [[Sigmoid]] | [[tanh]]
+* [[Activation function]] : [[ReLU]] | [[Softmax]] | [[Sigmoid]] | [[Tanh]]
