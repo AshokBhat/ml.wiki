@@ -8,5 +8,5 @@
 Terms
 * [[Model]] | [[Parameter]]
 * [[Dataset]] | [[Feature]] | [[Label]] | [[Example]] | [[Labeled example]] | [[Unlabeled example]]
-* [[Neural network]] : [[Neuron]] | [[Weight]] | [[Bias]] | [[Layer]] 
+* [[Neural network]] : [[Neuron]] | [[Weight]] | [[Bias]] | [[Activation function]] | [[Layer]] 
 * [[Hyperparameter]] : [[Learning rate]]
