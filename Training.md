@@ -3,7 +3,7 @@
 
 ## FAQ
 - **What is training**?
-  - Process of determining the ideal [[parameter]]s comprising a [[model]]
+  - Process of determining [[model]]'s ideal [[parameter]]
 - **What are different kinds of training methods**?
   - Supervised Learning, Unsupervised Learning,...
 - **How does it relate to inference**?
