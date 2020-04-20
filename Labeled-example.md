@@ -5,6 +5,6 @@
 - **What does a labeled example contain**?
   - [[Feature]]s and a [[label]]
 - **When is it used**?
-  - During [[supervised training]]
+  - During [[supervised learning]]
 ## See also
 * [[Example]] | [[Unlabeled example]]
