@@ -8,6 +8,6 @@
   - Builds a [[predictive|prediction]] [[model]] 
   - From input data.
 - **What is machine learning, as a field stand for**?
-  - Refers to study of Machine learning programs or systems.
+  - Study of Machine learning programs or systems.
 ## See also
 * [[Training]] | [[Inference]]
