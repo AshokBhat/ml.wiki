@@ -2,7 +2,7 @@
 * An optimization algorithm 
 * Used to minimize some function 
 * by iteratively moving in the direction of steepest descent 
-* descent defined by the negative of the gradient
+* Descent defined by the negative of the gradient
 
 ### Usage
 * To update the parameters of the model
@@ -14,4 +14,4 @@
 - **How is it used in machine learning**?
   - During [[training]] to update the [[parameter]]s of the [[model]]
 ## See also
-* [[Template]] 
+* [[Learning rate]] 
