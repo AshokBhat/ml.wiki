@@ -4,7 +4,9 @@
 * Machine learning also refers to the field of study concerned with these programs or systems.
 ## FAQ
 - **What is machine learning**?
-  - A program/system that builds a [[predictive|prediction]] [[model]] from input data.
+  - A program or a system 
+  - Builds a [[predictive|prediction]] [[model]] 
+  - From input data.
 - **What is machine learning, as a field stand for**?
   - Refers to study of Machine learning programs or systems.
 ## See also
