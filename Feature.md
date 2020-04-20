@@ -8,7 +8,7 @@
 - **Who decides on the features**?
   - Trainer chooses which features to use
 - **What does the [[training]] process do to the feature**?
-  - Decides the ideal [[weight]] for the feature. 
+  - Decides the ideal [[weight]] for the feature that produces the best prediction
   - Weight decides how much an input feature impacts the prediction
 
 ## See also
