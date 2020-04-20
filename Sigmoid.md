@@ -1,8 +1,7 @@
-## About
 ## Description
 * TBD
 ## FAQ
 - **Q1**?
   - A1
 ## See also
-* [[Template]] 
+* [[Activation function]] : [[ReLU]] | [[Softmax]] | [[Sigmoid]] | [[Tanh]]
