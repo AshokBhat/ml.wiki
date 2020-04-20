@@ -4,7 +4,8 @@
 
 ## FAQ
 - **What is a parameter?**
-  - [[Model]]'s variable that is learned during [[training]]
+  - [[Model]]'s variable
+  - That is learned during [[training]]
 - **Who decides the value of a parameter?**
   - Learned automatically
   - During the [[training]] process
