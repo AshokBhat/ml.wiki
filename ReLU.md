@@ -4,7 +4,7 @@
 * `ReLU(x) = max(0, x)`
 ## FAQ
 - **Is ReLU linear**?
-  - No. It is non-linear.
+  - Non-linear.
 - **What are the advantages of ReLU**?
   - Avoids and fixes the vanishing gradient problem.
   - Less computationally expensive
