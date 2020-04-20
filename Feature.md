@@ -3,7 +3,7 @@
 
 ## FAQ
 - **What is a feature**?
-  - Properties of the problem using which predictions are being made
+  - Chosen properties of the problem used to make a prediction
   - e.g. Age and Sex of a boy when predicting his height
 - **Who decides on the features**?
   - Trainer chooses which features to use
