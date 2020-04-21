@@ -7,8 +7,11 @@
 * Statistical data analysis
 
 ## FAQ
-- **Q1?**
-  - Answer
+- **What is clustering?**
+  - Grouping data based on how similar they are
+  - Unsupervised, no need for labeled input
+- **Most common method?**
+  - K-means clustering
 
 ## See also
 * [[Unsupervised learning]]
