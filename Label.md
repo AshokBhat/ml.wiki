@@ -1,6 +1,6 @@
 ## Description
-* In [[supervised learning]], the "answer" or "result" portion of an [[example]]. 
-* Each [[example]] in a labeled [[dataset]] consists of one or more [[feature]]s and a [[label]]. 
+* The "answer" or "result" portion of an [[example]] in the case of [[supervised learning]]
+* Each [[example]] in a labeled [[dataset]] consists of one or more [[feature]]s and a [[label]]
 
 ## Examples
 |Example|Feature|Label|
