@@ -12,5 +12,9 @@
 - **Example labels**?
   - House price in the case of housing dataset
   - Spam/Not-Spam in the case of spam detection dataset
+
+## Illustration
+![](http://jalammar.github.io/images/spam-labeled-dataset.png)
+
 ## See also
 * [[Feature]] 
