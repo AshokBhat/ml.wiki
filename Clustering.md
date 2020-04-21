@@ -1,3 +1,4 @@
+![](https://d2h0cx97tjks2p.cloudfront.net/blogs/wp-content/uploads/sites/2/2019/08/introduction-to-clustering.png)
 ## Description
 * A [[unsupervised learning]] technique 
 * Involves the grouping of data points
