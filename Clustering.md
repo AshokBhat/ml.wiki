@@ -6,6 +6,8 @@
 * Statistical data analysis
 
 ## FAQ
-  * 
+- **Q1?**
+  - Answer
+
 ## See also
 * [[Unsupervised learning]]
