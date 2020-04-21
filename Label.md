@@ -3,7 +3,7 @@
 * Each [[example]] in a labeled [[dataset]] consists of one or more [[feature]]s and a [[label]]
 
 ## Examples
-|Example|Feature|Label|
+|Dataset|Feature|Label|
 |-|-|-|
 |Housing|#Bedrooms, #Bathrooms, Age of the house| House price|
 |Spam detection|Subject line, sender, message| Spam or not |
