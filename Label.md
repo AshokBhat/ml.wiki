@@ -4,6 +4,7 @@
 
 ## Examples
 |Example|Feature|Label|
+|-|-|-|
 |Housing|#Bedrooms, #Bathrooms, Age of the house| House price|
 |Spam detection|Subject line, sender, message| Spam or not |
 
