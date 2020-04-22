@@ -1,4 +1,4 @@
-![](https://storage.ning.com/topology/rest/1.0/file/get/402014296?profile=original)
+![](https://miro.medium.com/max/1280/1*mi-10dMgdMLQbIHkrG6-jQ.png)
 ## Description
 * TBD
 ## FAQ
