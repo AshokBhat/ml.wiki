@@ -10,7 +10,7 @@
 * [[Model]] | [[Parameter]] | [[Prediction]]
 * [[Dataset]] | [[Feature]] | [[Label]] | [[Example]] | [[Labeled example]] | [[Unlabeled example]]
 * [[Neural network]] : [[Neuron]] | [[Perceptron]] | [[Weight]] | [[Bias]] | [[Activation function]] | [[Layer]] | [[Depth]] 
-* [[Batch]] | [[Iteration]]
+* [[Batch]] | [[Iteration]] | [[Loss]] | [[Loss function]] | [[Backpropogation]] | [[Forward pass]]
 * [[Hyperparameter]] : [[Learning rate]] | [[Epoch]]
 * Networks: [[Convolutional Neural Network]] | [[Recurrent Neural Network]]
 * Data formats : [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
