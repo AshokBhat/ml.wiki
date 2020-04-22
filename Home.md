@@ -4,7 +4,7 @@
 * [[Supervised Learning]] : [[Classification]] | [[Regression]] 
 * [[Unsupervised Learning]] : [[Clustering]] 
 * [[Federated learning]]
-
+* [[Image classification]] | [[Object detection]]
 
 ### Terms
 * [[Model]] | [[Parameter]] | [[Prediction]]
