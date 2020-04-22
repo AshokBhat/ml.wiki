@@ -1,0 +1,20 @@
+## About
+* A [[convolutional neural network]]
+* Trained on more than a million images from the [[ImageNet]] database
+* Achieved a top-5 error rate of 3.57% in 2015 which beats human-level performance on [[ImageNet]] dataset
+
+### Characterstics
+* Depth - 50 layers
+* Input size - 224-by-224
+* Can classify images into 1000 object categories, such as a keyboard, mouse, pencil, and many animals
+
+### Accuracy
+* [[Top-1 Accuracy]]: 75.8%
+* [[Top-5 Accuracy]]: 92.9%
+
+### Performance
+* [[ResNet-50 Performance]]
+
+## See also
+* [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] 
+* [[MobileNets]] | [[DenseNet]] | [[ResNeXt]]
