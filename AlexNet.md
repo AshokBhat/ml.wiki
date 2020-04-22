@@ -4,9 +4,9 @@
 
 ### Significance
 Showed that
-* Depth of the model was essential for its high performance
+* [[Depth]] of the [[model]] was essential for its high performance
 * Computationally expensive
-* Feasible due to the utilization of graphics processing units (GPUs) during training
+* Feasible due to the utilization of GPUs during [[training]]
 
 ### Accuracy
 * [[Top-1 Accuracy]]: 57.0%
