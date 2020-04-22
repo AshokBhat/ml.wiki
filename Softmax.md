@@ -1,4 +1,4 @@
-![Softmax Layer](https://developers.google.com/machine-learning/crash-course/images/SoftmaxLayer.svg)
+![Softmax Layer](https://miro.medium.com/max/480/1*ZDUtzdAuMrRUnnnhpl1BCg.png)
 ## Description
 * An [[activation function]]
 * Turns [[logit]]s into probabilities that sum to one
