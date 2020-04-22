@@ -2,7 +2,7 @@
 * An optimization algorithm 
 * Used to minimize some function 
 * by iteratively moving in the direction of steepest descent 
-* Descent defined by the negative of the gradient
+* Descent defined by the negative of the [[gradient]]
 
 ### Usage
 * To update the parameters of the model
