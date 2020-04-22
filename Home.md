@@ -29,6 +29,6 @@
 
 ## Companies
 * [[Google]] | [[Facebook]] | [[Microsoft]] | [[Amazon]]
-* [[Arm]] | [[AMD]] | [[Intel]]
+* [[Arm]] | [[AMD]] | [[Intel]] | [[Nvidia]]
 * [[Habana Labs]] | [[Groq]] | [[Graphcore]]
 
