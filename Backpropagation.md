@@ -1,5 +1,5 @@
 ## About
-* Primary algorithm for performing [[gradient descent]] on [[neural networks]]. 
+* Primary algorithm for performing [[gradient descent]] on [[neural network]]s. 
 * First, the output values of each node are calculated (and cached) in a [[forward pass]]. 
 * Then, the [[partial derivative]] of the error with respect to each [[parameter]] is calculated in a [[backward pass]] through the [[graph]].
 ## See also
