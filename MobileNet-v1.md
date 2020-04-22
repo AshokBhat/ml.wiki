@@ -2,7 +2,7 @@
 * Built around smaller, depth-wise-separable convolutions
 * Reduced model complexity and computational burden
 
-vs ResNet-50 v1.5
+### MobileNet v1 vs [[ResNet-50]] v1.5
 * Reduces the [[parameter]]s by 6.1x 
 * Reduces operations by 6.8x
 
