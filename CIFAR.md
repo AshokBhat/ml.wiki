@@ -1,4 +1,4 @@
-![](https://corochann.com/wp-content/uploads/2017/04/cifar10_plot.png)
+![](https://miro.medium.com/max/320/1*syyml8q8s1Yt-iEea5m1Ag.png)
 ## CIFAR
 * Image [[dataset]]s
 * Colored natural images with 32×32 pixels
