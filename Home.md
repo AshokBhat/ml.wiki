@@ -1,4 +1,4 @@
-[[Machine learning]]
+### [[Machine learning]]
 
 * [[Training]] | [[Inference]] 
 * [[Supervised Learning]] : [[Classification]] | [[Regression]] 
@@ -6,19 +6,12 @@
 * [[Federated learning]]
 
 
-Terms
+### Terms
 * [[Model]] | [[Parameter]] | [[Prediction]]
 * [[Dataset]] | [[Feature]] | [[Label]] | [[Example]] | [[Labeled example]] | [[Unlabeled example]]
 * [[Neural network]] : [[Neuron]] | [[Perceptron]] | [[Weight]] | [[Bias]] | [[Activation function]] | [[Layer]] 
 * [[Hyperparameter]] : [[Learning rate]]
-
-
-## Machine learning
-### Machine Learning Concepts
-* [[Deep Learning]]
-* Types: [[Supervised Learning]] | [[Unsupervised Learning]] | [[Reinforcement learning]]
 * Networks: [[Convolutional Neural Network]] | [[Recurrent Neural Network]]
-* [[Activation function]]: [[ReLU]] | [[SoftMax]] 
 * Data formats : [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
 
 ### ML benchmarks
