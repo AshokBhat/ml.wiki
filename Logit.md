@@ -1,4 +1,4 @@
-![Softmax Layer](https://developers.google.com/machine-learning/crash-course/images/SoftmaxLayer.svg)
+![Softmax Layer](https://miro.medium.com/max/640/1*ZDUtzdAuMrRUnnnhpl1BCg.png)
 ## Description
 * The vector of raw (non-normalized) predictions that a classification model generates, which is ordinarily then passed to a normalization function. 
 * If the model is solving a multi-class classification problem, logits typically become an input to the [[softmax]] function. 
