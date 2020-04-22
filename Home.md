@@ -1,4 +1,4 @@
-[[Machine learning]]
+### [[Machine learning]]
 
 * [[Training]] | [[Inference]] 
 * [[Supervised Learning]] : [[Classification]] | [[Regression]] 
@@ -6,7 +6,7 @@
 * [[Federated learning]]
 
 
-Terms
+### Terms
 * [[Model]] | [[Parameter]] | [[Prediction]]
 * [[Dataset]] | [[Feature]] | [[Label]] | [[Example]] | [[Labeled example]] | [[Unlabeled example]]
 * [[Neural network]] : [[Neuron]] | [[Perceptron]] | [[Weight]] | [[Bias]] | [[Activation function]] | [[Layer]] 
