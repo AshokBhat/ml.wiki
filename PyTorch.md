@@ -1,9 +1,9 @@
 ## About
 * Free and open-source software 
 * Modified [[BSD license]]. 
-* Applications: Computer vision and natural language processing.
+* Applications: Computer vision and [[natural language processing]].
 * Primary developer: [[Facebook]]
-* Interface: [[Python]] interface (polished and primary focus), C++ Frontend
+* Interface: [[Python]] interface (polished and primary focus), [[C++]] Frontend
 
 ## Users 
 * [[Uber]]'s Pyro probabilistic programming language software uses PyTorch as a backend
