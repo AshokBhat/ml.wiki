@@ -26,3 +26,8 @@
 * Libraries: [[cuDNN]] | [[MKL-DNN]] | [[Arm Compute Library]]
 * [[BLAS]] libraries: [[Eigen]] | [[OpenBLAS]] | [[MKL]] | [[BLIS]] | [[cuBLAS]]
 * Compiler tech: [[MLIR]] | [[TensorFlow XLA]] | [[TVM]]
+
+## Companies
+* [[Google]] | [[Facebook]] | [[Microsoft]] | [[Amazon]]
+* [[Arm]] | [[AMD]] | [[Intel]]
+
