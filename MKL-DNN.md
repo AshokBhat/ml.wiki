@@ -1,7 +1,7 @@
 ## About
 * DNN performance primitives library for [[Intel]] hardware
-* [[C]] and [[C++]] APIs
-* Open Source GitHub project, [[Apache 2.0|Apache License]] license. 
+* `C` and `C++` APIs
+* Open Source GitHub project, `Apache 2.0` license. 
 * Detects ISA at runtime and uses JIT code-gen
 
 ### Relationship with Intel MKL
