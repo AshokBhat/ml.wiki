@@ -1,4 +1,4 @@
-![](https://miro.medium.com/max/1280/1*v88ySSMr7JLaIBjwr4chTw.jpeg)
+![](https://miro.medium.com/max/1280/1*UA30b0mJUPYoPvN8yJr2iQ.jpeg)
 ## Description
 * TBD
 ## FAQ
