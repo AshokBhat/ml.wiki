@@ -1,6 +1,6 @@
 ## About
 * Most popular [[Machine Learning]] Framework
-* Open Source, [[Apache 2.0|Apache License]], Developed by [[Google]]
+* Open Source, Apache 2.0, Developed by [[Google]]
 * Launched in 2015
 * For [[training]] and [[inference]]
 
@@ -34,8 +34,8 @@
 * See [[TensorFlow Lite]]
 
 ## TensorFlow.js
-* Library for machine learning in [[JavaScript]] 
-* For using directly in the browser or in [[Node.js]].
+* Library for machine learning in JavaScript 
+* For use in the browser or in Node.js.
 
 
 ##  See also
