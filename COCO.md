@@ -1,3 +1,4 @@
+![](http://cocodataset.org/images/coco-examples.jpg)
 ## About
 * Common Objects in Context
 * A large-scale object detection, segmentation, and captioning dataset
