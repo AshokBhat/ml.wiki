@@ -1,0 +1,25 @@
+## Overview
+* A comprehensive collection of software functions
+* Hand optimized for Cortex-A and MALI GPU
+
+## Contents
+### Generic functions
+* Basic arithmetic, mathematical, and binary operator functions
+* Color manipulation (conversion, channel extraction, and more)
+* [[Convolution]] filters (Sobel, Gaussian, and more)
+* Canny Edge, Harris corners, optical flow, and more
+* Pyramids (such as Laplacians)
+* HOG (Histogram of Oriented Gradients)
+* SVM (Support Vector Machines)
+
+### ML related functions 
+* H/S[[GEMM]] (Half and Single precision General Matrix Multiply)
+
+[[Convolutional Neural Network]] building blocks 
+* [[Activation Function]]
+* [[Convolution]]
+* Fully connected
+* Locally connected
+* [[Normalization]]
+* [[Pooling]]
+* [[Softmax]]
