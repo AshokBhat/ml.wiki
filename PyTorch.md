@@ -1,7 +1,7 @@
 ## About
 * Free and open-source software 
 * Modified BSD license. 
-* Applications: Computer vision and [[natural language processing]].
+* Applications: [[Computer vision]] and [[natural language processing]].
 * Primary developer: [[Facebook]]
 * Interface: Python interface (polished and primary focus), C++ frontend
 
