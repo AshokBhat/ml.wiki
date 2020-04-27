@@ -4,7 +4,7 @@
 ## Applications
 * Image and video recognition
 * Recommender systems
-* Image classification
+* [[Image classification]]
 * [[Natural language processing]]
 ## Common architectures
 |Name|Year|Top-1|Top-5|Layers|Parameters|
