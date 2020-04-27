@@ -11,7 +11,7 @@
 * Uses a "trimmed" list of one thousand non-overlapping classes.
 
 ## ILSVRC 2012 classification dataset
-* 1.2 million images for training
+* 1.2 million images for [[training]]
 * 50,000 for validation
 * From 1000 classes
 
