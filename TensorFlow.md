@@ -7,6 +7,7 @@
 ## Versions
 |Version | Date | Notes|
 |-|-|-|
+|v2.2.0  | |RC available|
 |v2.1.0  | Jan 20|Last Python 2 release|
 |v2.0.1  | Jan 20|Update release|
 |v2.0.0  | Sep 19|Uses Keras API|
