@@ -41,7 +41,7 @@
 ##  See also
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
 * [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]
-* [[TPU|Tensor Processing Unit]]
+* [[Tensor Processing Unit|TPU]]
 
 
 ## Resources
