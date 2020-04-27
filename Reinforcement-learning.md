@@ -2,3 +2,4 @@
 ## About
 
 ## See also
+* [[Training]]
