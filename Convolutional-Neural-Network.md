@@ -7,7 +7,7 @@
 * [[Image classification]]
 * [[Natural language processing]]
 ## Common architectures
-|Name|Year|Top-1|Top-5|Layers|Parameters|
+|Name|Year|Top-1|Top-5|[[Layer]]s|[[Parameter]]s|
 |-|-|-|-|-|-|
 |[[AlexNet]]|2012||||60 million|
 |[[VGG]]-16|2014||||138 million|
