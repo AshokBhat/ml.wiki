@@ -10,4 +10,4 @@
 * Speech recognition
 
 ### See also
-* [[Convolutional Neural network]]
+* [[CNN]]
