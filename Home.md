@@ -3,7 +3,7 @@
 * [[Training]] | [[Inference]] 
 * [[Supervised Learning]] : [[Classification]] | [[Regression]] 
 * [[Unsupervised Learning]] : [[Clustering]] 
-* [[Federated learning]]
+* [[Federated learning]] | [[Reinforcement learning]]
 * [[Image classification]] | [[Object detection]]
 
 ### Terms
