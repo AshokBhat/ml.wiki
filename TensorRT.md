@@ -1,5 +1,5 @@
 ## About
-* [[NVidia]]'s [[inference engine]]
+* [[Nvidia]]'s [[inference engine]]
 * A high-performance neural network inference optimizer and runtime engine for production deployment. 
 
 ## Contents
