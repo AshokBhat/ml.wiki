@@ -1,7 +1,7 @@
 ## About
 * An [[inference engine]] for Arm's CPUs, GPUs and NPUs
 * Bridges the gap between existing NN frameworks and the underlying IP. 
-* Free of charge.
+* Open source and free
 
 ## Architecture
 * Runs on top of [[Arm Compute Library]]
