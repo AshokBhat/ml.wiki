@@ -9,8 +9,5 @@
 * Unsegmented, connected handwriting recognition
 * Speech recognition
 
-### Illustration
-
-
 ### See also
 * [[Convolutional neural network]]
