@@ -3,7 +3,7 @@
 * Designed to recognize a data's sequential characteristics and use patterns to predict the next likely scenario.
 * Connections between nodes form a directed graph along a temporal sequence
 * Allows it to exhibit temporal dynamic behavior. 
-* Unlike feedforward neural network, RNNs can use their internal state (memory) to process sequences of inputs. 
+* RNNs can use their internal state (memory) to process sequences of inputs. 
 
 ### Applications
 * Unsegmented, connected handwriting recognition
