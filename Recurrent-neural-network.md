@@ -1,3 +1,4 @@
+![](https://miro.medium.com/max/480/1*chs1MCz2rCK4_dFRLnUEIg.png)
 ## Recurrent neural network (RNN) 
 * A class of [[artificial neural network]]s
 * Connections between nodes form a directed graph along a temporal sequence
@@ -9,7 +10,7 @@
 * Speech recognition
 
 ### Illustration
-![](https://miro.medium.com/max/375/1*chs1MCz2rCK4_dFRLnUEIg.png)
+
 
 ### See also
 * [[Convolutional neural network]]
