@@ -7,7 +7,7 @@
 * Runs on top of [[Arm Compute Library]]
 
 ## Performance  
-* ArmNN vs TFLite for [[RESNET-50]] Inference (Stream Latency - Lower is better)
+* [[ArmNN]] vs [[TFLite|TensorFlow Lite]] for [[RESNET-50]] Inference (Stream Latency - Lower is better)
 
 |System  |Stream Latency (ms)| SoC |Cores|Software|
 |------  |-------------------| --- |-----|------|
