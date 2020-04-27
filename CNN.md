@@ -26,4 +26,4 @@
 ## See Also 
 * [[ResNet]] | [[Inception]] | [[VGG]] | [[AlexNet]] | [[DenseNet]] | [[MobileNets]]
 * [[ResNext]]
-* [[Recurrent neural network]]
+* [[Recurrent neural network|RNN]]
