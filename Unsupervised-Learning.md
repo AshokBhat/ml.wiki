@@ -10,4 +10,5 @@
 - **Is the input data labeled?**
   - No
 ### See also
+* [[Clustering]]
 * [[Supervised Learning]] | [[Unsupervised Learning]] | [[Reinforcement learning]]
