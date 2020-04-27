@@ -1,5 +1,5 @@
 ## About
-* [[Apple]] ML inference engine
+* [[Apple]] [[inference engine]]
 
 ## See also
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
