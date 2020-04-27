@@ -1,7 +1,6 @@
 ## About 
+* For Mobile & IoT on-device [[inference]] by [[Google]]
 * An open-source deep learning framework
-* For on-device inference
-* For Mobile & IoT
 
 ## See also
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
