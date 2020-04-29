@@ -12,7 +12,7 @@
 ![](https://www.jeremyjordan.me/content/images/2018/02/Screen-Shot-2018-02-24-at-11.47.09-AM.png)
 
 - **Who decides the [[learning rate]]**?
-  - It is a [[hyperparameter]] 
   - Decided by the trainer 
+  - It is a [[hyperparameter]] 
 ## See also
 * [[Hyperparameter]] 
