@@ -2,6 +2,9 @@
 * A scalar used to train a [[model]] via [[gradient descent]]
 * During each iteration, the gradient descent algorithm multiplies the learning rate by the gradient
 * The resulting product is called the [[gradient step]]
+
+![](https://www.jeremyjordan.me/content/images/2018/02/Screen-Shot-2018-02-24-at-11.47.09-AM.png)
+
 ## FAQ
 - **When is the learning rate used**?
   - During [[training]] via [[gradient descent]]
