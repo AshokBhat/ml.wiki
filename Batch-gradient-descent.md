@@ -11,9 +11,9 @@
 - **How is it different from [[Mini-batch gradient descent]]**?
   - Mini-batch uses a subset of input examples, not all.
 - **When is it used**?
-  - When the input dataset is small enough that you can run the batch gradient descent in reasonable time.
+  - Small enough input datasets
 - **When is it not used**?
-  - When the input dataset is huge making it computationally 
+  - Huge input datasets
 
 ![](https://i0.wp.com/www.holehouse.org/mlclass/17_Large_Scale_Machine_Learning_files/Image%20[15].png)
 
