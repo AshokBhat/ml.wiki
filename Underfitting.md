@@ -1,8 +1,8 @@
-## About
 ## Description
 * TBD
 ## FAQ
-- **Q1**?
-  - A1
+- What is underfitting?
+- What can be done to avoid underfitting?
+
 ## See also
-* [[Template]] 
+* [[Overfitting]] 
