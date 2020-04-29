@@ -9,4 +9,4 @@
 - **What are the cons**?
   - A1
 ## See also
-* [[Gradient descent]] | [[Stochastic gradient descent]] |
+* [[Gradient descent]] | [[Stochastic gradient descent]]
