@@ -18,7 +18,7 @@
 ![](https://i0.wp.com/www.holehouse.org/mlclass/17_Large_Scale_Machine_Learning_files/Image%20[15].png)
 
 - **How does it affect the path to minima?**
-  - With batch gradient descent, the path to the minima is shortest.
+  - With batch gradient descent, the path to the minima is usually the shortest.
 
 ## See also
 * [[Gradient descent]] | [[Stochastic gradient descent]]
