@@ -1,7 +1,7 @@
 ## Batch gradient descent
 * TBD
 ## FAQ
-- **What is Batch gradient descent**?
+- **What is batch gradient descent**?
 - **How is it different from [[gradient descent]]**?
 - **How is it different from [[Stochastic gradient descent]]**?
 - **How is it different from [[Mini-batch gradient descent]]**?
