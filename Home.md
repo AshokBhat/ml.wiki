@@ -12,6 +12,8 @@
 * [[Neural network]] : [[Neuron]] | [[Perceptron]] | [[Weight]] | [[Bias]] | [[Activation function]] | [[Layer]] | [[Depth]] 
 * [[Batch]] | [[Iteration]] | [[Loss]] | [[Loss function]] | [[Backpropagation]] | [[Forward pass]]
 * [[Hyperparameter]] : [[Learning rate]] | [[Epoch]]
+* [[Overfitting]] | [[Underfitting]]
+* [[Regularization]] 
 * Networks: [[CNN]] | [[RNN]]
 * Data formats : [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
 
