@@ -1,8 +1,12 @@
-## About
-## Description
+## Batch gradient descent
 * TBD
 ## FAQ
-- **Q1**?
+- **What is Batch gradient descent**?
+- **How is it different from [[gradient descent]]**?
+- **How is it different from [[Stochastic gradient descent]]**?
+- **How is it different from [[Mini-batch gradient descent]]**?
+- **What are the pros**?
+- **What are the cons**?
   - A1
 ## See also
-* [[Template]] 
+* [[Gradient descent]] | [[Stochastic gradient descent]] |
