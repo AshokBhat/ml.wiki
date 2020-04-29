@@ -2,7 +2,7 @@
 ## Description
 * TBD
 ## FAQ
-- **Q1**?
-  - A1
+- What is the training set?
+- How is it related to the validation set?
 ## See also
 * [[Template]] 
