@@ -1,8 +1,7 @@
-## About
 ## Description
-* TBD
+* Technique(s) used to avoid [[overfitting]] problem during [[training]]
 ## FAQ
-- **Q1**?
-  - A1
+* What is [[regularization]]?
+* Why is it used during [[machine learning]] [[training]]?
 ## See also
-* [[Template]] 
+* [[Overfitting]] 
