@@ -13,5 +13,9 @@
   - Iterative 
 - **How is it used in machine learning**?
   - During [[training]] to update the [[parameter]]s of the [[model]]
+- **Why are the different ways of doing gradient descent**?
+  - [[Batch gradient descent]] - During each pass, process all [[example]]s
+  - [[Stochastic gradient descent]] - During each pass, process 1 random [[example]]
+  - [[Mini-batch gradient descent]] - During each pass, process N random [[examples]], with N << all the training examples.
 ## See also
 * [[Learning rate]] 
