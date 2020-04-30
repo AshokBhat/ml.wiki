@@ -16,7 +16,7 @@
 | -- | -- | -- | -- | -- | 
 |Single-Stream (SS) |Sequential| 90th-Percentile Latency| 1 | Typing Autocomplete, Real-Time AR|
 |Multistream (MS) |Arrival Interval With Dropping|Number Of Streams, Subject To Latency Bound |N|Multicamera Driver Assistance, Large-Scale Automation|
-|Server (S) |Poisson Distribution|Queries Per Second Subject To Latency Bound|1| Translation Website|
+|Server (S) |[[Poisson Distribution]]|Queries Per Second Subject To Latency Bound|1| Translation Website|
 |Offline (O) |Batch| Throughput |At Least 24,576| Photo Categorization|
 
 ## Closed vs Open systems 
