@@ -6,6 +6,11 @@
 * Post-training dynamic range quantization
 * Post-training integer quantization
 * Quantization-aware training
+## FAQ
+* What is quantization?
+* What are the downsides?
+* When is it used?
+* What support do various frameworks have for quantization?
 
 ## See also
 * [[Training]]
