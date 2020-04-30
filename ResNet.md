@@ -1,5 +1,5 @@
 ## About
-* A [[convolutional neural network]]
+* A [[convolutional neural network|CNN]]
 * Winner of 2015 ILSVRC classification
 * Achieved a top-5 error rate of 3.57% in 2015 which beats human-level performance on [[ImageNet]] dataset
 
