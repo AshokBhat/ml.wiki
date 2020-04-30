@@ -1,5 +1,5 @@
 ## Description
-* A discrete probability distribution 
+* A [[discrete probability distribution]]
 * Named after French mathematician Siméon Denis Poisson
 ## Details
 Expresses the probability 
@@ -9,4 +9,4 @@ Expresses the probability
 ## FAQ
 * What is Poisson distribution useful for?
 ## See also
-* 
+* [[Discrete Probability Distribution]]
