@@ -1,5 +1,5 @@
 ## About 
-* A [[convolutional neural network]]
+* A [[convolutional neural network|CNN]]
 * Winner - 2012 [[ILSVRC]] classification 
 
 ### Significance
