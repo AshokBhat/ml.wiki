@@ -1,8 +1,4 @@
-## About
 ## Description
-* TBD
-## FAQ
-- **Q1**?
-  - A1
+* Another name for [[loss function]]
 ## See also
-* [[Template]] 
+* [[Loss function]] 
