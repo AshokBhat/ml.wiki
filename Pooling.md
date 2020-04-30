@@ -1,16 +1,11 @@
 ## Description
-* Reducing a matrix (or matrices) created by an earlier [[convolutional layer]] to a smaller matrix
-* Pooling usually involves taking either the maximum or average value across the pooled area
-### Max/Average pool
-* Sample-based discretization process
-* Down-sample an input representation
-    - Reduce dimensions
-    - Make assumptions about [[feature]]s contained in the sub-regions binned
-    
-![Pooling](https://www.researchgate.net/publication/333593451/figure/fig2/AS:765890261966848@1559613876098/Illustration-of-Max-Pooling-and-Average-Pooling-Figure-2-above-shows-an-example-of-max.png)
+* Reducing a matrix created by an earlier [[convolutional layer]] to a smaller matrix
+* Involves taking either the maximum or average value across the pooled area
 
+![](https://miro.medium.com/max/480/1*KQIEqhxzICU7thjaQBfPBQ.png)
 ## FAQ
-- **Q1**?
-  - A1
+- What is the use of pooling?
+- When is the max pooling used? 
+- When is the average pooling used?
 ## See also
-* [[Template]] 
+* [[Training]] 
