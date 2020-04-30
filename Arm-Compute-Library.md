@@ -15,7 +15,7 @@
 ### ML related functions 
 * H/S[[GEMM]] (Half and Single precision General Matrix Multiply)
 
-[[Convolutional Neural Network]] building blocks 
+[[Convolutional Neural Network|CNN]] building blocks 
 * [[Activation Function]]
 * [[Convolution]]
 * Fully connected
