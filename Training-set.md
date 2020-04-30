@@ -5,4 +5,4 @@
 - What is the training set?
 - How is it related to the validation set?
 ## See also
-* [[test set]] | [[validation set]]
+* [[Test set]] | [[Validation set]] | [[Training set]]
