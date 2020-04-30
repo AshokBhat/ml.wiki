@@ -4,7 +4,8 @@
 * Goal of [[machine learning]] is to minimise the loss function
 
 ## FAQ
-- **Q1**?
-  - A1
+- What is the loss function?
+- How is the loss function used during [[training]]?
+- Why does minimizing loss function help training algorithm to arrive at best possible parameters?
 ## See also
-* [[Template]] 
+* [[Training]] 
