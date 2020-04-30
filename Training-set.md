@@ -3,6 +3,6 @@
 * A subset of the [[dataset]] used by the [[learning algorithm]] to create a model.
 ## FAQ
 - What is the training set?
-- How is it related to the validation set?
+- How is it related to the [[validation set]]?
 ## See also
 * [[Test set]] | [[Validation set]] | [[Training set]]
