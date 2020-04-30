@@ -3,4 +3,4 @@
 ## Illustration
 ![](https://developers.google.com/machine-learning/glossary/images/AnimatedConvolution.gif)
 ## See also
-* [[Convolutional Neural Network]]
+* [[CNN]]
