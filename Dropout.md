@@ -1,8 +1,9 @@
-## About
+![](https://miro.medium.com/max/640/1*iWQzxhVlvadk6VAJjsgXgg.png)
 ## Description
-* TBD
+* A [[regularization]] technique
 ## FAQ
-- **Q1**?
-  - A1
+- What is dropout?
+- When is it used? 
+- What are the disadvantages of the dropout technique?
 ## See also
-* [[Template]] 
+* [[Regularization]] 
