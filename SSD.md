@@ -1,0 +1,8 @@
+## Description
+* SSD: Single Shot MultiBox Detector
+## FAQ
+* What is SSD about?
+* Why is SSD important?
+## See also
+* [[Object detection]]
+* SSD paper: https://arxiv.org/abs/1512.02325
