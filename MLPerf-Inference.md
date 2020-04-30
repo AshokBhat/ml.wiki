@@ -4,11 +4,11 @@
 ## Components  
 | Area | Task | Load | Reference Model | Parameters | GOPS per Input | Data Set | Quality Target | Metric |
 | -- | -- | -- | -- | -- | -- | -- | -- | --|
-| Vision | Image Classification | Heavy | [[ResNet-50]] v1.5 | 25.6 million | 7.8 | [[ImageNet]] (224x224) | 99% OF [[FP32]] (76.456%) | [[Top-1 Accuracy]] |
-| Vision | Image Classification | Light | [[MobileNet-v1]] 224 | 4.2 million | 1.138 | [[ImageNet]] (224x224) | 98% OF FP32 (71.676%) | Top-1 Accuracy |
-| Vision | Object detection | Heavy | [[SSD]]-ResNet34 | 36.3 million | 433 | [[COCO]] (1200x1200) | 99% OF FP32 | 0.20 MAP |
-| Vision | Object detection | Light | [[SSD]]-MobileNet-V1 | 6.91 million | 2.47 | [[COCO]] (300x300) | 99% OF FP32 | 0.22 MAP |
-| Language | Machine translation | ? | [[GNMT]] | 210 million | | WMT16 EN-DE | 99% OF FP32 | 23.9 SacreBleu |
+| Vision | [[Image Classification]] | Heavy | [[ResNet-50]] v1.5 | 25.6 million | 7.8 | [[ImageNet]] (224x224) | 99% OF [[FP32]] (76.456%) | [[Top-1 Accuracy]] |
+| Vision | [[Image Classification]] | Light | [[MobileNet-v1]] 224 | 4.2 million | 1.138 | [[ImageNet]] (224x224) | 98% OF FP32 (71.676%) | Top-1 Accuracy |
+| Vision | [[Object detection]] | Heavy | [[SSD]]-ResNet34 | 36.3 million | 433 | [[COCO]] (1200x1200) | 99% OF FP32 | 0.20 MAP |
+| Vision | [[Object detection]] | Light | [[SSD]]-MobileNet-V1 | 6.91 million | 2.47 | [[COCO]] (300x300) | 99% OF FP32 | 0.22 MAP |
+| Language | [[Machine translation]] | ? | [[GNMT]] | 210 million | | WMT16 EN-DE | 99% OF FP32 | 23.9 SacreBleu |
 
 
 ## Scenarios and Metrics
@@ -34,7 +34,7 @@ Open division - For fostering innovation
 
 
 ## Further information  
-* [[ MLPerf Inference Benchmark Paper | https://edge.seas.harvard.edu/files/edge/files/mlperf_inference.pdf]]
+* MLPerf Inference Benchmark Paper - https://edge.seas.harvard.edu/files/edge/files/mlperf_inference.pdf
 
 ## See also 
 * [[MLPerf Training]]
