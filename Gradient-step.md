@@ -1,7 +1,1 @@
-## Description
-* TBD
-## FAQ
-- **Q1**?
-  - A1
-## See also
-* [[Template]] 
+A step during [[Gradient descent]]
