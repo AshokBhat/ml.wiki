@@ -1,8 +1,7 @@
-## About
 ## Description
-* TBD
+* The building blocks of [[machine learning]] and [[deep learning]] [[model]]s
 ## FAQ
-- **Q1**?
-  - A1
+- What are the operators?
+- Which operators are supported by various ML frameworks?
 ## See also
-* [[Template]] 
+* [[TensorFlow]] | [[ONNX]]
