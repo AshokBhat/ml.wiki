@@ -12,4 +12,4 @@
 * Why is it so quoted and important?
 
 ## See more 
-* [Google Research BERT Repo](https://github.com/google-research/bert)
+* Google Research BERT Repo - https://github.com/google-research/bert
