@@ -33,5 +33,5 @@
 * [[Tensor Processing Unit|TPU]]
 
 ## Resources
-* [TensorFlow on GitHub](https://github.com/tensorflow/tensorflow)
-* [TensorFlow models](https://github.com/tensorflow/models)
+* TensorFlow on GitHub - https://github.com/tensorflow/tensorflow
+* TensorFlow models - https://github.com/tensorflow/models
