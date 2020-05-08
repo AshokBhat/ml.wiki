@@ -3,6 +3,7 @@
 * `C` and `C++` APIs
 * Open Source GitHub project, `Apache 2.0` license. 
 * Detects ISA at runtime and uses JIT code-gen
+* Renamed to DNNL and now [[OneDNN]]
 
 ### Relationship with Intel MKL
 * 0.21.x - Could use Intel MKL for faster GEMMs on older platforms.
