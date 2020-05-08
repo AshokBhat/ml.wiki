@@ -16,3 +16,8 @@
 ### TensorFlow 2.x version
 * Cleaned up interface, based on [[Keras]] API
 * First version 2.0 released in 27 Sep 2019
+
+##  See also
+* Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
+* [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]
+* [[Tensor Processing Unit|TPU]]
