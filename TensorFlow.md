@@ -8,10 +8,7 @@
 * See [[TensorFlow Versions]]
 
 ###  Backends
-* [[CUDA]] based
-* [[MKL-DNN]] based
-* [[Eigen]] based
-* [[TensorRT]] based
+* [[CUDA]] | [[MKL-DNN]] | [[Eigen]] | [[TensorRT]] 
 
 ### TensorFlow Lite
 * An open-source deep learning framework, for on-device inference
