@@ -37,7 +37,11 @@
 ## TensorFlow.js
 * Library for machine learning in JavaScript 
 * For use in the browser or in Node.js.
+* See [[TensorFlow.js]]
 
+## TensorFlow Runtime (TFRT)
+* New TensorFlow runtime.
+* See [[TFRT]]
 
 ##  See also
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
