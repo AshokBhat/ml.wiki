@@ -4,6 +4,8 @@
 * Launched in 2015
 * For [[training]] and [[inference]]
 
+![](https://1.bp.blogspot.com/-4C_bx62kOI4/XfE3XQT422I/AAAAAAAABmY/AbMfOO8yzjctmg30IcgOBaU5UmcZNpAtwCLcBGAsYHQ/s1600/model.png)
+
 ## Versions
 * See [[TensorFlow Versions]]
 
