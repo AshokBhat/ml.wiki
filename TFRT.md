@@ -17,7 +17,7 @@
 ## TFRT CPU kernels
 * Where is it? 
 * What does it use?
-* Does it use Eigen or OneDNN?
+* Does it use [[Eigen]] or [[OneDNN]]?
 
 ## FAQ
 * What is TFRT?
