@@ -5,7 +5,8 @@
 ## FAQ
 * What is TF lite?
 * How is it different from [[TensorFlow]]?
-* What are the advantages of TensorFlow Lite? What are the limitations?
+* What are the advantages of TensorFlow Lite? 
+* What are the limitations?
 * How is it related to [[TFRT]]?
 
 ## See also
