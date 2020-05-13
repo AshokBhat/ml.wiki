@@ -14,6 +14,11 @@
 * TFRT utilizes [[MLIR]]’s compiler infrastructure to generate an optimized, target-specific representation of your computational graph that the runtime executes.
 * TFRT uses MLIR’s extensible type system to support arbitrary C++ types in the runtime, which removes tensor-specific limitations.
 
+## TFRT CPU kernels
+* Where is it? 
+* What does it use?
+* Does it use Eigen or OneDNN?
+
 ## FAQ
 * What is TFRT?
 * When is TFRT going to be the default runtime?
