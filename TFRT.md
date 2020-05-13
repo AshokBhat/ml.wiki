@@ -21,9 +21,9 @@
 * What are the main use-cases for TFRT?
 * What does TFRT rely on for CPU kernels?
 * What is the relation of TFRT and MLIR?
-* What is the relation between TFRT and TensorRT? 
-* What is the relation between TFRT and OneDNN?
-* What is the relation between TFRT and TensorFlow Lite?
+* What is the relation between TFRT and [[TensorRT]]? 
+* What is the relation between TFRT and [[OneDNN]]?
+* What is the relation between TFRT and [[TensorFlow Lite]]?
 
 ## See also
 * [[TensorFlow]] 
