@@ -6,6 +6,7 @@
 * What is TF lite?
 * How is it different from [[TensorFlow]]?
 * What are the advantages of TensorFlow Lite? What are the limitations?
+* How it is related to TFRT?
 
 ## See also
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
