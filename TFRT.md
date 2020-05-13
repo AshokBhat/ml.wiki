@@ -23,6 +23,8 @@
 * What is the relation of TFRT and MLIR?
 * What is the relation between TFRT and TensorRT? 
 * What is the relation between TFRT and OneDNN?
+* What is the relation between TFRT and TensorFlow Lite?
+
 ## See also
 * [[TensorFlow]] 
 * TFRT: A new TensorFlow runtime - https://blog.tensorflow.org/2020/04/tfrt-new-tensorflow-runtime.html
