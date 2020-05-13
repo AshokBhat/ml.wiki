@@ -1,6 +1,6 @@
 ## About 
 * For Mobile & IoT on-device [[inference]] by [[Google]]
-* An open-source deep learning framework
+* An open-source [[deep learning]] framework
 
 ## FAQ
 * What is TF lite?
