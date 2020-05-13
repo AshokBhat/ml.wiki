@@ -20,7 +20,7 @@
 * Does it use [[Eigen]] or [[OneDNN]]?
 
 ## FAQ
-* What is TFRT?
+* What is [[TFRT]]?
 * When is TFRT going to be the default runtime?
 * What are the main problems being solved by TFRT?
 * What are the main use-cases for TFRT?
