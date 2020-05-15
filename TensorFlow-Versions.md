@@ -7,6 +7,15 @@
 |v2.0.0  | Sep 19|Uses Keras API|Jul 19|0.26.1|0.20.3|1.0.0|
 |v1.15.0 | Oct 19|Last 1.x release|Sep 19|0.25.1|0.20.3|NA|
 
+### TF 2.2.0 history
+|Version|Date|
+|-|-|
+|v2.2.0 | 05 May 20|
+|v2.2.0-rc4| 29 Apr 20|
+|v2.2.0-rc3| 10 Apr 20|
+|v2.2.0-rc2| 26 Mar 20|
+|v2.2.0-rc1| 18 Mar 20|
+|v2.2.0-rc0| 10 Mar 20|
 ### TensorFlow 2.x version
 * Cleaned up interface, based on [[Keras]] API
 * First version 2.0 released in 27 Sep 2019
