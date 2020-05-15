@@ -7,14 +7,14 @@
 |v2.0.0  | Sep 19|Uses Keras API|Jul 19|0.26.1|0.20.3|1.0.0|
 |v1.15.0 | Oct 19|Last 1.x release|Sep 19|-|0.20.3|NA|
 
+### TensorFlow 2.x version
+* Cleaned up interface, based on [[Keras]] API
+* First version 2.0 released in 27 Sep 2019
+
 ### TensorFlow 1.x version
 * Last major version - 1.15
 * Security patches till late 2020.
 * No features to be backported to 1.x branch
-
-### TensorFlow 2.x version
-* Cleaned up interface, based on [[Keras]] API
-* First version 2.0 released in 27 Sep 2019
 
 ##  See also
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
