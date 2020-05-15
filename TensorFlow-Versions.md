@@ -1,11 +1,11 @@
 ## Versions
 |Version | Date | Notes| Eigen | Bazel | MKL-DNN v0.x|MKL-DNN v1.x|
 |-|-|-|-|-|-|-|
-|Tip     | 15 May 20|-|-|3.0.0|0.21.2|1.4.0|
+|Tip     | 15/05/20|-|-|3.0.0|0.21.2|1.4.0|
 |v2.2.0  | May 20 |-| Feb 20|2.0.0|0.21.2|1.2.0|
-|v2.1.0  | Jan 20|Last Python 2 release|-|0.27.1|0.21.2|-|
-|v2.0.0  | Sep 19|Uses Keras API|-|0.26.1|0.20.3|-|
-|v1.15.0 | Oct 19|Last 1.x release|Sep 19|-|0.20.3|-|
+|v2.1.0  | Jan 20|Last Python 2 release|-|0.27.1|0.21.2|1.0.0|
+|v2.0.0  | Sep 19|Uses Keras API|-|0.26.1|0.20.3|1.0.0|
+|v1.15.0 | Oct 19|Last 1.x release|Sep 19|-|0.20.3|NA|
 
 ### TensorFlow 1.x version
 * Last major version - 1.15
