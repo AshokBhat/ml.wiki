@@ -1,5 +1,5 @@
 ## Versions
-|Version | Date | Notes| Eigen | Bazel | MKL-DNN v0.x|MKL-DNN v1.x|
+|Version | Date | Notes| Eigen | Bazel | MKL-DNN|DNNL|
 |-|-|-|-|-|-|-|
 |Tip     | 15/05/20|-|-|3.0.0|0.21.2|1.4.0|
 |v2.2.0  | May 20 |-| Feb 20|2.0.0|0.21.2|1.2.0|
