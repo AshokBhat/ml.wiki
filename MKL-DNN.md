@@ -13,10 +13,14 @@
 ### Versions
 |Version| Release date|Notes|
 |-|-|-|
-|0.21.x| ||
+|0.21.x| May 20| MKL-DNN series|
+|-|-|-|
 |1.0.x | Jul 19| Removed dependency to MKL|
 |1.1.x | Oct 19 | Renamed to DNNL|
-|1.2.x | Jan 20|
+|1.2.x | Jan 20||
+|1.3.x | Apr 20||
+|1.4.x | Apr 20||
+|-|-|-|
 |2.x   | 2020 | GPU support| 
 
 ### Floating point support
