@@ -3,12 +3,7 @@
 * `C` and `C++` APIs
 * Open Source GitHub project, `Apache 2.0` license. 
 * Detects ISA at runtime and uses JIT code-gen
-* Renamed to DNNL and now [[OneDNN]]
-
-### Relationship with Intel MKL
-* 0.21.x - Could use Intel MKL for faster GEMMs on older platforms.
-* 1.x onwards - Does not use MKL anymore. 
-    - `MKLDNN_USE_MKL` is not applicable anymore.
+* Renamed to [[DNNL]] and now [[OneDNN]]
 
 ### Versions
 |Version| Release date|Notes|
@@ -22,6 +17,11 @@
 |1.4.x | Apr 20||
 |-|-|-|
 |2.x   | 2020 | GPU support| 
+
+### Relationship with Intel MKL
+* 0.21.x - Could use Intel MKL for faster GEMMs on older platforms.
+* 1.x onwards - Does not use MKL anymore. 
+    - `MKLDNN_USE_MKL` is not applicable anymore.
 
 ### Floating point support
 * No support for [[FP16]]
