@@ -2,11 +2,9 @@
 
 ## Description
 * Learning where input data is [[labeled|label]]
-
+* Types: [[Classification]] and [[Regression]]
 ## FAQ
-- **What are the different types of Supervised Learning**?
-  - [[Classification]] and [[Regression]]
-- **Is the input data labeled?**
-  - Yes
+- What are the different types of Supervised Learning?
+- Is the input data labeled?
 ## See also
 * [[Unsupervised Learning]] 
