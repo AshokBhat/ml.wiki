@@ -6,7 +6,7 @@
 - **Is ReLU linear**?
   - Non-linear.
 - **What are the advantages of ReLU**?
-  - Avoids and fixes the vanishing gradient problem.
+  - Avoids and fixes the [[vanishing gradient]] problem.
   - Less computationally expensive
 ## See also
 * [[Activation function]] 
