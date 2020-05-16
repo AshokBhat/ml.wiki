@@ -2,7 +2,6 @@
 ## Description
 * TBD
 ## FAQ
-- **Q1**?
-  - A1
+- What is backward pass?
 ## See also
 * [[Forward pass]] 
