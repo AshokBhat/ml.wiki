@@ -11,4 +11,4 @@
 * What loss is used for binary classification?
 * Can we use Softmax for binary classification?
 ## See also
-* [[Classifcation]] 
+* [[Classification]] 
