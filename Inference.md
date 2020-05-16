@@ -2,7 +2,7 @@
 * Process of making predictions by applying the trained [[model]] to [[unlabeled example]]s
 
 ## FAQ
-- **What is the inference**?
+- **What is inference**?
   - Making [[prediction]]s
 - **How?**
   - Running a [[trained|training]] [[model]] to predict
