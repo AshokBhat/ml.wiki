@@ -1,8 +1,14 @@
-## About
 ## Description
-* TBD
+* A type of [[supervised learning]]
+* [[Classification]] into two classes
+
+![](https://miro.medium.com/max/972/1*SwXHlCzh-d9UqHOglp3vcA.png)
+
 ## FAQ
-- **Q1**?
-  - A1
+* What is binary classification in neural network?
+* What is the best binary classifier?
+* How do you evaluate binary classification?
+* What loss is used for binary classification?
+* Can we use Softmax for binary classification?
 ## See also
-* [[Template]] 
+* [[Classifcation]] 
