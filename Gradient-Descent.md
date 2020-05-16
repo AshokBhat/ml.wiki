@@ -8,9 +8,11 @@
 * To update the parameters of the model
 
 ### Types
-* [[Batch gradient descent]] - During each pass, process all [[example]]s
-* [[Stochastic gradient descent]] - During each pass, process 1 random [[example]]
-* [[Mini-batch gradient descent]] - During each pass, process N random [[example]]s, with N << all the training examples.
+|Type| Examples per pass |
+|-|-|
+|[[Batch gradient descent]] | During each pass, process all [[example]]s |
+|[[Stochastic gradient descent]] | During each pass, process 1 random [[example]]|
+|[[Mini-batch gradient descent]] | During each pass, process N random [[example]]s, with N << all the training examples|
 
 ## FAQ
 - What is the algorithm?
