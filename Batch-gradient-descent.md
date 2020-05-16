@@ -4,8 +4,8 @@
 ## FAQ
 - What is batch gradient descent?
 - How is it different from [[gradient descent]]?
-- How is it different from [[Stochastic gradient descent]]?
-- How is it different from [[Mini-batch gradient descent]]?
+- How is it different from [[stochastic gradient descent]]?
+- How is it different from [[mini-batch gradient descent]]?
 - When is it used?
 - When is it not used?
 - How does it affect the path to minima?
