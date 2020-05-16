@@ -8,6 +8,7 @@
 - How is it different from [[Mini-batch gradient descent]]?
 - When is it used?
 - When is it not used?
+- How does it affect the path to minima?
 
 ## FAQ with answers
 - **What is batch gradient descent**?
