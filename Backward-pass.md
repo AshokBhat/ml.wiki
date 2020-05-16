@@ -3,6 +3,7 @@
 * TBD
 ## FAQ
 * What is backward pass?
+* How is it different from [[forward pass]]?
 * How is it used during [[training]]?
 ## See also
 * [[Forward pass]] 
