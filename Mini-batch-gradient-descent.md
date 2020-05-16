@@ -7,4 +7,4 @@
 * What are the pros and cons?
 * Where is it used?
 ## See also
-
+* [[Batch gradient descent]] | [[Stochastic gradient descent]]
