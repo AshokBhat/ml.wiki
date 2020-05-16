@@ -10,7 +10,7 @@
   - Training produces the predictive [[model]]
   - [[Inference]] uses the model to make predictions
 - **Which is computationally intensive**?
-  - Training
+  - [[Training]]
 ## See also
 * [[Inference]] 
 * [[Supervised Learning]] | [[Unsupervised Learning]]
