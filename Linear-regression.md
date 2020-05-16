@@ -7,6 +7,6 @@
 ## FAQ
 * What is linear regression?
 * What is linear regression used for?
-* Why linear regression is used in machine learning?
 ## See also
+* [[Supervised learning]]
 * [[Machine learning]] 
