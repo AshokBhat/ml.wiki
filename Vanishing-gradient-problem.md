@@ -1,8 +1,8 @@
 ## About
-## Description
-* TBD
+
 ## FAQ
-- **Q1**?
-  - A1
+* What is vanishing gradient problem?
+* How can it be solved?
+
 ## See also
-* [[Template]] 
+* [[Regularization]]
