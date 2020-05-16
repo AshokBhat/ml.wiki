@@ -2,6 +2,14 @@
 * Gradient descent where all input training examples are used in each iteration
 
 ## FAQ
+- What is batch gradient descent?
+- How is it different from [[gradient descent]]?
+- How is it different from [[Stochastic gradient descent]]?
+- How is it different from [[Mini-batch gradient descent]]?
+- When is it used?
+- When is it not used?
+
+## FAQ with answers
 - **What is batch gradient descent**?
   - Gradient descent where all input training examples are used in each iteration
 - **How is it different from [[gradient descent]]**?
