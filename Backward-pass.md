@@ -2,7 +2,7 @@
 ## Description
 * TBD
 ## FAQ
-- What is backward pass?
+* What is backward pass?
 * How is it used during training?
 ## See also
 * [[Forward pass]] 
