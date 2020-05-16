@@ -1,7 +1,7 @@
 ## About
 
 ## FAQ
-* What is Vanishing Gradient problem?
+* What is vanishing gradient problem?
 * How can it be solved?
 
 ## See also
