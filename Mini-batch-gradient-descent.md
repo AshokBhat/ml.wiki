@@ -1,5 +1,5 @@
 ## Description 
-* A type of [[Gradient descent]]
+* A type of [[gradient descent]]
 * During each pass, process N random examples, with N << all the training examples
 ## FAQ
 * What is it?
