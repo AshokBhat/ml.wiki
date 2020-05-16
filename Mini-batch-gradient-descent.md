@@ -1,0 +1,10 @@
+## Description 
+* A type of [[Gradient descent]]
+* During each pass, process N random examples, with N << all the training examples
+## FAQ
+* What is it?
+* How is it different from others?
+* What are the pros and cons?
+* Where is it used?
+## See also
+
