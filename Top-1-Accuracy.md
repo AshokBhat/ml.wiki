@@ -10,6 +10,7 @@ Accuracy if the target label is the top prediction
 |[[ResNeXt]]50_32x4d|  77.62%|
 
 ![Top-1 chart](https://www.topbots.com/wp-content/uploads/2017/03/cnn_accuracy_comparison_600px_web.png)
+![](https://venturebeat.com/wp-content/uploads/2019/05/image3-1.png)
 
 ## See also 
 * [[Top-5 Accuracy]]
