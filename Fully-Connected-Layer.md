@@ -1,5 +1,5 @@
 ## About
-* Each neuron in one layer is connected to all neurons in the next/previous layer
+* Fully connected layers connect every neuron in one layer to every neuron in another layer. 
 ### FAQ
 * What is a fully connected layer?
 * How does a fully connected layer work?
