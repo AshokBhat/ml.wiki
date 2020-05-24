@@ -25,6 +25,13 @@ Showed that
 
 > We also entered a variant of this model **in the [[ILSVRC]]-2012 competition and achieved a winning top-5 test error rate of 15.3%, compared to 26.2% achieved by the second-best entry**.
 
+### FAQ
+* What is AlexNet used for?
+* What is AlexNet model?
+* How many convolutional layers are there in AlexNet?
+* How long does it take to train AlexNet?
+* How many parameters does AlexNet have?
+
 ## See also
 * [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] 
 * [[MobileNets]] | [[DenseNet]] | [[ResNeXt]]
