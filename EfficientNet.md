@@ -3,6 +3,9 @@
 * TBD
 
 ## Paper
+* EfficientNet: Rethinking Model Scaling for Convolutional Neural Networks
+* https://arxiv.org/abs/1905.11946
+### Abstract
 > [[Convolutional Neural Network|CNN]]s (ConvNets) are commonly developed at a fixed resource budget, and then scaled up for better accuracy if more resources are available. 
 
 > In this paper, we systematically study model scaling and identify that carefully balancing network depth, width, and resolution can lead to better performance. 
