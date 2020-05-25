@@ -33,3 +33,6 @@
 ## See also
 * [[TensorFlow]] 
 * TFRT: A new TensorFlow runtime - https://blog.tensorflow.org/2020/04/tfrt-new-tensorflow-runtime.html
+* [[TVM]]
+* [[MLIR]]
+* [[OneDNN]] | [[Eigen]]

@@ -12,8 +12,10 @@ Source: iq.opengenus.org
 * Developed primarily to improve the support of [[TensorFlow]] on different backends 
 
 ### LLVM connection
-* Originated by [[Chris Lattner]] at [[Google]] 
+* Originated by [[Chris Lattner]] while he was at [[Google]] 
 * Part of [[LLVM]] family of projects
 
 ### See Also
 * [[LLVM]]
+* [[TensorFlow Runtime | TFRT]]
+* [[TVM]]
