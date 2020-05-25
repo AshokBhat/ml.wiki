@@ -1,5 +1,5 @@
 ## About
-* Next-generation ResNets, more efficient and accurate
+* Next-generation [[ResNet]]s, more efficient and accurate
 
 ## Accuracy
 |Model structure| [[Top-1 accuracy]]|   [[Top-5 accuracy]]|
