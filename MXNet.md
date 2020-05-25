@@ -1,10 +1,10 @@
 ## About 
 * An open-source [[deep learning]] software framework
 * To train, and deploy deep neural networks
-* [[Apache foundation]] project
+* Apache foundation project
 
 ## Popularity 
-* Supported by public cloud providers including [[Amazon Web Services]] (AWS) and [[Microsoft Azure]]. 
+* Supported by public cloud providers including [[AWS]] and [[Microsoft Azure]]. 
 * Amazon has chosen MXNet as its deep learning framework of choice at AWS. 
 
 ## See Also  

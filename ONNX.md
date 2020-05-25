@@ -5,7 +5,7 @@
 * Open format to represent deep learning models
 * Enables models to be trained in one framework and transferred to another for inference
 * Original developers: [[Microsoft]] and [[Facebook]]
-* Graduate level project in [[Linux Foundation]]
+* Graduate level project in Linux Foundation
 * Supported in [[Microsoft Cognitive Toolkit]], [[MXNet]], and [[PyTorch]]
 
 ## ONNX runtime

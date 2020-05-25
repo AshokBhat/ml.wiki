@@ -6,7 +6,7 @@
 * Interface: Python interface (polished and primary focus), C++ frontend
 
 ## Users 
-* [[Uber]]'s Pyro probabilistic programming language software uses PyTorch as a backend
+* Uber's Pyro probabilistic programming language software uses PyTorch as a backend
 
 ## History 
 * [[Facebook]] operated both PyTorch and [[Caffe]]2, but models defined by the two frameworks were mutually incompatible. 
