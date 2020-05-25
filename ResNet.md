@@ -4,7 +4,7 @@
 * Residual neural networks do this by utilizing skip connections, or shortcuts to jump over some layers. 
 
 ## History
-* Winner of 2015 ILSVRC classification
+* Winner of 2015 [[ILSVRC]] classification
 * Achieved a top-5 error rate of 3.57% in 2015 which beats human-level performance on [[ImageNet]] dataset
 
 ### Variants
