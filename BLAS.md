@@ -33,9 +33,9 @@
   - O(n-cube)
 - Who implements BLAS?
   - Open Source Libraries like ATLAS and [[OpenBLAS]]
-  - Commercial libraries like [[Intel MKL|MKL]]
-- Routines have bindings for both C and [[Fortran]]
+  - Commercial libraries like Intel MKL
+- Routines have bindings for both C and Fortran
 
 
 ## See also
-* [[Eigen]] | [[BLIS]] | [[MKL]] | [[OpenBLAS]] | [[cuBLAS]]
+* [[Eigen]] | [[OpenBLAS]]

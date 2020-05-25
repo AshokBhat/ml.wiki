@@ -19,8 +19,7 @@
 ![intel-xeon-roadmap](https://images.anandtech.com/doci/14314/intel-xeon-roadmap_575px.png)
 
 ## Other hardware companies
-* x86 CPU : [[Intel]] | [[AMD]]
-* [[Arm]] CPU: [[AWS]] | [[Marvell]] | [[Fujitsu]] | [[Huawei]] | [[NVIDIA]] | [[Ampere|Ampere Computing]] | [[Nuvia]]
+* [[AMD]] | [[Arm]]
 
 ## Resources
 * https://www.tomshardware.com/uk/news/hpe-expects-server-shortages-to-last-throughout-2020

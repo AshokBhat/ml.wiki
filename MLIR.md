@@ -1,7 +1,7 @@
 ## About 
 * **M**ulti-**L**evel **I**ntermediate **R**epresentation
-* An [[intermediate representation]] (IR) system 
-* Between a language (like C) or library (like [[TensorFlow]]) and the compiler backend (like [[LLVM]])
+* An intermediate representation (IR) system 
+* Between a language (like C) or library (like [[TensorFlow]]) and the compiler backend (like LLVM)
 * Allows code reuse between compiler stack of different languages
 * Can be used for any language in general.
 ### MLIR Architecture
@@ -12,10 +12,9 @@ Source: iq.opengenus.org
 * Developed primarily to improve the support of [[TensorFlow]] on different backends 
 
 ### LLVM connection
-* Originated by [[Chris Lattner]] while he was at [[Google]] 
-* Part of [[LLVM]] family of projects
+* Originated by Chris Lattner while he was at [[Google]] 
+* Part of LLVM family of projects
 
 ### See Also
-* [[LLVM]]
 * [[TensorFlow Runtime | TFRT]]
 * [[TVM]]
