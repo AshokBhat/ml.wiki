@@ -20,9 +20,9 @@
 |[[Inception]] V4|2016||||? million|
 |[[ResNet-50]]|2015||||50 million|
 |[[ResNext]]|2016||||? million|
-|[[DenseNet]]-100|2016||||0.8 million|
-|[[DenseNet]]-250|2016||||15.3 million|
-|[[DenseNet]]-190|2016||||40 million|
+|[[DenseNet]]-100|2018||||0.8 million|
+|[[DenseNet]]-250|2018||||15.3 million|
+|[[DenseNet]]-190|2018||||40 million|
 |[[EfficientNet]]|2019||||? million|
 
 ![Complexity](https://www.topbots.com/wp-content/uploads/2017/03/cnn_operations_600px_web.png)
