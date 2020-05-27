@@ -1,5 +1,7 @@
 ## About
-* TBD
+* Validation set is used for tuning the parameters of a model.
+### Relationship between training, validation and test set
+![](https://i.stack.imgur.com/osBuF.png)
 ## FAQ
 * What is the use of validation set?
 * What is the difference between test set and validation set?
