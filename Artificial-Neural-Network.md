@@ -3,5 +3,6 @@
 ## FAQ
 - What is ANN?
 - How is it related to biological neurons?
+- What are the different types of ANN?
 ## See also
 * [[CNN]] 
