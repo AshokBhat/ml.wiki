@@ -7,4 +7,5 @@
 * [[ResNet-50]]: Top-5 Accuracy: 92.9%
 * [[ResNeXt]]50_32x4d: Top-5 Accuracy: 93.7%
 
-
+## See also
+* [[Top-1 accuracy]]
