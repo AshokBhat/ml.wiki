@@ -1,8 +1,6 @@
 ## About
-## Description
-* TBD
+![](https://developers.google.com/machine-learning/glossary/images/AnimatedConvolution.gif)
 ## FAQ
-- **Q1**?
-  - A1
+* What is a convolutional filter?
 ## See also
-* [[Template]] 
+* [[CNN]] 
