@@ -1,5 +1,5 @@
 ## About
-* Dense Convolutional Network
+* Dense Convolutional Network, a form of [[CNN]]
 ### Variants
 * DenseNet-100
 * DenseNet-190
