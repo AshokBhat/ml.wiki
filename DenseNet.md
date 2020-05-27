@@ -9,7 +9,7 @@
 * Is DenseNet better than ResNet?
 
 ## Paper
-* Densely Connected Convolutional Networks - https://arxiv.org/pdf/1608.06993.pdf
+* Densely Connected Convolutional Networks - https://arxiv.org/pdf/1608.06993v3.pdf
 ## See also
 * [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] 
 * [[MobileNets]] | [[DenseNet]] | [[ResNeXt]]
