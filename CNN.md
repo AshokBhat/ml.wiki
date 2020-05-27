@@ -18,7 +18,7 @@
 |[[Inception]] V1|2014||||5 million|
 |[[Inception]] V3|2015||||23 million|
 |[[Inception]] V4|2016||||? million|
-|[[ResNet-50]]|2015||||50 million|
+|[[ResNet-50]]|2015|75.8%|92.9%|50|50 million|
 |[[ResNext]]|2016||||? million|
 |[[DenseNet]]-100|2016||||0.8 million|
 |[[DenseNet]]-250|2016||||15.3 million|
