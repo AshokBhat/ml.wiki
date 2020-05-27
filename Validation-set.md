@@ -8,4 +8,4 @@
 * How do you split a training and validation set?
 
 ## See also
-* [[Train]] 
+* [[Test set]] | [[Validation set]] | [[Training set]]
