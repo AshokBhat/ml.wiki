@@ -13,3 +13,4 @@
 
 ## See also
 * [[Average pooling]]
+* [[CNN]]
