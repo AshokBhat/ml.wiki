@@ -19,8 +19,8 @@
 |[[Inception]] V3|2015|77.9%|93.7%||23 million|
 |[[Inception]] V4|2016||||? million|
 |[[ResNet-50]]|2015|75.8%|92.9%|50|25 million|
-|[[MobileNets]]||70.4%|	89.5%||	4.2 million|
-|[[MobileNets]]V2||71.3%|90.1%||	3.5 million|
+|[[MobileNets]]|2017|70.4%|89.5%||4.2 million|
+|[[MobileNets]]V2|2018|71.3%|90.1%||3.5 million|
 |[[ResNext]]|2016||||? million|
 |[[EfficientNet]] B0|2019||||5.3 million|
 |[[EfficientNet]] B7|2019||||66 million|
