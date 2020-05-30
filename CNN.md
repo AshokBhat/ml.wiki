@@ -1,6 +1,7 @@
 ## About
 * A class of [[deep neural network]]s
 * Most commonly applied to analyzing visual imagery
+* Also called ConvNet
 
 ## Illustration
 ![](https://miro.medium.com/max/720/1*vkQ0hXDaQv57sALXAJquxA.jpeg)
