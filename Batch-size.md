@@ -1,9 +1,9 @@
 ## Description
-* The number of examples in a [[batch]]. 
-* Batch size is usually fixed during [[training]] and [[inference]]
+* Number of examples in a [[batch]]. 
+* Usually fixed during the process of [[training]] and [[inference]]
 ## Typical sizes
-* SGD - 1
-* Otherwise Batch size of a [[mini-batch]] is usually between 10 and 1000
+* [[SGD|Stochastic Gradient Descent]] - 1
+* [[Mini-batch]] - usually between 10 and 1000
 ## See also
 * [[Training]]
-* [[Batch]] | [[Batch size]] | [[Iteration]] | [[Forward pass]] | [[Backpropagation]]
+* [[Batch]] | [[Batch size]] [[Mini-Batch]] | [[Iteration]] | [[Forward pass]] | [[Backpropagation]]
