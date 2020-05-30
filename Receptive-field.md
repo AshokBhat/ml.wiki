@@ -4,7 +4,7 @@
 * Increases exponentially when stacking across convolutions.
 
 ## FAQ
-* What is the receptive field in CNN?
+* What is the receptive field in [[CNN]]?
 * How does the receptive field change with the stacking of convolutional layers?
 
 ## See also
