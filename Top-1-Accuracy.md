@@ -1,5 +1,5 @@
 ## About
-Accuracy (in % terms) if the target label is the top prediction
+Accuracy(in %) if the target [[label]] is the top prediction
 
 ## Image classification
 |Network | Top-1 Accuracy|
