@@ -37,6 +37,7 @@
 * [[TensorFlow Versions]]
 * [[TFRT]] | [[MLIR]] 
 * [[TensorBoard]] [[TensorFlow Hub]]
+* [[Eigen]] | [[MKL-DNN]]
 
 ## Companies
 * [[Google]] | [[Facebook]] | [[Microsoft]] | [[Amazon]]
