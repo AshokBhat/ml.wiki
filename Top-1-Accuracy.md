@@ -8,6 +8,7 @@ Accuracy if the target label is the top prediction
 |[[VGG]]16|70.5%|
 |[[ResNet-50]]|75.8%|
 |[[ResNeXt]]50_32x4d|  77.62%|
+|[[EfficientNet]]-B4| 82.6%|
 
 ![Top-1 chart](https://www.topbots.com/wp-content/uploads/2017/03/cnn_accuracy_comparison_600px_web.png)
 ![](https://venturebeat.com/wp-content/uploads/2019/05/image3-1.png)
