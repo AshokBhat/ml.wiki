@@ -11,6 +11,7 @@
 * [[Image classification]]
 * [[Natural language processing]]
 ## Common architectures
+![](https://venturebeat.com/wp-content/uploads/2019/05/image3-1.png)
 ![Complexity](https://www.topbots.com/wp-content/uploads/2017/03/cnn_operations_600px_web.png)
 
 |Name|Year|[[Top-1 accuracy]]|[[Top-5 accuracy]]|[[Layer]]s|[[Parameter]]s| FLOP(s)|
