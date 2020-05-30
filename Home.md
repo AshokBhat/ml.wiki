@@ -11,6 +11,7 @@
 * [[Dataset]] | [[Feature]] | [[Label]] | [[Example]] | [[Labeled example]] | [[Unlabeled example]]
 * [[Neural network]] : [[Neuron]] | [[Perceptron]] | [[Weight]] | [[Bias]] | [[Activation function]] | [[Layer]] | [[Depth]] 
 * [[Batch]] | [[Iteration]] | [[Loss]] | [[Loss function]] | [[Backpropagation]] | [[Forward pass]]
+* [[Batch]] | [[Mini-Batch]] | [[Batch Size]] | [[Iteration]] 
 * [[Hyperparameter]] : [[Learning rate]] | [[Epoch]]
 * [[Overfitting]] | [[Underfitting]]
 * [[Regularization]] | [[Dropout]]
