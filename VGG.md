@@ -25,7 +25,7 @@ Built using:
 
 ## Paper
 * https://arxiv.org/pdf/1409.1556.pdf
-* Title: VERY DEEP CONVOLUTIONAL NETWORKS FOR LARGE-SCALE IMAGE RECOGNITION
+* Title: Very deep convolutional networks for large-scale image recognition
 * Abstract
 
 > In this work we investigate the effect of the [[convolutional network|CNN]] depth on its [[accuracy]] in the large-scale image recognition setting. 
