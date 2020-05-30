@@ -24,7 +24,8 @@ Built using:
 * Max pooling layers (used only 2*2 size)
 * Fully connected layers at end
 * Total 16 layers
-
+## Architecture
+![](https://miro.medium.com/max/720/0*6D4Lp74Md6PiRvI8.png)
 ##  See also 
 * [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] 
 * [[MobileNets]] | [[DenseNet]] | [[ResNeXt]]
