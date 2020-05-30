@@ -4,7 +4,7 @@
 * Then, the [[partial derivative]] of the error with respect to each [[parameter]] is calculated in a [[backward pass]] through the [[graph]].
 ## FAQ
 * What is backpropogation?
-* When it is used during training?
+* When it is used during [[training]]?
 ## See also
 * [[Gradient descent]]
 * [[Batch]] | [[Batch size]] | [[Mini-Batch]] | [[Iteration]] | [[Forward pass]] | [[Backpropagation]] 
