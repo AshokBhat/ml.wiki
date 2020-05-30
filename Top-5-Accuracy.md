@@ -1,5 +1,5 @@
 ## About
-* Percentage times the target label is one of the top 5 predictions
+* Accuracy (in % terms) of the target label being amongst the top 5 predictions
 
 ## Image classification  
 |Network| Top-5 accuracy|
