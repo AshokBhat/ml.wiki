@@ -23,7 +23,8 @@
 |[[MobileNets]]V2|2018|71.3%|90.1%||3.5 million|
 |[[ResNext]]|2016||||? million|
 |[[EfficientNet]] B0|2019||||5.3 million|
-|[[EfficientNet]] B7|2019||||66 million|
+|[[EfficientNet]] B4|2019|82.6%|||? million|
+|[[EfficientNet]] B7|2019|84.4%|97.1%||66 million|
 
 ![Complexity](https://www.topbots.com/wp-content/uploads/2017/03/cnn_operations_600px_web.png)
 
