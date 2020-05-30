@@ -11,7 +11,9 @@
 * [[Image classification]]
 * [[Natural language processing]]
 ## Common architectures
-|Name|Year|[[Top-1|Top-1 accuracy]]|[[Top-5|Top-5 accuracy]]|[[Layer]]s|[[Parameter]]s| FLOP(s)|
+![Complexity](https://www.topbots.com/wp-content/uploads/2017/03/cnn_operations_600px_web.png)
+
+|Name|Year|[[Top-1 accuracy]]|[[Top-5 accuracy]]|[[Layer]]s|[[Parameter]]s| FLOP(s)|
 |-|-|-|-|-|-|-|
 |[[AlexNet]]|2012|57.0%|80.3%|8|60M|-|
 |[[VGG]]-16|2014|71.3%|90.1%||138M|-|
@@ -37,7 +39,6 @@
 |[[EfficientNet]]-B6 |2019|84.2%| 96.8%|| 43M| 19B|
 |[[EfficientNet]]-B7 |2019|84.4%| 97.1%|| 66M| 37B|
 
-![Complexity](https://www.topbots.com/wp-content/uploads/2017/03/cnn_operations_600px_web.png)
 
 ## See Also 
 * [[ResNet]] | [[Inception]] | [[VGG]] | [[AlexNet]] | [[DenseNet]] | [[MobileNets]]
