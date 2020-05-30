@@ -4,4 +4,4 @@
 * Much more efficient to calculate the loss on a mini-batch than on the full training data.
 
 ## See also
-* [[Batch]] | [[Batch size]] [[Mini-Batch]] | [[Iteration]] | [[Forward pass]] | [[Backpropagation]]
+* [[Batch]] | [[Batch size]] | [[Mini-Batch]] | [[Iteration]] | [[Forward pass]] | [[Backpropagation]]
