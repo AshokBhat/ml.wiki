@@ -33,8 +33,10 @@
 * Compiler tech: [[MLIR]] | [[TensorFlow XLA]] | [[TVM]]
 
 ## TensorFlow related
-* [[TensorFlow]] | [[TensorFlow.js]] | [[TensorFlow Lite]]
+* [[TensorFlow]] | [[TensorFlow.js]] | [[TensorFlow Lite]] | [[TensorFlow Serving]]
+* [[TensorFlow Versions]]
 * [[TFRT]] | [[MLIR]] 
+* [[TensorBoard]] [[TensorFlow Hub]]
 
 ## Companies
 * [[Google]] | [[Facebook]] | [[Microsoft]] | [[Amazon]]
