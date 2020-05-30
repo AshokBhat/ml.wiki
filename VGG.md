@@ -20,7 +20,7 @@
 
 ##  Components
 Built using:
-* [[Convolution layer]]s (used only 3*3 size )
+* [[Convolutional layer]]s (used only 3*3 size )
 * [[Max pooling]] layers (used only 2*2 size)
 * [[Fully connected layer]]s at end
 * Total 16 layers
