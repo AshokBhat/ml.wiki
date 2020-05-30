@@ -4,4 +4,4 @@
 ## FAQ
 - 
 ## See also
-* [[Template]] 
+* [[Image Classification]] 
