@@ -11,7 +11,7 @@
 * [[Image classification]]
 * [[Natural language processing]]
 ## Common architectures
-|Name|Year|Top-1|Top-5|[[Layer]]s|[[Parameter]]s| FLOP(s)|
+|Name|Year|[[Top-1|Top-1 accuracy]]|[[Top-5|Top-5 accuracy]]|[[Layer]]s|[[Parameter]]s| FLOP(s)|
 |-|-|-|-|-|-|-|
 |[[AlexNet]]|2012|57.0%|80.3%|8|60M|-|
 |[[VGG]]-16|2014|71.3%|90.1%||138M|-|
