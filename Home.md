@@ -35,8 +35,8 @@
 ## TensorFlow related
 * [[TensorFlow]] | [[TensorFlow.js]] | [[TensorFlow Lite]] | [[TensorFlow Serving]]
 * [[TensorFlow Versions]]
-* [[TFRT]] | [[MLIR]] 
-* [[TensorBoard]] [[TensorFlow Hub]]
+* [[TFRT]] | [[MLIR]]  | [[TensorFlow XLA]]
+* [[TensorBoard]] | [[TensorFlow Hub]]
 * [[Eigen]] | [[MKL-DNN]]
 
 ## Companies
