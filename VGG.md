@@ -20,9 +20,9 @@
 
 ##  Components
 Built using:
-* Convolutions layers (used only 3*3 size )
-* Max pooling layers (used only 2*2 size)
-* Fully connected layers at end
+* [[Convolution layer]]s (used only 3*3 size )
+* [[Max pooling]] layers (used only 2*2 size)
+* [[Fully connected layer]]s at end
 * Total 16 layers
 ## Architecture
 ![](https://miro.medium.com/max/720/0*6D4Lp74Md6PiRvI8.png)
