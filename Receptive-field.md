@@ -1,5 +1,5 @@
 ## About
-* The part of the image that is visible to one [[convolution]] filter at a time. 
+[[Receptive Field]] in [[CNN]] - the part of the image that is visible to one [[convolution]] filter at a time. 
 
 ![](https://miro.medium.com/max/720/1*HkOWwaev0UzL2nOAsKMPfQ.png)
 
