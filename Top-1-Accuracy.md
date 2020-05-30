@@ -2,7 +2,7 @@
 Accuracy (in %) if the target [[label]] is the top prediction
 
 ## Image classification
-|Network | Top-1 Accuracy|
+|Network ([[CNN]]) | Top-1 Accuracy|
 |--------|---------------|
 |[[AlexNet]]| 57.0% |
 |[[VGG]]16|70.5%|
@@ -15,4 +15,5 @@ Accuracy (in %) if the target [[label]] is the top prediction
 
 ## See also 
 * [[Top-5 Accuracy]]
+* [[CNN]]
 
