@@ -7,3 +7,4 @@
 * When it is used during training?
 ## See also
 * [[Gradient descent]]
+* [[Batch]] | [[Batch size]] | [[Mini-Batch]] | [[Iteration]] | [[Forward pass]] | [[Backpropagation]] 
