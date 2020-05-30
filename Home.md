@@ -32,6 +32,10 @@
 * [[BLAS]] libraries: [[Eigen]] | [[OpenBLAS]] | [[MKL]] | [[BLIS]] | [[cuBLAS]]
 * Compiler tech: [[MLIR]] | [[TensorFlow XLA]] | [[TVM]]
 
+## TensorFlow related
+* [[TensorFlow]] | [[TensorFlow.js]] | [[TensorFlow Lite]]
+* [[TFRT]] | [[MLIR]] 
+
 ## Companies
 * [[Google]] | [[Facebook]] | [[Microsoft]] | [[Amazon]]
 * [[Arm]] | [[AMD]] | [[Intel]] | [[Nvidia]]
