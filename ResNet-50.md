@@ -20,7 +20,6 @@
 
 ### Graph
 ![](https://eenews.cdnartwhere.eu/sites/default/files/styles/inner_article/public/sites/default/files/images/resnet50_630.jpg)
-![](https://media.springernature.com/full/springer-static/image/art%3A10.1007%2Fs00330-019-06318-1/MediaObjects/330_2019_6318_Fig1a_HTML.png)
 ## See also
 * [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] 
 * [[MobileNets]] | [[DenseNet]] | [[ResNeXt]]
