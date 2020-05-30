@@ -15,8 +15,11 @@
 ### Performance
 * [[ResNet-50 Performance]]
 
-## Example code
+### Example code
 * [[Arm Compute Library]] - [Example code](https://review.mlplatform.org/plugins/gitiles/ml/ComputeLibrary/+/refs/heads/master/examples/graph_resnet50.cpp)
+
+### Graph
+![](https://eenews.cdnartwhere.eu/sites/default/files/styles/inner_article/public/sites/default/files/images/resnet50_630.jpg)
 
 ## See also
 * [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] 
