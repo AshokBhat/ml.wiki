@@ -1,26 +1,24 @@
 ### [[Machine learning]]
 
 * [[Training]] | [[Inference]] 
+* Types: [[Supervised Learning]] | [[Unsupervised Learning]] | [[Federated learning]] | [[Reinforcement learning]]
 * [[Supervised Learning]] : [[Classification]] | [[Regression]] 
 * [[Unsupervised Learning]] : [[Clustering]] 
-* [[Federated learning]] | [[Reinforcement learning]]
-* [[Image classification]] | [[Object detection]]
+### Applications
+* [[Image classification]] | [[Object detection]] | [[Face detection]]
 
 ### Terms
 * [[Model]] | [[Parameter]] | [[Prediction]]
 * [[Dataset]] | [[Feature]] | [[Label]] | [[Example]] | [[Labeled example]] | [[Unlabeled example]]
 * [[Neural network]] : [[Neuron]] | [[Perceptron]] | [[Weight]] | [[Bias]] | [[Activation function]] | [[Layer]] | [[Depth]] 
-* [[Batch]] | [[Iteration]] | [[Loss]] | [[Loss function]] | [[Backpropagation]] | [[Forward pass]]
-* [[Batch]] | [[Mini-Batch]] | [[Batch Size]] | [[Iteration]] 
-* [[Hyperparameter]] : [[Learning rate]] | [[Epoch]]
-* [[Overfitting]] | [[Underfitting]]
-* [[Regularization]] | [[Dropout]]
+* Training: [[Batch]] | | [[Mini-Batch]] | [[Batch Size]] | [[Iteration]] | [[Loss]] | [[Loss function]] | [[Backpropagation]] | [[Forward pass]]
+* Training [[Hyperparameter]] : [[Learning rate]] | [[Epoch]]
+* Training : [[Overfitting]] | [[Underfitting]]
+* Training [[Regularization]] | [[Dropout]]
 * [[Quantization]]
 * Networks: [[CNN]] | [[RNN]]
 * Data formats : [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
-
-### ML benchmarks
-* [[Image classification]]: [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] | [[MobileNet]] | [[DenseNet]] | [[ResNeXt]] | [[EfficientNet]]
+* [[Image classification]]: [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] | [[EfficientNet]] 
 * [[NLP|Natural language processing]]: [[BERT]]
 * [[MLPerf]] : [[MLPerf Inference]] | [[MLPerf Training]]
 * Data sets : [[MNIST]] | [[ImageNet]] | [[COCO]] | [[PASCAL VOC]] | [[CIFAR]]
