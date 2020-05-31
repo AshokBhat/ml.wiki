@@ -16,6 +16,5 @@
 > We present extensive experiments on resource and accuracy tradeoffs and show strong performance compared to other popular models on [[ImageNet]] classification. We then demonstrate the effectiveness of MobileNets across a wide range of applications and use cases including [[object detection]], fine-grain classification, face attributes, and large scale geo-localization
 
 ## See also
-* [[MobileNets]]
+* [[MobileNets]] | [[MobileNet v1]] | [[MobileNet v2]]
 * [[ResNet-50]]
-* [[ResNext]]
