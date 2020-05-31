@@ -11,6 +11,9 @@
 * [[Image classification]]
 * [[Natural language processing]]
 ## Common architectures
+* State-of-the-art : [[AlexNet]]| [[VGG]] | [[ResNet]] | [[Inception]] | [[EfficientNet]]
+* Others: [[DenseNet]] | [[MobileNet]] | [[ResNext]]
+### Characterstics
 ![](https://venturebeat.com/wp-content/uploads/2019/05/image3-1.png)
 ![Complexity](https://www.topbots.com/wp-content/uploads/2017/03/cnn_operations_600px_web.png)
 
@@ -42,6 +45,4 @@
 
 
 ## See Also 
-* [[ResNet]] | [[Inception]] | [[VGG]] | [[AlexNet]] | [[DenseNet]] | [[MobileNet]]
-* [[ResNext]] | [[EfficientNet]]
 * [[Recurrent neural network|RNN]]
