@@ -1,36 +1,44 @@
 ### [[Machine learning]]
-
 * [[Training]] | [[Inference]] 
 * Types: [[Supervised Learning]] | [[Unsupervised Learning]] | [[Federated learning]] | [[Reinforcement learning]]
 * [[Supervised Learning]] : [[Classification]] | [[Regression]] 
 * [[Unsupervised Learning]] : [[Clustering]] 
+* Networks: [[CNN]] | [[RNN]]
+* [[Quantization]]
+
 ### Applications
 * [[Image classification]] | [[Object detection]] | [[Face detection]] | [[NLP]] | [[Speech recognition]]
 
-### Terms
-* [[Model]] | [[Parameter]] | [[Prediction]]
-* [[Dataset]] | [[Feature]] | [[Label]] | [[Example]] | [[Labeled example]] | [[Unlabeled example]]
-* [[Neural network]] : [[Neuron]] | [[Perceptron]] | [[Weight]] | [[Bias]] | [[Activation function]] | [[Layer]] | [[Depth]] 
-* Training: [[Batch]] | | [[Mini-Batch]] | [[Batch Size]] | [[Iteration]] | [[Loss]] | [[Loss function]] | [[Backpropagation]] | [[Forward pass]]
-* Training [[Hyperparameter]] : [[Learning rate]] | [[Epoch]]
-* Training : [[Overfitting]] | [[Underfitting]]
-* Training [[Regularization]] | [[Dropout]]
-* [[Quantization]]
-* Networks: [[CNN]] | [[RNN]]
+### Common terms
+* [[Model]] : [[Parameter]] | [[Layer]] | [[Accuracy]]
+* [[Neural network]] : [[Neuron]] | [[Perceptron]] | [[Weight]] | [[Bias]] | [[Activation function]] | [[Depth]] 
+* [[Dataset]] : [[Feature]] | [[Label]] 
 * Data formats : [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
+
+### Training terms
+* [[Example]] : [[Labeled example]] | [[Unlabeled example]]
+* [[Loss]] : [[Loss function]] 
+* Passes : [[Backpropagation]] | [[Forward pass]] 
+* Algorithm: [[Gradient Descent]] | [[SGD]]
+* [[Batch]] : [[Mini-Batch]] | [[Batch Size]] | [[Iteration]]
+* [[Hyperparameter]] : [[Learning rate]] | [[Epoch]]
+* [[Overfitting]] | [[Underfitting]]
+* [[Regularization]] : [[Dropout]]
+
+### State-of-the-art and benchmarks
 * [[Image classification]]: [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] | [[EfficientNet]] 
 * [[NLP|Natural language processing]]: [[BERT]]
 * [[MLPerf]] : [[MLPerf Inference]] | [[MLPerf Training]]
 * Data sets : [[MNIST]] | [[ImageNet]] | [[COCO]] | [[PASCAL VOC]] | [[CIFAR]]
 
-### ML Software
+## ML Software
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
 * [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]
 * Libraries: [[cuDNN]] | [[MKL-DNN]] | [[Arm Compute Library]]
 * [[BLAS]] libraries: [[Eigen]] | [[OpenBLAS]] | [[MKL]] | [[BLIS]] | [[cuBLAS]]
 * Compiler tech: [[MLIR]] | [[TensorFlow XLA]] | [[TVM]]
 
-## TensorFlow related
+### TensorFlow related
 * [[TensorFlow]] | [[TensorFlow.js]] | [[TensorFlow Lite]] | [[TensorFlow Serving]]
 * [[TensorFlow Versions]]
 * [[TFRT]] | [[MLIR]]  | [[TensorFlow XLA]]
