@@ -7,7 +7,7 @@
 
 ### Applications
 * Unsegmented, connected handwriting recognition
-* Speech recognition
+* [[Speech recognition]]
 
 ### See also
 * [[CNN]]
