@@ -22,4 +22,4 @@
 ![](https://eenews.cdnartwhere.eu/sites/default/files/styles/inner_article/public/sites/default/files/images/resnet50_630.jpg)
 ## See also
 * [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] 
-* [[MobileNets]] | [[DenseNet]] | [[ResNeXt]]
+* [[MobileNet]] | [[DenseNet]] | [[ResNeXt]]

@@ -29,5 +29,5 @@
 
 ## See also
 * [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] 
-* [[MobileNets]] | [[DenseNet]] | [[ResNeXt]]
+* [[MobileNet]] | [[DenseNet]] | [[ResNeXt]]
 * [[ResNet-50]] | [[ResNet-50 Performance]]

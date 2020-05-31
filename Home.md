@@ -20,7 +20,7 @@
 * Data formats : [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
 
 ### ML benchmarks
-* [[Image classification]]: [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] | [[MobileNets]] | [[DenseNet]] | [[ResNeXt]] | [[EfficientNet]]
+* [[Image classification]]: [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] | [[MobileNet]] | [[DenseNet]] | [[ResNeXt]] | [[EfficientNet]]
 * [[NLP|Natural language processing]]: [[BERT]]
 * [[MLPerf]] : [[MLPerf Inference]] | [[MLPerf Training]]
 * Data sets : [[MNIST]] | [[ImageNet]] | [[COCO]] | [[PASCAL VOC]] | [[CIFAR]]

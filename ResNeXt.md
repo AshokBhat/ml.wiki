@@ -9,4 +9,4 @@
 
 ## See also
 * [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] 
-* [[MobileNets]] | [[DenseNet]] | [[ResNeXt]]
+* [[MobileNet]] | [[DenseNet]] | [[ResNeXt]]

@@ -12,4 +12,4 @@
 
 ## See also 
 * [[MLPerf Inference]]
-* [[ResNet-50]] | [[MobileNets]] | [[SSD]]
+* [[ResNet-50]] | [[MobileNet]] | [[SSD]]

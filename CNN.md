@@ -19,8 +19,8 @@
 |[[AlexNet]]|2012|57.0%|80.3%|8|60M|-|
 |[[VGG]]-16|2014|71.3%|90.1%||138M|-|
 |[[VGG]]-19|?|71.3%|90.0%||143M|-|
-|[[MobileNets]]|2017|70.4%|89.5%||4.2M|-|
-|[[MobileNets]]V2|2018|71.3%|90.1%||3.5M|-|
+|[[MobileNet]]|2017|70.4%|89.5%||4.2M|-|
+|[[MobileNet]]V2|2018|71.3%|90.1%||3.5M|-|
 |[[ResNet-50]]    |2016| 76.0% |93.0%| 50 |26M |4.1B |
 |[[ResNet]]-152   |2016| 77.8% |93.8%| |60M |11B |
 |[[DenseNet]]-169 |2017| 76.2% |93.2%| |14M |3.5B |
@@ -42,6 +42,6 @@
 
 
 ## See Also 
-* [[ResNet]] | [[Inception]] | [[VGG]] | [[AlexNet]] | [[DenseNet]] | [[MobileNets]]
+* [[ResNet]] | [[Inception]] | [[VGG]] | [[AlexNet]] | [[DenseNet]] | [[MobileNet]]
 * [[ResNext]] | [[EfficientNet]]
 * [[Recurrent neural network|RNN]]

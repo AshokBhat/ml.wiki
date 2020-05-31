@@ -22,6 +22,6 @@ also present several new streamlined architectures for both residual and non-res
 classification (CLS) challenge.
 
 ## See also
-* [[ResNet]] | [[Inception]] | [[VGG]] | [[AlexNet]] | [[DenseNet]] | [[MobileNets]]
+* [[ResNet]] | [[Inception]] | [[VGG]] | [[AlexNet]] | [[DenseNet]] | [[MobileNet]]
 * [[ResNext]]
 
