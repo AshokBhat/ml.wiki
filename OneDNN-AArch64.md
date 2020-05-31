@@ -12,6 +12,18 @@
 |-|-|-|
 |2.x   | 2020 | ?| 
 
+### Build steps
+* Prepare build space
+> mkdir -p build && cd build
+
+* Configure
+> cmake .. -DCMAKE_SYSTEM_PROCESSOR=AARCH64 
+
+### Benchmarking
+* Run [[RESNET-50]] benchmark
+> tests/benchdnn/benchdnn --conv --cfg=f32 --batch=../tests/benchdnn/inputs/conv/shapes_resnet_50
+
+
 ## See Also
 * [[OneDNN]]
 * [[ArmNN]]
