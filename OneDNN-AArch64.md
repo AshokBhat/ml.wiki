@@ -10,7 +10,7 @@
 |1.2.x | Jan 20|No support|
 |1.3.x | Apr 20|No support|
 |1.4.x | Apr 20|No support|
-|1.5.x | H2 CY20|No support|
+|1.5.x | H2 CY20|Yes|
 |-|-|-|
 |2.x   | 2020 | ?| 
 
