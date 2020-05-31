@@ -5,7 +5,7 @@
 * [[Supervised Learning]] : [[Classification]] | [[Regression]] 
 * [[Unsupervised Learning]] : [[Clustering]] 
 ### Applications
-* [[Image classification]] | [[Object detection]] | [[Face detection]]
+* [[Image classification]] | [[Object detection]] | [[Face detection]] | [[NLP]]
 
 ### Terms
 * [[Model]] | [[Parameter]] | [[Prediction]]
