@@ -5,3 +5,4 @@
 * How is it related to [[face detection]]?
 ## See also
 * [[Object detection]] 
+* [[Face detection]]
