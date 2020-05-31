@@ -1,21 +1,20 @@
-### [[Machine learning]]
-* [[Training]] | [[Inference]] 
-* Types: [[Supervised Learning]] | [[Unsupervised Learning]] | [[Federated learning]] | [[Reinforcement learning]]
-* [[Supervised Learning]] : [[Classification]] | [[Regression]] 
-* [[Unsupervised Learning]] : [[Clustering]] 
-* Networks: [[CNN]] | [[RNN]]
-* [[Quantization]]
+## [[Machine learning]]
 
 ### Applications
 * [[Image classification]] | [[Object detection]] | [[Face detection]] | [[NLP]] | [[Speech recognition]]
 
 ### Common terms
+* [[Training]] | [[Inference]] 
 * [[Model]] : [[Parameter]] | [[Layer]] | [[Accuracy]]
 * [[Neural network]] : [[Neuron]] | [[Perceptron]] | [[Weight]] | [[Bias]] | [[Activation function]] | [[Depth]] 
 * [[Dataset]] : [[Feature]] | [[Label]] 
 * Data formats : [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
+* Networks: [[CNN]] | [[RNN]]
 
 ### Training terms
+* Learning types: [[Supervised | Supervised Learning]] | [[Unsupervised | Unsupervised Learning]] | [[Federated | Federated learning]] | [[Reinforcement | Reinforcement learning]]
+* [[Supervised Learning]] : [[Classification]] | [[Regression]] 
+* [[Unsupervised Learning]] : [[Clustering]] 
 * [[Example]] : [[Labeled example]] | [[Unlabeled example]]
 * [[Loss]] : [[Loss function]] 
 * Passes : [[Backpropagation]] | [[Forward pass]] 
@@ -24,6 +23,7 @@
 * [[Hyperparameter]] : [[Learning rate]] | [[Epoch]]
 * [[Overfitting]] | [[Underfitting]]
 * [[Regularization]] : [[Dropout]]
+* [[Quantization]]
 
 ### State-of-the-art and benchmarks
 * [[Image classification]]: [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] | [[EfficientNet]] 
