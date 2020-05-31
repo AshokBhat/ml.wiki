@@ -17,7 +17,7 @@
 * [[Unsupervised Learning]] : [[Clustering]] 
 * [[Example]] : [[Labeled example]] | [[Unlabeled example]]
 * [[Loss]] : [[Loss function]] 
-* Passes : [[Backpropagation]] | [[Forward pass]] 
+* Passes : [[Backpropagation]] | [[Forward pass]] | [[Backward pass]]
 * Algorithm: [[Gradient Descent]] | [[SGD]]
 * [[Batch]] : [[Mini-Batch]] | [[Batch Size]] | [[Iteration]]
 * [[Hyperparameter]] : [[Learning rate]] | [[Epoch]]
