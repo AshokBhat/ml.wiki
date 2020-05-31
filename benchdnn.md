@@ -1,8 +1,6 @@
-## About
 ## Description
-* TBD
+* [[benchdnn]] is a standalone correctness and performance benchmark for [[oneDNN]]
 ## FAQ
-- **Q1**?
-  - A1
+- 
 ## See also
 * [[OneDNN]] 
