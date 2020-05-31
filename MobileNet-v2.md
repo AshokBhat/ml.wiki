@@ -1,5 +1,5 @@
 ## About
-* MobileNet's second version - from [[Google]]
+* [[MobileNets]] second version - from [[Google]]
 * From the launch blog
 > MobileNetV2 is a significant improvement over MobileNetV1 and pushes the state of the art for mobile visual recognition including [[image classification]], [[object detection]] and [[semantic segmentation]].
 ## Performance
