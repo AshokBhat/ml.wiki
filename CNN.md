@@ -1,15 +1,10 @@
 ## About
-* A class of [[deep neural network]]s
-* Most commonly applied to analyzing visual imagery
+* A class of [[deep neural network]]s, commonly applied to analyzing visual imagery
 * Also called ConvNet
+* Applications: Image and video recognition | Recommender systems | [[Image classification]] | [[NLP]]
 
 ## Illustration
 ![](https://miro.medium.com/max/720/1*vkQ0hXDaQv57sALXAJquxA.jpeg)
-## Applications
-* Image and video recognition
-* Recommender systems
-* [[Image classification]]
-* [[Natural language processing]]
 ## Common architectures
 * State-of-the-art : [[AlexNet]]| [[VGG]] | [[ResNet]] | [[Inception]] | [[EfficientNet]]
 * Others: [[DenseNet]] | [[MobileNet]] | [[ResNext]]
