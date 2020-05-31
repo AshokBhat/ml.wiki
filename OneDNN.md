@@ -1,1 +1,68 @@
-See [[MKL DNN]]
+## About
+* DNN performance primitives library for [[Intel]] hardware
+* `C` and `C++` APIs
+* Open Source GitHub project, `Apache 2.0` license. 
+* Detects ISA at runtime and uses JIT code-gen
+* Renamed to [[DNNL]] and now [[OneDNN]]
+
+### Versions
+|Version| Release date|Notes|
+|-|-|-|
+|0.21.x| May 20| MKL-DNN series|
+|-|-|-|
+|1.0.x | Jul 19| Removed dependency to MKL|
+|1.1.x | Oct 19 | Renamed to DNNL|
+|1.2.x | Jan 20||
+|1.3.x | Apr 20||
+|1.4.x | Apr 20||
+|-|-|-|
+|2.x   | 2020 | GPU support| 
+
+### Relationship with Intel MKL
+* 0.21.x - Could use Intel MKL for faster GEMMs on older platforms.
+* 1.x onwards - Does not use MKL anymore. 
+    - `MKLDNN_USE_MKL` is not applicable anymore.
+
+### Floating point support
+* No support for [[FP16]]
+* Supports [[Bfloat16]], [[FP32]] and [[INT8]]
+
+### Prebuilt containers with frameworks and DNNL
+* [AWS DL AMI images](https://docs.aws.amazon.com/dlami/latest/devguide/deep-learning-containers-images.html) - TF 1.12 onwards
+* [Intel Docker Hub images](https://hub.docker.com/r/intelaipg/intel-optimized-tensorflow)
+* [Google DL containers](https://cloud.google.com/ai-platform/deep-learning-containers/docs/choosing-container) - TF 1.14 onwards
+
+### Prebuilt versions
+* Downloads in the GitHub - Linux/Windows/Mac, GNU/Visual Studio C/C++ Compiler/ICC/Clang, [[OpenMP]]/TBB
+
+### Release contents (1.x series)
+* Size - 10-15MB  
+* Directory structure and contents
+    - lib - `libmkldnn.so`..
+    - include - `mkldnn.h`, `mkldnn.hpp`...
+    - examples - RNN/CNN inference/training FP32/BF16/INT8
+    - LICENSE, README.md
+
+### Why open source?
+["As we introduced DNN extensions to Intel MKL 2017, we realized that the area was changing very rapidly...we would like to...launch of Intel MKL-DNN, an open-source performance library for deep learning..."](https://01.org/mkl-dnn/overview)
+
+### Build and Test
+*  Clone repo
+`git clone https://github.com/intel/mkl-dnn.git`
+* Create build directory
+`cd mkl-dnn`
+`mkdir -p build`
+* Build
+`cd build`
+`cmake ..`
+`make -j`
+* Validate the build
+`make test`
+
+## See Also
+* [[cuDNN]]
+* [[ArmNN]]
+
+## Resources
+* When will mkl-dnn start supporting fp16 - https://github.com/intel/mkl-dnn/issues/417
+* Intel MKL-DNN does not use Intel MKL anymore - https://intel.github.io/mkl-dnn/dev_guide_transition_to_v1.html

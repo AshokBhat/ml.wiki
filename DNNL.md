@@ -1,1 +1,1 @@
-See [[MKL-DNN]]
+See [[OneDNN]]
