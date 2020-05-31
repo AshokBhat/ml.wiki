@@ -18,7 +18,7 @@
 * [[Example]] : [[Labeled example]] | [[Unlabeled example]]
 * [[Loss]] : [[Loss function]] 
 * Passes : [[Backpropagation]] | [[Forward pass]] | [[Backward pass]]
-* Algorithm: [[Gradient Descent]] | [[SGD]]
+* [[Gradient Descent]] algorithm:  [[SGD|Stochastic gradient descent]] | [[Batch|Batch gradient descent]] | [[Mini-batch|Mini-batch gradient descent]]
 * [[Batch]] : [[Mini-Batch]] | [[Batch Size]] | [[Iteration]]
 * [[Hyperparameter]] : [[Learning rate]] | [[Epoch]]
 * [[Overfitting]] | [[Underfitting]]
