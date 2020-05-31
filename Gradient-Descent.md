@@ -5,7 +5,7 @@
 * Descent defined by the negative of the [[gradient]]
 
 ### Usage
-* To update the parameters of the model
+* To update the [[parameter]]s of the model
 
 ### Types
 |Type| Examples per pass |
