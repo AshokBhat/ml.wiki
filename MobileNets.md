@@ -1,6 +1,7 @@
 ## About
-* A family of models that offer varying compute and accuracy options
-* Reduced complexity and parameters as compared to other models
+* A family of [[model]]s that offer varying compute and [[accuracy]] options
+* Reduced complexity and [[parameter]]s as compared to other [[model]]s
+
 ### Types
 * [[MobileNet-v1]] | [[MobileNet-v2]]
 
