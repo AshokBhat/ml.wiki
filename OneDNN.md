@@ -20,11 +20,11 @@
 |2.x   | 2020 | GPU support| 
 
 ### Upcoming releases
-|Version | Target release date| Branch cutoff|
-|-|-|-|
-|v1.5 | 19 Jun 20 (6/20)| 20 May 20|
-|v1.6 | 31 Jul 20 (7/20)| 01 Jul 20|
-|v1.7 | 15 Sep 20 (9/20)| 26 Aug 20|
+|Version | Release month | Target release date| Branch cutoff|
+|-|-|-|-|
+|v1.5 | 6/20 | 19 Jun 20| 20 May 20|
+|v1.6 | 7/20 | 31 Jul 20| 01 Jul 20|
+|v1.7 | 9/20 | 15 Sep 20| 26 Aug 20|
 
 ### Relationship with Intel MKL
 * 0.21.x - Could use Intel MKL for faster GEMMs on older platforms.
