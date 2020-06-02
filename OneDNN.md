@@ -9,22 +9,22 @@
 ### Versions
 |Version| Release date|Notes|
 |-|-|-|
-|0.21.x| May 20| MKL-DNN series|
+|0.21.x| 05/20| MKL-DNN series|
 |-|-|-|
-|1.0.x | Jul 19| Removed dependency to MKL|
-|1.1.x | Oct 19 | Renamed to DNNL|
-|1.2.x | Jan 20||
-|1.3.x | Apr 20||
-|1.4.x | Apr 20||
+|1.0.x | 07/19| Removed dependency to MKL|
+|1.1.x | 10/19 | Renamed to DNNL|
+|1.2.x | 01/20||
+|1.3.x | 04/20||
+|1.4.x | 04/20||
 |-|-|-|
 |2.x   | 2020 | GPU support| 
 
 ### Upcoming releases
 |Version | Target release date| Branch cutoff|
 |-|-|-|
-|v1.5 | 19 Jun 20| 20 May 20|
-|v1.6 | 31 Jul 20| 01 Jul 20|
-|v1.7 | 15 Sep 20| 26 Aug 20|
+|v1.5 | 19 Jun 20 (6/20)| 20 May 20|
+|v1.6 | 31 Jul 20 (7/20)| 01 Jul 20|
+|v1.7 | 15 Sep 20 (9/20)| 26 Aug 20|
 
 ### Relationship with Intel MKL
 * 0.21.x - Could use Intel MKL for faster GEMMs on older platforms.
