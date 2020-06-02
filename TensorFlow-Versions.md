@@ -1,11 +1,12 @@
 ## Versions
 |Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[DNNL]]| Numpy|
 |-|-|-|-|-|-|-|-|
-|Tip     | 15/05/20|-|May 20|3.0.0|0.21.2|1.4.0|-|
-|v2.2.0  | May 20 |New Profiler & ...| Feb 20|2.0.0|0.21.2|1.2.0|-|
-|v2.1.0  | Jan 20|Last Python 2 release|Dec 19|0.27.1|0.21.2|1.0.0|-|
-|v2.0.0  | Sep 19|Uses Keras API|Jul 19|0.26.1|0.20.3|1.0.0|-|
-|v1.15.0 | Oct 19|Last 1.x release|Sep 19|0.25.1|0.20.3|NA|-|
+|Tip     | 02/06/20|-|May 20|3.0.0|0.21.2|1.4.0|-|
+|v2.3.0  | 07/20? |Branching on June 22| May 20|3.0.0|0.21.2|1.4.0|-|
+|v2.2.0  | 05/20 |New Profiler & ...| Feb 20|2.0.0|0.21.2|1.2.0|-|
+|v2.1.0  | 01/20|Last Python 2 release|Dec 19|0.27.1|0.21.2|1.0.0|-|
+|v2.0.0  | 09/19|Uses Keras API|Jul 19|0.26.1|0.20.3|1.0.0|-|
+|v1.15.0 | 10/19|Last 1.x release|Sep 19|0.25.1|0.20.3|NA|-|
 
 ### TF 2.2.0 history
 |Version|Date|
