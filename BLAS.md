@@ -38,4 +38,5 @@
 
 
 ## See also
-* [[Eigen]] | [[OpenBLAS]]
+* [[Eigen]] | [[BLIS]] | [[MKL]] | [[OpenBLAS]] | [[CuBLAS]]
+* [[BLAS]]
