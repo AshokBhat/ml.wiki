@@ -1,5 +1,5 @@
 ## Batch gradient descent
-* Gradient descent where all input training examples are used in each iteration
+* Gradient descent where all input [[training]] [[example]]s are used in each [[iteration]]
 
 ## FAQ
 - What is batch gradient descent?
