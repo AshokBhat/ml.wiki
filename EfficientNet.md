@@ -20,6 +20,7 @@
 ## FAQ
 - What are EfficientNets?
 - How does their performance compare against previous CNN?
+
 ## See also
 * [[ResNet]] 
 * [[CNN]]
