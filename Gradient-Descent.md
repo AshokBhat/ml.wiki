@@ -1,7 +1,5 @@
 ## Description
-* An optimization algorithm 
-* Used to minimize some function 
-* by iteratively moving in the direction of steepest descent 
+* An optimization algorithm used to minimize [[loss function]] by iteratively moving in the direction of steepest descent 
 * Descent defined by the negative of the [[gradient]]
 
 ### Usage
