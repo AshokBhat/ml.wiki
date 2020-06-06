@@ -1,8 +1,4 @@
 ## About
-## Description
-* TBD
-## FAQ
-- **Q1**?
-  - A1
+* A deprecated deep learning framework developed by Microsoft Research. 
 ## See also
-* [[Template]] 
+* [[PyTorch]] 
