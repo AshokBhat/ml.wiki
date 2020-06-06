@@ -4,7 +4,6 @@
 ## FAQ
 - How do you perform object detection?
 - What is object detection used for?
-- Which algorithm is used for object detection?
 - What is the difference between object detection and object recognition?
 - What is the best algorithm for object detection?
 ## See also
