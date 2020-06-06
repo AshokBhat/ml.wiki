@@ -1,7 +1,7 @@
 ## About
 * [[MobileNet]] second version - from [[Google]]
 * From the launch blog
-> MobileNetV2 is a significant improvement over MobileNetV1 and pushes the state of the art for mobile visual recognition including [[image classification]], [[object detection]] and [[semantic segmentation]].
+> MobileNetV2 is a significant improvement over MobileNetV1 and pushes the state of the art for mobile visual recognition including [[image classification]], [[object detection]] and semantic segmentation.
 ## Performance
 ![](https://2.bp.blogspot.com/-E7CT0RHBWq4/WsKlTgEeX2I/AAAAAAAACh0/dp1B4yh6O2k4H1LuC7BA-EKzrL7W0L8iACLcBGAs/s640/image2.png)
 ## Paper
@@ -21,7 +21,7 @@
 
 > Finally, our approach allows decoupling of the input/output domains from the expressiveness of the transformation, which provides a convenient framework for further analysis. 
 
-> We measure our performance on [[Imagenet]] classification, COCO [[object detection]], VOC [[image segmentation]]. We evaluate the trade-offs between [[accuracy]], and number of operations measured by multiply-adds (MAdd), as well as the number of [[parameter]]s.
+> We measure our performance on [[Imagenet]] classification, COCO [[object detection]], VOC image segmentation. We evaluate the trade-offs between [[accuracy]], and number of operations measured by multiply-adds (MAdd), as well as the number of [[parameter]]s.
 
 ## FAQ
 * What is MobileNet v2?

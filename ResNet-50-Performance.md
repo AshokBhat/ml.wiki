@@ -14,7 +14,7 @@
 |dividiti | Raspberry Pi 4 (rpi4) | 448.31   | Broadcom BCM2711B0   | 1 | None | None | ArmNN v19.08 (Neon)
 |dividiti | Linaro HiKey960 (hikey960)   | 494.9 | HiSilicon Kirin960   | 1 | None | None | ArmNN v19.08 (Neon)
 |dividiti | Huawei Mate 10 Pro (mate10pro)   | 494.92  |  HiSilicon Kirin970   | 1 | None | None | ArmNN v19.08 (Neon)
-|dividiti | Linaro HiKey960 (hikey960)  |  518.07  |  HiSilicon Kirin960   | 1 | None | None | [[TFLite]] v1.15.0-rc2
+|dividiti | Linaro HiKey960 (hikey960)  |  518.07  |  HiSilicon Kirin960   | 1 | None | None | TFLite v1.15.0-rc2
 |dividiti | Firefly-RK3399 (firefly) | 695.11  |  Rockchip RK3399  | 1 | None | None | TFLite v1.15.0-rc2
 |dividiti | Raspberry Pi 4 (rpi4) | 1,916.65 | Broadcom BCM2711B0   | 1 | None | None | TFLite v1.15.0-rc2
 
