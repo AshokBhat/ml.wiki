@@ -4,4 +4,4 @@
 * Used for [[training]] various image processing systems
 
 ## Other datasets
-* [[ImageNet]] | [[PASCAL VOC]] | [[COCO]] | [[MNIST]]
+* [[ImageNet]] | [[PASCAL VOC]] | [[COCO]] | [[MNIST]] | [[CIFAR]]
