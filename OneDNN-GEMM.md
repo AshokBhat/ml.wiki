@@ -12,5 +12,8 @@
 * Primitive cache support in 1.1 and later
 * Solves JIT overhead issue for all other primitives
 
-## See also
+### Sources
 * https://github.com/oneapi-src/oneDNN/issues/536
+
+## See also
+* [[OneDNN]]
