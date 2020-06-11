@@ -10,4 +10,5 @@
 * [[Speech recognition]]
 
 ### See also
-* [[CNN]]
+* [[CNN]] 
+* [[LSTM]] networks
