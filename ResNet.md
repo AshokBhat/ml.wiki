@@ -1,5 +1,5 @@
 ## Description
-* Residual neural network (ResNet)
+* **Res**idual neural **net**work (ResNet)
 * An artificial neural network of a kind that builds on constructs known from pyramidal cells in the cerebral cortex. 
 * Residual neural networks do this by utilizing skip connections, or shortcuts to jump over some layers. 
 
