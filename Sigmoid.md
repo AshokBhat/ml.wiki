@@ -1,7 +1,10 @@
 ## Description
 * An activation function
-## Equation
+### Equation
 ![](https://wikimedia.org/api/rest_v1/media/math/render/svg/faaa0c014ae28ac67db5c49b3f3e8b08415a3f2b) 
+
+### Illustration
+![](https://miro.medium.com/max/720/1*Xu7B5y9gp0iL5ooBj7LtWw.png)
 
 ## FAQ
 * What does a sigmoid function do?
