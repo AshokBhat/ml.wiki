@@ -4,7 +4,7 @@
 |-|-|-|-|-|-|-|-|
 |Habana Labs  | HL-102-Goya PCI-board | 0.24 | Intel(R) Xeon(R) CPU E5-2630 v4 @ 2.20GHz | 1 | Goya | 1 | Synapse-V0.2.0
 |[[Intel]] | Intel Xeon Platinum 9200 processors | 1.37 | Intel Xeon Platinum 9282 Processor | 2 | None | None | [[PyTorch]] Caffe2
-|NVIDIA |   NVIDIA Jetson AGX Xavier (Xavier) | 2.04 | NVIDIA Carmel (ARMv8.2) |  1 | NVIDIA Xavier | 1 | TensorRT 6.0, Jetpack 4.3-DP, CUDA 10.0, cuDNN 7.6.3
+|[[NVIDIA]] |   NVIDIA Jetson AGX Xavier (Xavier) | 2.04 | NVIDIA Carmel (ARMv8.2) |  1 | NVIDIA Xavier | 1 | TensorRT 6.0, Jetpack 4.3-DP, CUDA 10.0, cuDNN 7.6.3
 |Qualcomm | SDM855 QRD  |  8.95 | Qualcomm Kryo485 | 1 | Qualcomm Hexagon 690 Processor: Hexagon Vector Extensions (HVX), Hexagon Tensor Accelerator (HTA) | 1 | Snapdragon Neural Processing Engine (SNPE) V1.30
 |Intel | DELL ICL i3 1005G1   | 13.58 | Intel Core i3-1005G1 Processor | 1 | Intel UHD Graphics  | 1 | OpenVINO
 |dividiti | Linaro HiKey960 (hikey960)  |  203.99  |  HiSilicon Kirin960  |  1 | Arm Mali-G71 MP8 | 1 | ArmNN v19.08 (OpenCL)
