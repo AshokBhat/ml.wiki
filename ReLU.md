@@ -9,4 +9,4 @@
   - Avoids and fixes the [[vanishing gradient]] problem.
   - Less computationally expensive
 ## See also
-* [[Activation function]] 
+* [[Activation function]] : [[ReLU]] | [[Softmax]] | [[Sigmoid]] | [[Tanh]]
