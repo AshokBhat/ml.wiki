@@ -1,6 +1,7 @@
 ## Examples
-### Simple example - 
-`y = 3x+1` in a neural network - 1 layer with 1 neuron, input shape is just 1 value
+### Example
+* Math equation - `y = 3x+1`
+* Neural network - 1 layer having 1 neuron and input shape is just 1 value
 ```
 import tensorflow as tf
 import numpy as np
