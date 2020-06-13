@@ -1,3 +1,14 @@
+## Key objects and routines
+
+|Function|Description|
+|-|-|
+|Model.compile|Configures the model for training|
+|Model.fit|Trains the model for a fixed number of epochs (iterations on a dataset)|
+|Model.to_json| JSON string of network configuration|
+|Model.to_yaml| YAML string of network configuration|
+
+
+
 ## Examples
 ### Example
 * Math equation - `y = 3x+1`
