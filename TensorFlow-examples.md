@@ -2,10 +2,11 @@
 
 |Function|Description|
 |-|-|
-|Model.compile|Configures the model for training|
-|Model.fit|Trains the model for a fixed number of epochs (iterations on a dataset)|
-|Model.to_json| JSON string of network configuration|
-|Model.to_yaml| YAML string of network configuration|
+|model.compile|Configures the model for training|
+|model.fit|Trains the model for a fixed number of epochs (iterations on a dataset)|
+|model.to_json| JSON string of network configuration|
+|model.to_yaml| YAML string of network configuration|
+|model.summary| Summary of the model|
 
 
 
