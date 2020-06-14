@@ -5,4 +5,4 @@
 ![](https://i.redd.it/q3n8ip6bqrq11.png)
 ## See also
 * [[Convolutional Neural Network]] - CNN
-* [[Recurrent neural network]] -   RNN
+* Recurrent neural network - [[RNN]]
