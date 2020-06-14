@@ -1,6 +1,6 @@
 ## About
-* 1x1xdepth [[convolution]]al filter
-* Control the depth of the input passed to the next layer in [[CNN]], by choosing an appropriate number of filters.
+* 1x1x`depth` [[convolution]]al filter
+* Change the number of channels (nC)  passed to the next layer in [[CNN]], by choosing an appropriate number of filters.
 
 ### Reduction 
 * Use `1x1 convolutional layer` to reduce `nC` but not `nH`, `nW`.
