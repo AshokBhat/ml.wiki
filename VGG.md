@@ -6,7 +6,7 @@
 ### Variants
 |Model|Weight Layers|Params|[[Top-1 Accuracy]]|[[Top-5 Accuracy]]|
 |-|-|-|-|-|
-|VGG16|16||70.5%|90.0%|
+|VGG16|16|138M|70.5%|90.0%|
 |VGG19|19|143M|75.2%|92.5%|
 
 ### Application
