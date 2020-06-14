@@ -13,3 +13,4 @@
 ## See also
 * [[CNN]]
 * [[Convolution]]
+* [[Data formats]]
