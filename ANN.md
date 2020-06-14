@@ -1,4 +1,4 @@
-## About
+## Artificial neural network
 ![](https://miro.medium.com/max/1400/0*XVTzs5PHRzX5Vuyc)
 ## FAQ
 - What is ANN?
