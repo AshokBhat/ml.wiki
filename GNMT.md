@@ -6,4 +6,4 @@
 - What is GNMT?
 - What is the state-of-the-art in machine translation?
 ## See also
-* [[MLPerf]] 
+* [[MLPerf Inference]] 
