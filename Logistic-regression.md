@@ -3,6 +3,9 @@
 ## Logistic vs Linear regression
 * In linear regression, the outcome is continuous. It can have any one of an infinite number of possible values. 
 * In logistic regression, the outcome has only a limited number of possible values. 
+
+![](https://miro.medium.com/max/720/1*G3imr4PVeU1SPSsZLW9ghA.png)
+
 ## FAQ
 * What is logistic regression and how does it work?
 * What is logistic regression used for?
