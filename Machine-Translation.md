@@ -1,8 +1,7 @@
 ## About
-## Description
-* TBD
+* Use of software to translate text or speech from one language to another
+* Abbreviated as MT
 ## FAQ
-- **Q1**?
-  - A1
+-
 ## See also
-* [[Template]] 
+* [[GNMT]] 
