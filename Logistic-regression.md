@@ -1,4 +1,3 @@
-## About
 ## Description
 * TBD
 ## FAQ
