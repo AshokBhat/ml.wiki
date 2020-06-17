@@ -12,7 +12,7 @@
 ## FAQ
 - What is the loss function?
 - How is the loss function used during [[training]]?
-- Why does minimizing [[loss function]] help [[training]] algorithms to arrive at best possible [[parameters]]?
+- Why does minimizing [[loss function]] help [[training]] algorithms to arrive at best possible [[parameter]]s?
 
 ## Keras support
 * `tf.keras.losses` provides many loss functions.
