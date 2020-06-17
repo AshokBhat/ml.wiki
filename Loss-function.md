@@ -1,14 +1,13 @@
 ## Description
 * A performance metric using during [[training]]
-* Reflects how well the [[neural network]] generates values that are close to the desired values
-* Difference between the desired output and the actual output
-* Training goal is to minimise the loss function
+* Reflects quality of [[neural network]]
+* Training goal is to minimize the loss function
 
 ## Examples
 |Function| Operation|
 |-|-|
-|MeanSquaredError | Computes the mean of squares of errors between [[labels]] and predictions|
-|MeanAbsoluteError| Computes the mean of the absolute difference between [[label]]s and predictions|
+|MeanSquaredError | Mean of squares of errors between [[label]]s and predictions|
+|MeanAbsoluteError| Mean of the absolute difference between [[label]]s and predictions|
 
 ## FAQ
 - What is the loss function?
