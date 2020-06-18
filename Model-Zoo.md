@@ -1,7 +1,8 @@
 ## About 
-* A common way that open source frameworks and companies organize their [[machine learning]] and [[deep learning]] models
-* Typically contains pre-trained [[model]]s and related resources
+* Repository of pre-trained models and related resources
 
 ## Examples
-* ONNX Model Zoo - https://github.com/onnx/models
-* Model Zoo for Intel Architecture - https://github.com/IntelAI/models
+* ONNX  - https://github.com/onnx/models
+* Intel - https://github.com/IntelAI/models
+* [[TensorFlow]] Keras - https://www.tensorflow.org/api_docs/python/tf/keras/applications
+* [[PyTorch]] - `torch.hub` - https://pytorch.org/docs/stable/hub.html 

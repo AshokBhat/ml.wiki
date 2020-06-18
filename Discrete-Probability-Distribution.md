@@ -1,4 +1,6 @@
 ## Description 
-* A probability distribution that can take on a countable number of values
+* A probability distribution 
+* Can only take on a countable number of values
+
 ## See also
 * [[Poisson distribution]]

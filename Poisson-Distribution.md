@@ -1,12 +1,17 @@
 ## Description
 * A [[discrete probability distribution]]
 * Named after French mathematician Siméon Denis Poisson
+
 ## Details
 Expresses the probability 
 * of a given number of events occurring 
 * in a fixed interval of time or space 
-* if these events occur (1) with a known constant mean rate and (2) independently of the time since the last event
+* if these events occur 
+  * (1) with a known constant mean rate and 
+  * (2) independently of the time since the last event
+
 ## FAQ
 * What is Poisson distribution useful for?
+
 ## See also
 * [[Discrete Probability Distribution]]

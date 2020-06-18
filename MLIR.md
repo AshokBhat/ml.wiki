@@ -4,12 +4,14 @@
 * Between a language (like C) or library (like [[TensorFlow]]) and the compiler backend (like LLVM)
 * Allows code reuse between compiler stack of different languages
 * Can be used for any language in general.
+
 ### MLIR Architecture
 ![MLIR Architecture ](https://iq.opengenus.org/content/images/2019/09/mlir_architecture.jpg)
 Source: iq.opengenus.org
 
 ### TensorFlow connection 
 * Developed primarily to improve the support of [[TensorFlow]] on different backends 
+* Used as part of [[TensorFlow Runtime]]
 
 ### LLVM connection
 * Originated by Chris Lattner while he was at [[Google]] 
