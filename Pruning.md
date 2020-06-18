@@ -1,5 +1,6 @@
 ## About
-* An optimization technique to reduce the computations needed for [[DNN]]
+* An optimization technique
+* To reduce the computations/memory needed during [[Inference]]
 ## Illustration
 ![](https://miro.medium.com/max/720/1*4dJE_vHfGpPBtXLLXLmnBQ.png)
 ## FAQ
