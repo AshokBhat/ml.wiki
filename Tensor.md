@@ -11,3 +11,7 @@
 ## Typical usage  
 * Tensor is used when referring to the concept of a matrix to N ≥ 3 dimensions.
 * Scalars, Vectors, and Matrices are not referred to as Tensors.
+
+## See Also
+* [[Eigen]]
+
