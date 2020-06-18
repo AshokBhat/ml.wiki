@@ -5,9 +5,7 @@
 * What does AutoML do?
 * How good is AutoML?
 * Will AutoML replace data scientists?
-* How does Google AutoML?
 * How do you use AutoML?
-* What is cloud AutoML?
 
 ## See also
 * 
