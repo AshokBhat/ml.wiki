@@ -7,3 +7,4 @@
 - What are the typical applications?
 ## See also
 * [[ANN]] 
+* [[Dimensionality reduction]]
