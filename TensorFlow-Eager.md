@@ -1,8 +1,11 @@
 ## About
-## Description
-* TBD
+* A mode introduced in TensorFlow 2.x
+* In this mode, TF evaluates operations immediately, without building graphs
+* Useful during experimentation and research
+
 ## FAQ
-- **Q1**?
-  - A1
+* What is TensorFlow Eager mode?
+* What are the advantages?
+
 ## See also
-* [[Template]] 
+* [[TensorFlow]] 
