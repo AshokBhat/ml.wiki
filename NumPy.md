@@ -11,7 +11,7 @@
 |Version|Date|Notes|
 |-|-|-|
 |1.19.0rc2 PRE-RELEASE | Jun 1, 2020 | |
-|1.19.0rc1 PRE-RELEASE | May 18, 2020| [[ManyLinux2014]] and AArch64 support|
+|1.19.0rc1 PRE-RELEASE | May 18, 2020| AArch64 support|
 |-|-|-|
 |1.18.5|Jun 4, 2020||
 |1.18.4|May 3, 2020||
