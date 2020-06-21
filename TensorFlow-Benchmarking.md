@@ -9,5 +9,8 @@ python3 tf_cnn_benchmarks.py --forward_only --device=cpu --data_format=NHWC --mo
 ```
 python3 tf_cnn_benchmarks.py --forward_only --device=cpu --data_format=NHWC --model=resnet50_v1.5 --batch-size=1
 ```
+### Models available
+Listed in `https://github.com/tensorflow/benchmarks/blob/master/scripts/tf_cnn_benchmarks/models/model_config.py`
+
 ## See also
 *
