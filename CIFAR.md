@@ -1,6 +1,6 @@
 ![](https://miro.medium.com/max/320/1*syyml8q8s1Yt-iEea5m1Ag.png)
 ## CIFAR
-* Image [[dataset]]s
+* Image [[dataset]]
 * Colored natural images with 32×32 pixels
 * Training  set - 50000 images
 * Test set - 10000 images
