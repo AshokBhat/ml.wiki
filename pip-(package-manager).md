@@ -9,4 +9,4 @@
 * manylinux2014 - CentOS 7/UBI 7 - Adds aarch64 support
 ## See also
 * [[Conda]]
-* Anaconda Python Distribution
+* [[Anaconda]] Python Distribution
