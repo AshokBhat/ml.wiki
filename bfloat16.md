@@ -8,3 +8,5 @@
 
 ## See Also 
 * [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
+* [[bfloat16 training]]
+* [[bfloat16 inference]]
