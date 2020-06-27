@@ -1,11 +1,6 @@
 ## About
 * bfloat16 and its impact on training.
 
-### Benefits
-* Reduced memory footprint with [[bfloat16]]
-  * Allows larger models to fit in the same amount of memory
-  * Improves performance of memory-bandwidth limited operations
-
 ### Improvement in time-to-train with bfloat16
 
 |Model| % Speedup|
