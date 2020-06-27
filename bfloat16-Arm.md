@@ -23,6 +23,10 @@ Vd.S[1] = (Vn.H[2] x Vm.H[2]) + (Vn.H[3] x Vm.H[3]))
   * Two `BFDOT` operations 
   * A `[2×4]` × `[4×2]` matrix multiplication of BF16 elements
   * Accumulating into each `[2x2]` matrix of FP32 elements within a SIMD result.
+#### Neon
+```
+BFMMLA <Vd>.4S, <Vn>.8H, <Vm>.8H // V[d] = BFMatMulAdd(V[d], V[n], V[m]);
+```
 
 ### BFMLAL
   * A simple product of the even or odd `BF16` elements
