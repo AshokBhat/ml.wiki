@@ -47,7 +47,8 @@ BFCVTN   <Vd>.8H, <Vn>.4S
 BFCVTN2  <Vd>.4H, <Vn>.4S
 BFCVTN2  <Vd>.8H, <Vn>.4S
 ```
-
+## Reference - NEON register map
+![](https://developer.arm.com/-/media/developer/Other%20Images/Neon-lanes-and-elements.png)
 ## See also
 * [[bfloat16 Intel]]
 * [[bfloat16 TPU]]
