@@ -27,7 +27,26 @@ Vd.S[1] = (Vn.H[2] x Vm.H[2]) + (Vn.H[3] x Vm.H[3]))
   * A simple product of the even or odd BF16 elements
   * Accumulating into each IEEE-FP32 element within a SIMD result.
 ### BFCVT
-  * Converts FP32 elements or scalar values to BF16 format.Q
+* BFCVT 
+  * FP32 to bFloat16 (scalar)
+* BFCVTN
+  * FP32 to bFloat16 (vector) 
+  * Write to lower half of the destination vector
+  * Clear the upper half to zero
+* BFCVTN2
+  * FP32 to bFloat16 (vector)
+  * Write to upper half of the destination vector
+  * Do not modify the lower part
+#### Neon
+```
+BFCVT    <Hd>, <Sn>          // Vd.H[0] = BF16(Vn.S[0]) 
+
+BFCVTN   <Vd>.4H, <Vn>.4S
+BFCVTN   <Vd>.8H, <Vn>.4S
+
+BFCVTN2  <Vd>.4H, <Vn>.4S
+BFCVTN2  <Vd>.8H, <Vn>.4S
+```
 
 ## See also
 * [[bfloat16 Intel]]
