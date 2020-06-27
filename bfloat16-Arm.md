@@ -25,29 +25,29 @@ Vd.S[1] = (Vn.H[2] x Vm.H[2]) + (Vn.H[3] x Vm.H[3]))
   * Accumulating into each `[2x2]` matrix of FP32 elements within a SIMD result.
 
 ### BFMLAL
-  * A simple product of the even or odd BF16 elements
-  * Accumulating into each FP32 element within a SIMD result.
+  * A simple product of the even or odd `BF16` elements
+  * Accumulating into each `FP32` element within a SIMD result.
 
 ### BFCVT
 * BFCVT 
-  * FP32 to bFloat16 (scalar)
+  * `FP32` to `bfloat16` (scalar)
 * BFCVTN
-  * FP32 to bFloat16 (vector) 
+  * `FP32` to `bfloat16` (vector) 
   * Write to lower half of the destination vector
   * Clear the upper half to zero
 * BFCVTN2
-  * FP32 to bFloat16 (vector)
+  * `FP32` to `bfloat16` (vector)
   * Write to upper half of the destination vector
   * Do not modify the lower part
 #### Neon
 ```
 BFCVT    <Hd>, <Sn>          // Vd.H[0] = BF16(Vn.S[0]) 
 
-BFCVTN   <Vd>.4H, <Vn>.4S    // 4 x bf16 <= 4 x fp32, clear upper
-BFCVTN   <Vd>.8H, <Vn>.4S    // 8 x bf16 <= 8 x fp32, clear upper
+BFCVTN   <Vd>.4H, <Vn>.4S    // bf16 <= fp32, clear upper ; 4 ops
+BFCVTN   <Vd>.8H, <Vn>.4S    // bf16 <= fp32, clear upper ; 8 ops
 
-BFCVTN2  <Vd>.4H, <Vn>.4S    // 4 x bf16 <= 4 x fp32, write upper
-BFCVTN2  <Vd>.8H, <Vn>.4S    // 8 x bf16 <= 8 x fp32, write upper
+BFCVTN2  <Vd>.4H, <Vn>.4S    // bf16 <= fp32, write upper ; 4 ops
+BFCVTN2  <Vd>.8H, <Vn>.4S    // bf16 <= fp32, write upper ; 8 ops
 ```
 ## Reference - NEON register map
 ![](https://developer.arm.com/-/media/developer/Other%20Images/Neon-lanes-and-elements.png)
