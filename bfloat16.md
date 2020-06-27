@@ -18,7 +18,7 @@
   * Avoid expensive retraining and redesign of network architecture.
 
 ## Support 
-* By [[Intel]], [[Arm]], [[NVIDIA]] and [[Google]] [[TPU]]
+* By [[Intel| bfloat16 Intel]], [[Arm| bfloat16 Arm]], [[NVIDIA]] and [[Google]] [[TPU]]
 
 ## See Also 
 * [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
