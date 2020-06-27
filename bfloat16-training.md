@@ -15,3 +15,6 @@
 |[[Inception]] v3 | 21|
 
 Source: Internal experiments at Google (https://cloud.google.com/tpu/docs/bfloat16).
+
+## See also
+* [[bfloat16]]
