@@ -6,13 +6,13 @@
 
 ## Advantages
 * Easily replace FP32 
-  * Same dynamic range unlike FP16
+  * Same dynamic range as FP32, unlike FP16
   * Retains correct NN operation
 * Potential perf uplift 
   * Half memory footprint and bandwidth
   * 2x FP multiplications per instruction
-* Easy for software to support BF16 on existing CPUs 
-  * Simple masking and shifting operations to convert BF16 to IEEE-FP32, and vice versa.
+* Easy to support in software on existing CPUs 
+  * Simple masking and shifting operations to convert BF16 to FP32, and vice versa.
 * Potential for single format for training and inference 
   * No need for scaling and quantization. 
   * Avoid expensive retraining and redesign of network architecture.
