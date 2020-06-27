@@ -9,6 +9,16 @@
 ### BFDOT
   * A [1×2] × [2×1] dot product of BF16 elements
   * Accumulating into each IEEE-FP32 element within a SIMD result.
+#### Neon
+```
+BFDOT <Vd>.2S, <Vn>.4H, <Vm>.4H
+BFDOT <Vd>.4S, <Vn>.8H, <Vm>.8H
+
+Vd.S[0] = (Vn.H[0] x Vm.H[0]) + (Vn.H[1] x Vm.H[1])) 
+Vd.S[1] = (Vn.H[2] x Vm.H[2]) + (Vn.H[3] x Vm.H[3])) 
+...
+```
+
 ### BFMMLA
   * Two BFDOT operations 
   * A [2×4] × [4×2] matrix multiplication of BF16 elements
