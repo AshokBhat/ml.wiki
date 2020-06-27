@@ -18,7 +18,7 @@
   * Avoid expensive retraining and redesign of network architecture.
 
 ## Standard
-* No IEEE standard for bfloat16 numeric behaviors
+* No IEEE standard
 * Different architectures, accelerators and software libraries have adopted slightly different aspects of the IEEE 754 floating-point standard to govern the numeric behavior of arithmetic on BF16 values.
 
 ## Support 
