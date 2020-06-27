@@ -18,3 +18,4 @@ Source: Internal experiments at Google (https://cloud.google.com/tpu/docs/bfloat
 
 ## See also
 * [[bfloat16]]
+* [[bfloat16 inference]]
