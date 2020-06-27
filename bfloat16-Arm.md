@@ -1,18 +1,18 @@
 ## New instructions in 8.6-A
 * Four new instructions
-* Available in SVE, Neon (AArch64 and AArch32)
-* Accept BF16 inputs
-* Do not generate BF16 results
-* Accumulating an IEEE-FP32 intermediate result
+* Available in `SVE`, `Neon` (`AArch64` and `AArch32`)
+* Accept `BF16` inputs
+* Do not generate `BF16` results
+* Accumulating an `FP32` intermediate result
   * Improve accuracy
 
 ### BFDOT
-  * A [1×2] × [2×1] dot product of BF16 elements
-  * Accumulating into each IEEE-FP32 element within a SIMD result.
+  * A `[1×2]` × `[2×1]` dot product of `BF16` elements
+  * Accumulating into each `FP32` element within a SIMD result.
 #### Neon
 ```
-BFDOT <Vd>.2S, <Vn>.4H, <Vm>.4H
-BFDOT <Vd>.4S, <Vn>.8H, <Vm>.8H
+BFDOT <Vd>.2S, <Vn>.4H, <Vm>.4H    // f32 <= [2x1] x [1x2] ; 2 ops
+BFDOT <Vd>.4S, <Vn>.8H, <Vm>.8H    // f32 <= [2x1] x [1x2] ; 4 ops
 
 Vd.S[0] = (Vn.H[0] x Vm.H[0]) + (Vn.H[1] x Vm.H[1])) 
 Vd.S[1] = (Vn.H[2] x Vm.H[2]) + (Vn.H[3] x Vm.H[3])) 
@@ -20,12 +20,14 @@ Vd.S[1] = (Vn.H[2] x Vm.H[2]) + (Vn.H[3] x Vm.H[3]))
 ```
 
 ### BFMMLA
-  * Two BFDOT operations 
-  * A [2×4] × [4×2] matrix multiplication of BF16 elements
-  * Accumulating into each [2x2] matrix of IEEE-FP32 elements within a SIMD result.
+  * Two `BFDOT` operations 
+  * A `[2×4]` × `[4×2]` matrix multiplication of BF16 elements
+  * Accumulating into each `[2x2]` matrix of FP32 elements within a SIMD result.
+
 ### BFMLAL
   * A simple product of the even or odd BF16 elements
-  * Accumulating into each IEEE-FP32 element within a SIMD result.
+  * Accumulating into each FP32 element within a SIMD result.
+
 ### BFCVT
 * BFCVT 
   * FP32 to bFloat16 (scalar)
@@ -41,11 +43,11 @@ Vd.S[1] = (Vn.H[2] x Vm.H[2]) + (Vn.H[3] x Vm.H[3]))
 ```
 BFCVT    <Hd>, <Sn>          // Vd.H[0] = BF16(Vn.S[0]) 
 
-BFCVTN   <Vd>.4H, <Vn>.4S
-BFCVTN   <Vd>.8H, <Vn>.4S
+BFCVTN   <Vd>.4H, <Vn>.4S    // 4 x bf16 <= 4 x fp32, clear upper
+BFCVTN   <Vd>.8H, <Vn>.4S    // 8 x bf16 <= 8 x fp32, clear upper
 
-BFCVTN2  <Vd>.4H, <Vn>.4S
-BFCVTN2  <Vd>.8H, <Vn>.4S
+BFCVTN2  <Vd>.4H, <Vn>.4S    // 4 x bf16 <= 4 x fp32, write upper
+BFCVTN2  <Vd>.8H, <Vn>.4S    // 8 x bf16 <= 8 x fp32, write upper
 ```
 ## Reference - NEON register map
 ![](https://developer.arm.com/-/media/developer/Other%20Images/Neon-lanes-and-elements.png)
