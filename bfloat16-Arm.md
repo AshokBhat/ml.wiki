@@ -31,6 +31,11 @@ BFMMLA <Vd>.4S, <Vn>.8H, <Vm>.8H // V[d] = BFMatMulAdd(V[d], V[n], V[m]);
 ### BFMLAL
   * A simple product of the even or odd `BF16` elements
   * Accumulating into each `FP32` element within a SIMD result.
+#### Neon
+```
+BFMLALB <Vd>.4S, <Vn>.8H, <Vm>.8H // V[d] += FP32(V[n].even) x FP32(V[m].even) ; 4 ops
+BFMLALT <Vd>.4S, <Vn>.8H, <Vm>.8H // V[d] += FP32(V[n].odd) x FP32(V[m].odd) ; 4 ops
+```
 
 ### BFCVT
 * BFCVT 
