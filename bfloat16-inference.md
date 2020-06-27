@@ -6,10 +6,6 @@
 * Mismatched precision - Possible to train using fp32 for activations, and then run an inference with bfloat16 (or vice versa). 
 * Mismatched precision - Verify converged accuracy using the precision that is used for inference.
 
-### Benefits
-* Reduced memory footprint with [[bfloat16]]
-  * Allows larger models to fit in the same amount of memory
-  * Improves performance of memory-bandwidth limited operations
 ## See also
 * [[bfloat16]]
 * [[bfloat16 training]]
