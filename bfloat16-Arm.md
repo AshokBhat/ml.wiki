@@ -1,18 +1,33 @@
 ## New instructions in 8.6-A
 * Four new instructions
 * Available in `SVE`, `Neon` (`AArch64` and `AArch32`)
-* Accept `BF16` inputs
-* Do not generate `BF16` results
-* Accumulating an `FP32` intermediate result
-  * Improve accuracy
+* Accept `BF16` inputs, Does not generate `BF16` results
+* Accumulating an `FP32` intermediate result, for better accuracy
 
+## Instruction table
+### Conversion instruction
+|Instruction| Description| `NEON` syntax|
+|-|-|-|
+|`BFCVT`  | `FP32` to `bfloat16` (scalar) | `BFCVT    <Hd>, <Sn> `    |
+|`BFCVTN` | `FP32` to `bfloat16` (vector) <br> `Write to lower half and clear upper` | `BFCVTN   <Vd>.4H, <Vn>.4S `  <br>  `BFCVTN   <Vd>.8H, <Vn>.4S`  |
+|`BFCVTN2`| `FP32` to `bfloat16` (vector) <br> `Write to upper half` | `BFCVTN2   <Vd>.4H, <Vn>.4S `  <br>  `BFCVTN2   <Vd>.8H, <Vn>.4S`  |
+
+### Multiply and accumulate instruction
+|Instruction| Description| `NEON` syntax|
+|-|-|-|
+|`BFDOT`  | `bfloat16` dot.product        | `BFDOT <Vd>.2S, <Vn>.4H, <Vm>.4H` <br> `BFDOT <Vd>.4S, <Vn>.8H, <Vm>.8H` |
+|`BFMMLA` | `[2×4]` × `[4×2]` dot.product      | `BFMMLA <Vd>.4S, <Vn>.8H, <Vm>.8H` |
+|`BFMLALB`| Product of the even `bfloat16` elements | `BFMLALB <Vd>.4S, <Vn>.8H, <Vm>.8H` |
+|`BFMLALT`| Product of the odd `bfloat16` elements  | `BFMLALT <Vd>.4S, <Vn>.8H, <Vm>.8H` |
+
+## Instruction details
 ### BFDOT
   * A `[1×2]` × `[2×1]` dot product of `BF16` elements
   * Accumulating into each `FP32` element within a SIMD result.
 #### Neon
 ```
-BFDOT <Vd>.2S, <Vn>.4H, <Vm>.4H    // f32 <= [2x1] x [1x2] ; 2 ops
-BFDOT <Vd>.4S, <Vn>.8H, <Vm>.8H    // f32 <= [2x1] x [1x2] ; 4 ops
+BFDOT <Vd>.2S, <Vn>.4H, <Vm>.4H    // f32 in Vd <= [2x1] in Vn x [1x2] in Vm ; 2 ops
+BFDOT <Vd>.4S, <Vn>.8H, <Vm>.8H    // f32 in Vd <= [2x1] in Vn x [1x2] in Vm ; 4 ops
 
 Vd.S[0] = (Vn.H[0] x Vm.H[0]) + (Vn.H[1] x Vm.H[1])) 
 Vd.S[1] = (Vn.H[2] x Vm.H[2]) + (Vn.H[3] x Vm.H[3])) 
