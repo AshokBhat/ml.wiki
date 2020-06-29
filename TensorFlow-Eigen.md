@@ -1,6 +1,7 @@
 ## Description
 * [[TensorFlow]] [[Eigen]] backend
-* Supports [[FP32]]. No support for [[FP16]] and [[INT8]] as of TF v2.3
+* Supports [[FP32]]. 
+* No support for [[INT8]] as of TF v2.3
 
 ## FP32 support
 * Uses Tensor Contraction kernel in [eigen_contraction_kernel.h](https://github.com/tensorflow/tensorflow/blob/master/tensorflow/core/kernels/eigen_contraction_kernel.h)
