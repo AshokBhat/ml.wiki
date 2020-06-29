@@ -10,7 +10,13 @@
 * See [[TensorFlow Versions]]
 
 ###  Backends
-* [[CUDA]] | [[MKL-DNN]] | [[Eigen]] | [[TensorRT]] 
+|Backend | Data type |
+|-|-|
+|[[CUDA]] |FP32, FP16|
+|[[MKL-DNN]] |FP32, INT8|
+|[[Eigen]] |FP32 only|
+|[[TensorRT]]|FP32, ?| 
+|[[TPU]] | FP32, BF16, ?|
 
 ### TensorFlow Lite
 * An open-source deep learning framework, for on-device inference
