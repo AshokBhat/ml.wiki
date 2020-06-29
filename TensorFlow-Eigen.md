@@ -12,7 +12,7 @@
 
 ## INT8 support
 * No fallback tensor contraction kernel 
-* A comment in eigen_contraction_kernel.h says _"Currently not all data types are supported by Eigen data packing and default gebp_kernel"._
+* A comment in `eigen_contraction_kernel.h` says _"Currently not all data types are supported by Eigen data packing and default gebp_kernel"._
 
 ## FAQ
 - Does it support FP32?
