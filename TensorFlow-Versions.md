@@ -36,6 +36,8 @@
 
 ## Versions
 * Packages - https://github.com/tensorflow/tensorflow/blob/master/tensorflow/tools/pip_package/setup.py
+* Bazel version - https://github.com/tensorflow/tensorflow/blob/master/.bazelversion
+* Other sources - https://github.com/tensorflow/tensorflow/blob/master/tensorflow/workspace.bzl
 
 ##  See also
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
