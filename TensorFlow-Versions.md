@@ -34,6 +34,9 @@
 * Security patches till late 2020.
 * No features to be backported to 1.x branch
 
+## Versions
+* Packages - https://github.com/tensorflow/tensorflow/blob/master/tensorflow/tools/pip_package/setup.py
+
 ##  See also
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
 * [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]
