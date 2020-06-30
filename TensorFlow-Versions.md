@@ -1,7 +1,12 @@
 ## Versions
+### Master 
 |Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
 |-|-|-|-|-|-|-|-|
 |Tip     | 29/06/20|-|June 20|3.1.0|0.21.3|1.4.0|>= 1.16.0, < 1.19.0|
+
+### Releases
+|Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
+|-|-|-|-|-|-|-|-|
 |v2.5.0? | 01/21? |TBC| |||1.7? (Sep release)|-|
 |v2.4.0? | 10/20? |TBC| |||1.6? (July release)|-|
 |v2.3.0  | 07/20? || June 20|3.1.0|0.21.3|1.4.0|>= 1.16.0, < 1.19.0|
