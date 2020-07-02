@@ -9,6 +9,7 @@
 |-|-|-|
 |<1.5.x | Jul 19| No support|
 |1.5.x | Jun 20|Yes|
+|1.6.x | Jul 20|CBLAS support|
 |-|-|-|
 |2.x   | 2020 | ?| 
 
