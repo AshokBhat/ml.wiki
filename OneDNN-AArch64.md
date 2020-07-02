@@ -8,7 +8,7 @@
 |0.21.x| May 20| No support|
 |-|-|-|
 |<1.5.x | Jul 19| No support|
-|1.5.x | H2 CY20|Yes|
+|1.5.x | Jun 20|Yes|
 |-|-|-|
 |2.x   | 2020 | ?| 
 
