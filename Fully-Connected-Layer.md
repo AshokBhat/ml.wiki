@@ -1,5 +1,5 @@
 ## About
-* Fully connected layers connect every neuron in one layer to every neuron in another layer. 
+* Neurons of fully connected layer, are connected to all neurons of the previous layer
 
 ## Illustration
 
