@@ -18,7 +18,7 @@
 [[Convolutional Neural Network|CNN]] building blocks 
 * [[Activation Function]]
 * [[Convolution]]
-* [[Fully connected]]
+* Fully connected
 * Locally connected
 * [[Normalization]]
 * [[Pooling]]
