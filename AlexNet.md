@@ -6,7 +6,7 @@
 Showed that
 * [[Depth]] of the [[model]] was essential for its high performance
 * Computationally expensive
-* Feasible due to the utilization of GPUs during [[training]]
+* Feasible due to the utilization of [[GPU]]s during [[training]]
 
 ### Accuracy
 * [[Top-1 Accuracy]]: 57.0%
