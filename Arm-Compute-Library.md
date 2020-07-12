@@ -10,7 +10,7 @@
 * Canny Edge, Harris corners, optical flow, and more
 * Pyramids (such as Laplacians)
 * HOG (Histogram of Oriented Gradients)
-* SVM (Support Vector Machines)
+* [[SVM]] (Support Vector Machines)
 
 ### ML related functions 
 * H/S[[GEMM]] (Half and Single precision General Matrix Multiply)
@@ -18,7 +18,7 @@
 [[Convolutional Neural Network|CNN]] building blocks 
 * [[Activation Function]]
 * [[Convolution]]
-* Fully connected
+* [[Fully connected]]
 * Locally connected
 * [[Normalization]]
 * [[Pooling]]
