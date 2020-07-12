@@ -30,13 +30,13 @@ Built using:
 
 > In this work we investigate the effect of the [[convolutional network|CNN]] depth on its [[accuracy]] in the large-scale image recognition setting. 
 
-> **Our main contribution is a thorough evaluation of networks of increasing depth using an architecture with very small (3×3) [[convolution]] filters, which shows that a significant improvement on the prior-art configurations can be achieved by pushing the depth to 16–19 weight [[layer]]s.**
+> **Our main contribution is a thorough evaluation of networks of increasing [[depth]] using an architecture with very small (3×3) [[convolution]] filters, which shows that a significant improvement on the prior-art configurations can be achieved by pushing the depth to 16–19 weight [[layer]]s.**
 
 > These findings were the basis of our [[ImageNet]] Challenge 2014 submission, where our team secured the first and the second places in the localisation and classification tracks respectively. 
 
-> We also show that our representations generalise well to other datasets, where they achieve state-of-the-art results. 
+> We also show that our representations generalise well to other datasets, where they achieve [[state-of-the-art]] results. 
 
-> We have made our two best-performing ConvNet models publicly available to facilitate further research on the use of deep visual representations in computer vision.
+> We have made our two best-performing [[ConvNet]] [[model]]s publicly available to facilitate further research on the use of deep visual representations in [[computer vision]].
 
 ### VGG16 Keras application model summary
 |Layer |(type)|                 Output Shape|              Param #  |
@@ -72,6 +72,6 @@ Built using:
 |predictions |(Dense)|          (None, 1000)|              4097000   |
 
 ##  See also 
-* [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] 
-* [[MobileNet]] | [[DenseNet]] | [[ResNeXt]]
+* State-of-the-art : [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] | [[EfficientNet]]
+* Others: [[DenseNet]] | [[MobileNet]] | [[ResNext]]
 
