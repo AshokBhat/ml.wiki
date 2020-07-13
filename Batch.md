@@ -1,4 +1,7 @@
 ## Description
-* The set of [[example]]s used in one [[iteration]] (that is, one gradient update) of [[model]] [[training]].
+* Training - Set of [[example]]s used in one [[iteration]] of [[model]] [[training]]
+* Inference - Set of examples predicted in one iteration.
+
 ## See also
-* [[Batch]] | [[Batch size]] | [[Mini-Batch]] | [[Iteration]] | [[Forward pass]] | [[Backpropagation]]
+* [[Batch]] | [[Batch size]] | [[Mini-Batch]] 
+* [[Iteration]] | [[Forward pass]] | [[Backpropagation]]

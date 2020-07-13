@@ -1,6 +1,7 @@
 ## Description
-* [[Machine learning]] [[model]] that outputs continuous (typically, floating-point) values
-* A type of [[Supervised learning]]
+* [[Machine learning]] [[model]] that outputs continuous values
+* A type of [[supervised learning]]
+
 ## FAQ
 - **What is a regression model**?
   - Produces a continuous output
@@ -9,5 +10,6 @@
   - What will be today's temperature?
 
 ## See also
-* [[Regression]] 
+* [[Supervised Learning]]
+* [[Classification]]
 

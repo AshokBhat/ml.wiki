@@ -9,4 +9,4 @@
 - **Is the input labeled?**
   - No
 ## See also
-* [[Inference]] 
+* [[Training]] 
