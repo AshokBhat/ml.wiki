@@ -5,7 +5,7 @@
 
 ### Characteristics
 * Depth - 50 layers
-* Input size - 224-by-224
+* Input size - `224`x`224`
 * Can classify images into 1000 object categories, such as a keyboard, mouse, pencil, and many animals
 
 ### Accuracy
