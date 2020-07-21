@@ -9,7 +9,7 @@
 ## Paper
 * MobileNets: Efficient Convolutional Neural Networks for Mobile Vision Applications
 ### Abstract
-> We present a class of efficient models called [[MobileNet]] for mobile and embedded vision applications. MobileNets are based on a streamlined architecture that uses depth-wise separable [[convolution]]s to build lightweight [[deep neural network]]s. 
+> We present a class of efficient models called [[MobileNet]] for mobile and embedded vision applications. MobileNets are based on a streamlined architecture that uses [[depth-wise separable convolution|Depthwise convolution]]s to build lightweight [[deep neural network]]s. 
 
 > We introduce two simple global [[hyperparameter]]s that efficiently trade-off between latency and [[accuracy]]. These [[hyper-parameters|hyperparameter]] allow the [[model]] builder to choose the right sized model for their application based on the constraints of the problem. 
 
