@@ -1,7 +1,7 @@
 ## About
 * 50-layer [[ResNet]]
 * Trained on more than a million images from the [[ImageNet]] database
-* Achieved a top-5 error rate of 3.57% in 2015 which beats human-level performance on [[ImageNet]] dataset
+* Achieved a [[top-5|top-5 accuracy]] error rate of 3.57% in 2015 which beats human-level performance on [[ImageNet]] dataset
 
 ### Characteristics
 * Depth - 50 layers
