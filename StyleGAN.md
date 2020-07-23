@@ -1,14 +1,11 @@
 ## About
-* Generative adversarial network (GAN)
-* A class of machine learning frameworks designed by [[Ian Goodfellow]] and his colleagues in 2014.
+* A novel [[GAN]]
+* Introduced by [[Nvidia]] researchers in December 2018. 
+* Source made available in February 2019.
+* Depends on Nvidia's CUDA software, GPUs and on [[TensorFlow]]
 
-### High level description
-
-### Method
-
-## FAQ
-* What is GAN?
-* What are the typical applications?
+### An example picture (not a real person)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Woman_1.jpg/220px-Woman_1.jpg)
 
 ## See also
-* [[StyleGAN]] 
+* [[GAN]] 
