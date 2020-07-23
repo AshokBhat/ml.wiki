@@ -1,7 +1,6 @@
 ## About
-* A novel [[GAN]]
+* A [[GAN]] for producing an unlimited number of (often convincing) portraits of fake human faces.
 * Introduced by [[Nvidia]] researchers in December 2018. 
-* Source made available in February 2019.
 * Depends on Nvidia's CUDA software, GPUs and on [[TensorFlow]]
 
 ### An example picture (not a real person)
