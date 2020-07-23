@@ -9,7 +9,7 @@
 * [[Neural network]] : [[Neuron]] | [[Perceptron]] | [[Weight]] | [[Bias]] | [[Activation function]] | [[Depth]] 
 * [[Dataset]] : [[Feature]] | [[Label]] 
 * Data formats : [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
-* Networks: [[CNN]] | [[RNN]] | [[GAN]]
+* Networks: [[CNN]] | [[RNN]] | [[GAN]] [[Deconvolutional Neural Network]]
 
 ### Training terms
 * Learning types: [[Supervised | Supervised Learning]] | [[Unsupervised | Unsupervised Learning]] | [[Federated | Federated learning]] | [[Reinforcement | Reinforcement learning]]
