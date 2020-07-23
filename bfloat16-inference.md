@@ -1,5 +1,5 @@
 ## About
-* bfloat16 and its impact on inference.
+* [[bfloat16]] and its impact on [[inference]].
 
 ### Different formats for inference and training
 #### Case #1 : Same precision 
