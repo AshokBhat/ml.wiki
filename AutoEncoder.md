@@ -1,6 +1,14 @@
 ## About
-* A type of [[ANN]]
-* Used to learn efficient data codings in an unsupervised manner
+* Unsupervised neural networks that use [[machine learning]] to do efficient compression
+
+### Applications
+* Image Coloring
+* Feature variation
+* [[Dimensionality Reduction]]
+* Denoising Image
+* Watermark Removal
+
+## Illustration
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Autoencoder_schema.png/264px-Autoencoder_schema.png)
 ## FAQ
 - What are auto-encoders?
