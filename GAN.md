@@ -1,8 +1,14 @@
 ## About
-## Description
-* TBD
+* Generative adversarial network (GAN)
+* A class of machine learning frameworks designed by [[Ian Goodfellow]] and his colleagues in 2014.
+
+### High level description
+
+### Method
+
 ## FAQ
-- **Q1**?
-  - A1
+* What is GAN?
+* What are the typical applications?
+
 ## See also
-* [[Template]] 
+* [[StyleGAN]] 
