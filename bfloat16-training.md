@@ -1,5 +1,5 @@
 ## About
-* bfloat16 and its impact on training.
+* [[bfloat16]]'s impact on [[training]].
 
 ### Improvement in time-to-train with bfloat16
 
