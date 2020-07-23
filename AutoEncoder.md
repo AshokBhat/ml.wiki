@@ -2,11 +2,9 @@
 * [[Unsupervised|Unsupervised Learning]] [[neural network]]s that use [[machine learning]] for efficient encoding
 
 ### Applications
-* Image Coloring
+* Image Coloring | Denoising Image | Watermark Removal
 * Feature variation
 * [[Dimensionality Reduction]]
-* Denoising Image
-* Watermark Removal
 
 ## Key terms
 * Encoder | Code | Decoder | Bottleneck | Latent space representation
