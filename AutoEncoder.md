@@ -1,5 +1,5 @@
 ## About
-* Unsupervised neural networks that use [[machine learning]] to do efficient compression
+* [[Unsupervised|Unsupervised Learning]] [[neural network]]s that use [[machine learning]] to do efficient compression
 
 ### Applications
 * Image Coloring
