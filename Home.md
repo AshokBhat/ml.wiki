@@ -28,7 +28,7 @@
 ### State-of-the-art and benchmarks
 * [[Image classification]]: [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] | [[EfficientNet]] 
 * [[NLP|Natural language processing]]: [[BERT]]
-* [[MLPerf]] : [[MLPerf Inference]] | [[MLPerf Training]]
+* [[MLPerf]] : [[MLPerf Inference]] | [[MLPerf Training]] | [[MLCommons]]
 * Data sets : [[MNIST]] | [[ImageNet]] | [[COCO]] | [[PASCAL VOC]] | [[CIFAR]]
 
 ## ML Software
