@@ -41,3 +41,5 @@
 
 ## See Also 
 * [[Recurrent neural network|RNN]]
+* [[Deconvolutional neural network]]
+* [[GAN]]
