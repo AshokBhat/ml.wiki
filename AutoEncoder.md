@@ -9,11 +9,7 @@
 * Watermark Removal
 
 ## Key terms
-* Encoder
-* Code
-* Decoder
-* Bottleneck
-* Latent space representation
+* Encoder | Code | Decoder | Bottleneck | Latent space representation
 
 ## Illustration
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Autoencoder_schema.png/264px-Autoencoder_schema.png)
