@@ -9,7 +9,7 @@
 * [[Neural network]] : [[Neuron]] | [[Perceptron]] | [[Weight]] | [[Bias]] | [[Activation function]] | [[Depth]] 
 * [[Dataset]] : [[Feature]] | [[Label]] 
 * Data formats : [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
-* Networks: [[CNN]] | [[RNN]]
+* Networks: [[CNN]] | [[RNN]] | [[GAN]]
 
 ### Training terms
 * Learning types: [[Supervised | Supervised Learning]] | [[Unsupervised | Unsupervised Learning]] | [[Federated | Federated learning]] | [[Reinforcement | Reinforcement learning]]
@@ -44,6 +44,7 @@
 * [[TFRT]] | [[MLIR]]  | [[TensorFlow XLA]]
 * [[TensorBoard]] | [[TensorFlow Hub]]
 * [[Eigen]] | [[MKL-DNN]]
+
 
 ## Companies
 * [[Google]] | [[Facebook]] | [[Microsoft]] | [[Amazon]]
