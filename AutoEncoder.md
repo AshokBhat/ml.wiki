@@ -1,5 +1,5 @@
 ## About
-* [[Unsupervised|Unsupervised Learning]] [[neural network]]s that use [[machine learning]] to do efficient compression
+* [[Unsupervised|Unsupervised Learning]] [[neural network]]s that use [[machine learning]] for efficient encoding
 
 ### Applications
 * Image Coloring
@@ -7,6 +7,13 @@
 * [[Dimensionality Reduction]]
 * Denoising Image
 * Watermark Removal
+
+## Key terms
+* Encoder
+* Code
+* Decoder
+* Bottleneck
+* Latent space representation
 
 ## Illustration
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Autoencoder_schema.png/264px-Autoencoder_schema.png)
