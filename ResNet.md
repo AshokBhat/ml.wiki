@@ -1,7 +1,7 @@
 ## Description
 * **Res**idual neural **net**work (ResNet)
-* An [[artificial neural network]] of a kind that builds on constructs known from pyramidal cells in the cerebral cortex. 
-* Residual neural networks do this by utilizing skip connections, or shortcuts to jump over some layers. 
+* Builds on constructs known from pyramidal cells in the cerebral cortex. 
+* Utilize skip connections or shortcuts to jump over some layers. 
 
 ## History
 * Winner of 2015 [[ILSVRC]] classification
