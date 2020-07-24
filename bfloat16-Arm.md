@@ -5,14 +5,14 @@
 * Accumulating an `FP32` intermediate result, for better accuracy
 
 ## Instruction table
-### Conversion instruction
+### Conversion instructions
 |Instruction| Description| `NEON` syntax|
 |-|-|-|
 |`BFCVT`  | `FP32` to `bfloat16` (scalar) | `BFCVT    <Hd>, <Sn> `    |
 |`BFCVTN` | `FP32` to `bfloat16` (vector) <br> `Write to lower half and clear upper` | `BFCVTN   <Vd>.4H, <Vn>.4S `  <br>  `BFCVTN   <Vd>.8H, <Vn>.4S`  |
 |`BFCVTN2`| `FP32` to `bfloat16` (vector) <br> `Write to upper half` | `BFCVTN2   <Vd>.4H, <Vn>.4S `  <br>  `BFCVTN2   <Vd>.8H, <Vn>.4S`  |
 
-### Multiply and accumulate instruction
+### Multiply and accumulate instructions
 |Instruction| Description| BMult Ops| `NEON` syntax|
 |-|-|-|-|
 |`BFDOT`  | `[1x2]` × `[2×1]` MAC | 4 <br> 8| `BFDOT <Vd>.2S, <Vn>.4H, <Vm>.4H` <br> `BFDOT <Vd>.4S, <Vn>.8H, <Vm>.8H` |
