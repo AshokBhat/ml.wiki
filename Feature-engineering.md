@@ -1,7 +1,7 @@
 ## About 
-* The process of using domain knowledge to extract [[feature]]s from raw data via [[data mining]] techniques
-* These features can be used to improve the performance of [[machine learning]] algorithms
-* Can be considered as [[Applied ML]] itself.
+* Extracting [[feature]]s from raw data
+* Needs domain knowledge and [[data mining]] techniques
+* Can improve the performance of [[machine learning]] algorithms
 
 ## See also
 * [[Feature selection]] 
