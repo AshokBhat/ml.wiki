@@ -4,10 +4,10 @@
 * Compilation of deep learning models in [[Keras]], [[MXNet]], [[PyTorch]], [[Tensorflow]], [[Core ML]], DarkNet into minimum deployable modules on diverse hardware backends.
 * Infrastructure to automatic generate and optimize tensor operators on more backend with better performance
 
-## AWS paper on TVM 
+### AWS paper on TVM 
 * https://arxiv.org/pdf/1809.02697.pdf
 * Optimizing CNN Model Inference on CPUs
-### Abstract
+#### Abstract
 > The popularity of [[Convolutional Neural Network]] (CNN) models and the ubiquity of CPUs imply that better performance of CNN model inference on CPUs can deliver significant gain to a large number of users. To improve the performance of CNN inference on CPUs, current approaches like [[MXNet]] and Intel [[OpenVINO]] usually treat the model as a graph and use the high-performance libraries such as Intel [[MKL-DNN]] to implement the operations of the graph. 
 
 > While achieving reasonable performance on individual operations from the off-the-shelf libraries, this solution makes it inflexible to conduct optimizations at the graph level, as the local operation-level optimizations are predefined. Therefore, it is restrictive and misses the opportunity to optimize the end-to-end inference pipeline as a whole. 
