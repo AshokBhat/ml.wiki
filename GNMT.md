@@ -4,6 +4,6 @@
 * Uses [[ANN]] to increase fluency and accuracy in Google Translate
 ## FAQ
 - What is GNMT?
-- What is the state-of-the-art in machine translation?
+- What is the [[state-of-the-art]] in machine translation?
 ## See also
 * [[MLPerf Inference]] 

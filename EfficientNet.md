@@ -14,9 +14,9 @@
 
 > To go even further, we use neural architecture search to design a new baseline network and scale it up to obtain a family of models, called [[EfficientNet]]s, which achieve much better [[accuracy]] and efficiency than previous ConvNets. 
 
-> In particular, our **EfficientNet-B7 achieves state-of-the-art 84.4% [[top-1|top-1 accuracy]] / 97.1% [[top-5 accuracy]] on [[ImageNet]], while being 8.4x smaller and 6.1x faster on [[inference]] than the best existing ConvNet**.
+> In particular, our **EfficientNet-B7 achieves [[state-of-the-art]] 84.4% [[top-1|top-1 accuracy]] / 97.1% [[top-5 accuracy]] on [[ImageNet]], while being 8.4x smaller and 6.1x faster on [[inference]] than the best existing ConvNet**.
 
-> Our EfficientNets also transfer well and achieve state-of-the-art accuracy on [[CIFAR-100|CIFAR]] (91.7%), Flowers (98.8%), and 3 other [[transfer learning]] [[dataset]]s, with an order of magnitude fewer [[parameter]]s
+> Our EfficientNets also transfer well and achieve [[state-of-the-art]] accuracy on [[CIFAR-100|CIFAR]] (91.7%), Flowers (98.8%), and 3 other [[transfer learning]] [[dataset]]s, with an order of magnitude fewer [[parameter]]s
 
 ## FAQ
 - What are EfficientNets?

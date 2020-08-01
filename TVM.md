@@ -14,7 +14,7 @@
 
 > This paper presents NeoCPU, a comprehensive approach of CNN model inference on CPUs that employs a full-stack and systematic scheme of optimizations. NeoCPU optimizes the operations as templates without relying on third-parties libraries, which enables further improvement of the performance via operation- and graph-level joint optimization. 
 
-> Experiments show that **NeoCPU achieves up to 3.45× lower latency for CNN model inference than the current state-of-the-art implementations on various kinds of popular CPUs**
+> Experiments show that **NeoCPU achieves up to 3.45× lower latency for CNN model inference than the current [[state-of-the-art]] implementations on various kinds of popular CPUs**
 
 ## See also
 * [[TensorFlow XLA]]
