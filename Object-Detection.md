@@ -1,5 +1,5 @@
 ## Description
-* Detecting instances of semantic objects of a certain class in digital images and videos
+* Detecting objects in digital images and videos using [[machine learning]]
 * Examples: face detection, pedestrian detection
 
 ![](https://miro.medium.com/max/240/1*xWntyXM0W-SuDMgWMM6mCg.png)
