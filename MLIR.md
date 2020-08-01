@@ -11,7 +11,7 @@ Source: iq.opengenus.org
 
 ### TensorFlow connection 
 * Developed primarily to improve the support of [[TensorFlow]] on different backends 
-* Used as part of [[TensorFlow Runtime]]
+* Used as part of [[TensorFlow Runtime|TFRT]]
 
 ### LLVM connection
 * Originated by Chris Lattner while he was at [[Google]] 
