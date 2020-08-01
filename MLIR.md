@@ -3,7 +3,7 @@
 * An intermediate representation (IR) system 
 * Between a language (like C) or library (like [[TensorFlow]]) and the compiler backend (like LLVM)
 * Allows code reuse between compiler stack of different languages
-* Can be used for any language in general.
+* Can be used for any language in general
 
 ### MLIR Architecture
 ![MLIR Architecture ](https://iq.opengenus.org/content/images/2019/09/mlir_architecture.jpg)
