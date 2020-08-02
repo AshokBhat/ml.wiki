@@ -1,7 +1,9 @@
 ## About
-* Operation to transform the input image or batch into a matrix
-* Used to convert [[convolution]] operation into a [[matrix multiplication]]. 
-![](https://leonardoaraujosantos.gitbooks.io/artificial-inteligence/content/image_folder_4/im2col_operation.png)
+* Transforming input image (or images in case of a batch) into a matrix
+* To convert [[convolution]] operation into a [[matrix multiplication]]. 
+
+### Operation
+![](http://up9rade.com/img/nn028.png)
 
 ## FAQ
 - What is im2col?
