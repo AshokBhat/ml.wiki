@@ -1,9 +1,10 @@
 ## About
-* Transforming input image (or images in case of a batch) into a matrix
+* Transform input image (or images in case of a batch) into a matrix
 * To convert [[convolution]] operation into a [[matrix multiplication]]. 
 
 ### Operation
-![](http://up9rade.com/img/nn028.png)
+* Rearrange image blocks into columns
+* ![](http://up9rade.com/img/nn028.png)
 
 ## FAQ
 - What is im2col?
