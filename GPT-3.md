@@ -1,7 +1,7 @@
 ## About
 * Generative Pre-trained Transformer 3 (GPT-3)
 * Autoregressive language model
-* Created by [[OpenAI]]
+* Third in a series of autocomplete tools designed by [[OpenAI]]
 
 ## Characteristics
 * 175 billion parameters
