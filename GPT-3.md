@@ -1,0 +1,14 @@
+## About
+* Generative Pre-trained Transformer 3 (GPT-3)
+* Autoregressive language model
+* Created by [[OpenAI]]
+
+## Characteristics
+* 175 billion parameters
+* Introduced in May 2020, and is in beta testing as of July 2020
+
+## Use-cases
+* Predicting text
+
+## See also
+* [[OpenAI]]
