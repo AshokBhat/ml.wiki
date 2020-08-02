@@ -50,6 +50,7 @@
 * [[Clustering]]
 * [[CNN]]
 * [[COCO]]
+* [[col2im]]
 * [[Computer vision]]
 * [[Conda]]
 * [[ConvNet]]
@@ -155,6 +156,7 @@
 
 ## M
 * [[Machine Learning]] | [[Machine Translation]]
+* [[Matrix multiplication]]
 * [[Max pooling]]
 * [[Microsoft]] | [[Microsoft Azure]] | [[Microsoft Cognitive Toolkit]]
 * [[Mini Batch]] | [[Mini batch gradient descent]]
