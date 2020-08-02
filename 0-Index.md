@@ -24,13 +24,7 @@
 * [[AutoEncoder]]
 * [[AutoML]]
 * [[Average Pooling]]
-* [[AWS]]
-* [[AWS EC2]]
-* [[AWS Elastic Inference]]
-* [[AWS Inferentia]]
-* [[AWS IoT Greengrass]]
-* [[AWS Lambda]]
-* [[AWS SageMaker]]
+* [[AWS]] | [[AWS EC2]] | [[AWS Elastic Inference]] | [[AWS Inferentia]] | [[AWS IoT Greengrass]] | [[AWS Lambda]] | [[AWS SageMaker]]
 
 
 ## B
