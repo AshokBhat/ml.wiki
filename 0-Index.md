@@ -25,7 +25,7 @@
 * [[AutoEncoder]]
 * [[AutoML]]
 * [[Average Pooling]]
-* [[AWS]] | [[AWS EC2]] | [[AWS Elastic Inference]] | [[AWS Inferentia]] | [[AWS IoT Greengrass]] | [[AWS Lambda]] | [[AWS SageMaker]]
+* [[AWS]] | [[AWS EC2]] | [[AWS Elastic Inference]] | [[AWS Graviton]] | [[AWS Inferentia]] | [[AWS IoT Greengrass]] | [[AWS Lambda]] | [[AWS SageMaker]]
 
 
 ## B
@@ -203,7 +203,6 @@
 * [[Partial derivative]]
 * [[PASCAL VOC]]
 * [[Perceptron]]
-* [[pip (package manager)]]
 * [[Pointwise Convolution]]
 * [[Poisson Distribution]]
 * [[Pooling]] | [[Pooling Layer]]

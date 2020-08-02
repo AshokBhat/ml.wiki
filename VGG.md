@@ -34,7 +34,7 @@ Built using:
 
 > These findings were the basis of our [[ImageNet]] Challenge 2014 submission, where our team secured the first and the second places in the localisation and classification tracks respectively. 
 
-> We also show that our representations generalise well to other datasets, where they achieve [[[[state-of-the-art]]]] results. 
+> We also show that our representations generalise well to other datasets, where they achieve [[state-of-the-art]] results. 
 
 > We have made our two best-performing [[ConvNet]] [[model]]s publicly available to facilitate further research on the use of deep visual representations in [[computer vision]].
 
@@ -72,6 +72,6 @@ Built using:
 |predictions |(Dense)|          (None, 1000)|              4097000   |
 
 ##  See also 
-* State-of-the-art : [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] | [[EfficientNet]]
+* [[State-of-the-art]] : [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] | [[EfficientNet]]
 * Others: [[DenseNet]] | [[MobileNet]] | [[ResNext]]
 

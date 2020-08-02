@@ -23,6 +23,6 @@
 
 ## See also 
 * [[Groq]] | [[Habana Labs]] | [[Graphcore]]
-* Google [[TPU|Tensor Processing Unit]]
+* Google [[TPU]]
 * [[AWS EC2]] | [[AWS Elastic Inference]]
 * [[AWS Graviton]] | [[AWS Inferentia]]
