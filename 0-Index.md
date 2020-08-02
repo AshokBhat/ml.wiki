@@ -11,6 +11,7 @@
 ## A
 * [[Accuracy]]
 * [[Activation function]]
+* [[AI]]
 * [[AlexNet]]
 * [[Amazon]]
 * [[AMD]]
@@ -20,6 +21,7 @@
 * [[Applied ML]]
 * [[Arm]] | [[Arm Compute Library]]
 * [[ArmNN]]
+* [[arXiv]]
 * [[AutoEncoder]]
 * [[AutoML]]
 * [[Average Pooling]]
@@ -64,7 +66,7 @@
 * [[Data formats]] | [[Data mining]]
 * [[Dataset]]
 * [[Deconvolutional Neural Network]]
-* [[Deep learning]] | [[Deep Neural Network]]
+* [[Deep Learning]] | [[Deep Neural Network]]
 * [[DenseNet]]
 * [[Depth]]
 * [[Depthwise Convolution]]
@@ -104,6 +106,7 @@
 * [[GNMT]]
 * [[Google]] | [[Google Cloud]] | [[Google Colab]]
 * [[GPGPU]]
+* [[GPT 3]]
 * [[GPU]]
 * [[Gradient]] | [[Gradient Descent]] | [[Gradient step]]
 * [[Graph]]
@@ -151,7 +154,7 @@
 
 
 ## M
-* [[Machine learning]] | [[Machine Translation]]
+* [[Machine Learning]] | [[Machine Translation]]
 * [[Max pooling]]
 * [[Microsoft]] | [[Microsoft Azure]] | [[Microsoft Cognitive Toolkit]]
 * [[Mini Batch]] | [[Mini batch gradient descent]]
@@ -181,9 +184,9 @@
 ## O
 * [[Object Detection]]
 * [[One Hot Encoding]]
-* [[oneDNN]] | [[oneDNN AArch64]] | [[oneDNN performance]]
-* [[OneDNN GEMM]]
+* [[oneDNN]] | [[oneDNN AArch64]] | [[oneDNN GEMM]] | [[oneDNN performance]]
 * [[ONNX]]
+* [[OpenAI]]
 * [[OpenBLAS]]
 * [[OpenMP]]
 * [[OpenVINO]]
@@ -242,8 +245,7 @@
 * [[template]]
 * [[Tensor]]
 * [[TensorBoard]]
-* [[TensorFlow]] | [[TensorFlow Benchmarking]] | [[TensorFlow Eager]] | [[TensorFlow Eigen]] | [[TensorFlow examples]] | [[TensorFlow Hub]] | [[TensorFlow Lite]] | [[TensorFlow Serving]] | [[TensorFlow Versions]] | [[TensorFlow XLA]]
-* [[TensorFlow.js]]
+* [[TensorFlow]] | [[TensorFlow Benchmarking]] | [[TensorFlow Eager]] | [[TensorFlow Eigen]] | [[TensorFlow examples]] | [[TensorFlow Hub]] | [[TensorFlow Lite]] | [[TensorFlow Serving]] | [[TensorFlow Versions]] | [[TensorFlow XLA]] | [[TensorFlow.js]]
 * [[TensorRT]]
 * [[Test set]]
 * [[TF from source]]
