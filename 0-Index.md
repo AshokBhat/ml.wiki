@@ -1,79 +1,79 @@
 
 
 ## 0
-[[0-Index]] | 
+[[0 Index]]
 
 ## 1
-[[1x1-Convolution]] | 
+[[1x1 Convolution]]
 
 ## A
-[[Accuracy]] | [[Activation-function]] | [[AlexNet]] | [[Amazon]] | [[AMD]] | [[AndroidNN]] | [[ANN]] | [[Apple]] | [[Applied-ML]] | [[Arm]] | [[Arm-Compute-Library]] | [[ArmNN]] | [[AutoEncoder]] | [[AutoML]] | [[Average-Pooling]] | [[AWS]] | [[AWS-EC2]] | [[AWS-Elastic-Inference]] | [[AWS-Inferentia]] | [[AWS-IoT-Greengrass]] | [[AWS-Lambda]] | [[AWS-SageMaker]] | 
+[[Accuracy]] | [[Activation function]] | [[AlexNet]] | [[Amazon]] | [[AMD]] | [[AndroidNN]] | [[ANN]] | [[Apple]] | [[Applied ML]] | [[Arm]] | [[Arm Compute Library]] | [[ArmNN]] | [[AutoEncoder]] | [[AutoML]] | [[Average Pooling]] | [[AWS]] | [[AWS EC2]] | [[AWS Elastic Inference]] | [[AWS Inferentia]] | [[AWS IoT Greengrass]] | [[AWS Lambda]] | [[AWS SageMaker]]
 
 ## B
-[[Backpropagation]] | [[Backward-pass]] | [[Batch]] | [[Batch-gradient-descent]] | [[Batch-Normalization]] | [[Batch-size]] | [[Bazel]] | [[benchdnn]] | [[BERT]] | [[bfloat16]] | [[bfloat16-Arm]] | [[bfloat16-inference]] | [[bfloat16-Intel]] | [[bfloat16-training]] | [[Bias]] | [[Binary-classification]] | [[BLAS]] | [[BLIS]] | [[Book:-ML-for-everyone]] | 
+[[Backpropagation]] | [[Backward pass]] | [[Batch]] | [[Batch gradient descent]] | [[Batch Normalization]] | [[Batch size]] | [[Bazel]] | [[benchdnn]] | [[BERT]] | [[bfloat16]] | [[bfloat16 Arm]] | [[bfloat16 inference]] | [[bfloat16 Intel]] | [[bfloat16 training]] | [[Bias]] | [[Binary classification]] | [[BLAS]] | [[BLIS]] | [[Book: ML for everyone]]
 
 ## C
-[[Caffe]] | [[CIFAR]] | [[Classification]] | [[Clustering]] | [[CNN]] | [[COCO]] | [[Computer-vision]] | [[Conda]] | [[ConvNet]] | [[Convolution]] | [[Convolutional-Filter]] | [[Convolutional-Layer]] | [[Convolutional-Neural-Network]] | [[Core-ML]] | [[Cost-function]] | [[CuBlas]] | [[CUDA]] | [[cuDNN]] | 
+[[Caffe]] | [[CIFAR]] | [[Classification]] | [[Clustering]] | [[CNN]] | [[COCO]] | [[Computer vision]] | [[Conda]] | [[ConvNet]] | [[Convolution]] | [[Convolutional Filter]] | [[Convolutional Layer]] | [[Convolutional Neural Network]] | [[Core ML]] | [[Cost function]] | [[CuBlas]] | [[CUDA]] | [[cuDNN]]
 
 ## D
-[[Data-formats]] | [[Data-mining]] | [[Dataset]] | [[Deconvolutional-Neural-Network]] | [[Deep-learning]] | [[Deep-Neural-Network]] | [[DenseNet]] | [[Depth]] | [[Depthwise-Convolution]] | [[Dimensionality-reduction]] | [[Discrete-Probability-Distribution]] | [[DNN]] | [[DNNL]] | [[Down-Sampling]] | [[Dropout]] | 
+[[Data formats]] | [[Data mining]] | [[Dataset]] | [[Deconvolutional Neural Network]] | [[Deep learning]] | [[Deep Neural Network]] | [[DenseNet]] | [[Depth]] | [[Depthwise Convolution]] | [[Dimensionality reduction]] | [[Discrete Probability Distribution]] | [[DNN]] | [[DNNL]] | [[Down Sampling]] | [[Dropout]]
 
 ## E
-[[EfficientNet]] | [[Eigen]] | [[Epoch]] | [[Example]] | [[Exploding-Gradient-Problem]] | 
+[[EfficientNet]] | [[Eigen]] | [[Epoch]] | [[Example]] | [[Exploding Gradient Problem]]
 
 ## F
-[[Face-detection]] | [[Facebook]] | [[Feature]] | [[Feature-engineering]] | [[Feature-extraction]] | [[Feature-map]] | [[Feature-selection]] | [[Federated-learning]] | [[Feedforward-neural-network]] | [[FLOPS]] | [[Forward-pass]] | [[FP16]] | [[FP32]] | [[Fully-Connected-Layer]] | 
+[[Face detection]] | [[Facebook]] | [[Feature]] | [[Feature engineering]] | [[Feature extraction]] | [[Feature map]] | [[Feature selection]] | [[Federated learning]] | [[Feedforward neural network]] | [[FLOPS]] | [[Forward pass]] | [[FP16]] | [[FP32]] | [[Fully Connected Layer]]
 
 ## G
-[[GAN]] | [[GEMM]] | [[Generative-Adversarial-Network]] | [[GNMT]] | [[Google]] | [[Google-Cloud]] | [[Google-Colab]] | [[GPGPU]] | [[GPU]] | [[Gradient]] | [[Gradient-Descent]] | [[Gradient-step]] | [[Graph]] | [[Graphcore]] | [[Groq]] | 
+[[GAN]] | [[GEMM]] | [[Generative Adversarial Network]] | [[GNMT]] | [[Google]] | [[Google Cloud]] | [[Google Colab]] | [[GPGPU]] | [[GPU]] | [[Gradient]] | [[Gradient Descent]] | [[Gradient step]] | [[Graph]] | [[Graphcore]] | [[Groq]]
 
 ## H
-[[Habana-Labs]] | [[Home]] | [[Hyperparameter]] | 
+[[Habana Labs]] | [[Home]] | [[Hyperparameter]]
 
 ## I
-[[Ian-Goodfellow]] | [[ILSVRC]] | [[im2col]] | [[Image-classification]] | [[ImageNet]] | [[Inception]] | [[Inception-v1]] | [[Inception-v3]] | [[Inference]] | [[Inference-engine]] | [[INT8]] | [[Intel]] | [[Intel-Optimised-TensorFlow]] | [[Iteration]] | 
+[[Ian Goodfellow]] | [[ILSVRC]] | [[im2col]] | [[Image classification]] | [[ImageNet]] | [[Inception]] | [[Inception v1]] | [[Inception v3]] | [[Inference]] | [[Inference engine]] | [[INT8]] | [[Intel]] | [[Intel Optimised TensorFlow]] | [[Iteration]]
 
 ## J
-[[Jupyter]] | 
+[[Jupyter]]
 
 ## K
-[[Keras]] | 
+[[Keras]]
 
 ## L
-[[Label]] | [[Label-Encoding]] | [[Labeled-example]] | [[Layer]] | [[Learning-rate]] | [[Linear-regression]] | [[Logistic-regression]] | [[Logit]] | [[Loss]] | [[Loss-curve]] | [[Loss-function]] | [[LSTM]] | 
+[[Label]] | [[Label Encoding]] | [[Labeled example]] | [[Layer]] | [[Learning rate]] | [[Linear regression]] | [[Logistic regression]] | [[Logit]] | [[Loss]] | [[Loss curve]] | [[Loss function]] | [[LSTM]]
 
 ## M
-[[Machine-learning]] | [[Machine-Translation]] | [[Max-pooling]] | [[Microsoft]] | [[Microsoft-Azure]] | [[Microsoft-Cognitive-Toolkit]] | [[Mini-Batch]] | [[Mini-batch-gradient-descent]] | [[MKL]] | [[MKL-DNN]] | [[MLCommons]] | [[MLIR]] | [[MLPerf]] | [[MLPerf-Inference]] | [[MLPerf-Training]] | [[MNIST]] | [[MobileNet]] | [[MobileNet-v1]] | [[MobileNet-v2]] | [[Model]] | [[Model-Zoo]] | [[MPI]] | [[MXNet]] | 
+[[Machine learning]] | [[Machine Translation]] | [[Max pooling]] | [[Microsoft]] | [[Microsoft Azure]] | [[Microsoft Cognitive Toolkit]] | [[Mini Batch]] | [[Mini batch gradient descent]] | [[MKL]] | [[MKL DNN]] | [[MLCommons]] | [[MLIR]] | [[MLPerf]] | [[MLPerf Inference]] | [[MLPerf Training]] | [[MNIST]] | [[MobileNet]] | [[MobileNet v1]] | [[MobileNet v2]] | [[Model]] | [[Model Zoo]] | [[MPI]] | [[MXNet]]
 
 ## N
-[[Natural-Language-Processing]] | [[Neural-network]] | [[NeurIPS]] | [[Neuron]] | [[NLP]] | [[Normalization]] | [[Numerical-linear-algebra]] | [[NumPy]] | [[Nvidia]] | [[Nvidia-Tesla]] | 
+[[Natural Language Processing]] | [[Neural network]] | [[NeurIPS]] | [[Neuron]] | [[NLP]] | [[Normalization]] | [[Numerical linear algebra]] | [[NumPy]] | [[Nvidia]] | [[Nvidia Tesla]]
 
 ## O
-[[Object-Detection]] | [[One-Hot-Encoding]] | [[oneDNN]] | [[oneDNN-AArch64]] | [[OneDNN-GEMM]] | [[oneDNN-performance]] | [[ONNX]] | [[OpenBLAS]] | [[OpenMP]] | [[OpenVINO]] | [[Operator]] | [[Operator-Fusion]] | [[Optimizer]] | [[Overfitting]] | 
+[[Object Detection]] | [[One Hot Encoding]] | [[oneDNN]] | [[oneDNN AArch64]] | [[OneDNN GEMM]] | [[oneDNN performance]] | [[ONNX]] | [[OpenBLAS]] | [[OpenMP]] | [[OpenVINO]] | [[Operator]] | [[Operator Fusion]] | [[Optimizer]] | [[Overfitting]]
 
 ## P
-[[Pandas]] | [[Parameter]] | [[Partial-derivative]] | [[PASCAL-VOC]] | [[Perceptron]] | [[pip-(package-manager)]] | [[Pointwise-Convolution]] | [[Poisson-Distribution]] | [[Pooling]] | [[Pooling-Layer]] | [[Prediction]] | [[Pruning]] | [[Python]] | [[PyTorch]] | 
+[[Pandas]] | [[Parameter]] | [[Partial derivative]] | [[PASCAL VOC]] | [[Perceptron]] | [[pip (package manager)]] | [[Pointwise Convolution]] | [[Poisson Distribution]] | [[Pooling]] | [[Pooling Layer]] | [[Prediction]] | [[Pruning]] | [[Python]] | [[PyTorch]]
 
 ## Q
-[[Quantization]] | 
+[[Quantization]]
 
 ## R
-[[Receptive-field]] | [[Regression]] | [[Regularization]] | [[Reinforcement-learning]] | [[ReLU]] | [[ResNet]] | [[ResNet-50]] | [[ResNet-50-Performance]] | [[ResNeXt]] | [[RNN]] | 
+[[Receptive field]] | [[Regression]] | [[Regularization]] | [[Reinforcement learning]] | [[ReLU]] | [[ResNet]] | [[ResNet 50]] | [[ResNet 50 Performance]] | [[ResNeXt]] | [[RNN]]
 
 ## S
-[[SciPy]] | [[Semi-supervised-learning]] | [[Sigmoid]] | [[Softmax]] | [[Speech-recognition]] | [[SSD]] | [[State-of-the-art]] | [[Stochastic-gradient-descent]] | [[StyleGAN]] | [[Supervised-learning]] | [[SVM]] | 
+[[SciPy]] | [[Semi supervised learning]] | [[Sigmoid]] | [[Softmax]] | [[Speech recognition]] | [[SSD]] | [[State of the art]] | [[Stochastic gradient descent]] | [[StyleGAN]] | [[Supervised learning]] | [[SVM]]
 
 ## T
-[[Tanh]] | [[template]] | [[Tensor]] | [[TensorBoard]] | [[TensorFlow]] | [[TensorFlow-Benchmarking]] | [[TensorFlow-Eager]] | [[TensorFlow-Eigen]] | [[TensorFlow-examples]] | [[TensorFlow-Hub]] | [[TensorFlow-Lite]] | [[TensorFlow-Serving]] | [[TensorFlow-Versions]] | [[TensorFlow-XLA]] | [[TensorFlow.js]] | [[TensorRT]] | [[Test-set]] | [[TF-from-source]] | [[TFLOPS]] | [[TFRT]] | [[Tiling]] | [[Top-1-Accuracy]] | [[Top-5-Accuracy]] | [[TOPS]] | [[TorchServe]] | [[TPU]] | [[Training]] | [[Training-set]] | [[Transfer-learning]] | [[TVM]] | 
+[[Tanh]] | [[template]] | [[Tensor]] | [[TensorBoard]] | [[TensorFlow]] | [[TensorFlow Benchmarking]] | [[TensorFlow Eager]] | [[TensorFlow Eigen]] | [[TensorFlow examples]] | [[TensorFlow Hub]] | [[TensorFlow Lite]] | [[TensorFlow Serving]] | [[TensorFlow Versions]] | [[TensorFlow XLA]] | [[TensorFlow.js]] | [[TensorRT]] | [[Test set]] | [[TF from source]] | [[TFLOPS]] | [[TFRT]] | [[Tiling]] | [[Top 1 Accuracy]] | [[Top 5 Accuracy]] | [[TOPS]] | [[TorchServe]] | [[TPU]] | [[Training]] | [[Training set]] | [[Transfer learning]] | [[TVM]]
 
 ## U
-[[Underfitting]] | [[Unlabeled-example]] | [[Unsupervised-Learning]] | 
+[[Underfitting]] | [[Unlabeled example]] | [[Unsupervised Learning]]
 
 ## V
-[[Validation-set]] | [[Vanishing-gradient]] | [[Vanishing-gradient-problem]] | [[VGG]] | 
+[[Validation set]] | [[Vanishing gradient]] | [[Vanishing gradient problem]] | [[VGG]]
 
 ## W
-[[Weight]] | 
+[[Weight]]
 
 ## X
-[[Xbyak]] | 
+[[Xbyak]]
