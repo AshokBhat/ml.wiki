@@ -1,4 +1,4 @@
-### mkldnn_sgemm - GEMM routine in [[OneDNN]]
+### mkldnn_sgemm - GEMM routine in [[oneDNN]]
 ### Difference with `cblas_sgemm`:
 * `row-major` matrix layout and cannot be changed.
 * Matrix transpositions is controlled using `Fortran`-style char arguments: 'N' for non-transposed case and 'T' for transposed case.
