@@ -1,79 +1,79 @@
 
 
- ##0
-[[0-Index.md]] | 
+##0
+[[0-Index]] | 
 
- ##1
-[[1x1-Convolution.md]] | 
+##1
+[[1x1-Convolution]] | 
 
- ##A
-[[Accuracy.md]] | [[Activation-function.md]] | [[AlexNet.md]] | [[Amazon.md]] | [[AMD.md]] | [[AndroidNN.md]] | [[ANN.md]] | [[Apple.md]] | [[Applied-ML.md]] | [[Arm-Compute-Library.md]] | [[Arm.md]] | [[ArmNN.md]] | [[AutoEncoder.md]] | [[AutoML.md]] | [[Average-Pooling.md]] | [[AWS-EC2.md]] | [[AWS-Elastic-Inference.md]] | [[AWS-Inferentia.md]] | [[AWS-IoT-Greengrass.md]] | [[AWS-Lambda.md]] | [[AWS-SageMaker.md]] | [[AWS.md]] | 
+##A
+[[Accuracy]] | [[Activation-function]] | [[AlexNet]] | [[Amazon]] | [[AMD]] | [[AndroidNN]] | [[ANN]] | [[Apple]] | [[Applied-ML]] | [[Arm]] | [[Arm-Compute-Library]] | [[ArmNN]] | [[AutoEncoder]] | [[AutoML]] | [[Average-Pooling]] | [[AWS]] | [[AWS-EC2]] | [[AWS-Elastic-Inference]] | [[AWS-Inferentia]] | [[AWS-IoT-Greengrass]] | [[AWS-Lambda]] | [[AWS-SageMaker]] | 
 
- ##B
-[[Backpropagation.md]] | [[Backward-pass.md]] | [[Batch-gradient-descent.md]] | [[Batch-Normalization.md]] | [[Batch-size.md]] | [[Batch.md]] | [[Bazel.md]] | [[benchdnn.md]] | [[BERT.md]] | [[bfloat16-Arm.md]] | [[bfloat16-inference.md]] | [[bfloat16-Intel.md]] | [[bfloat16-training.md]] | [[bfloat16.md]] | [[Bias.md]] | [[Binary-classification.md]] | [[BLAS.md]] | [[BLIS.md]] | [[Book:-ML-for-everyone.md]] | 
+##B
+[[Backpropagation]] | [[Backward-pass]] | [[Batch]] | [[Batch-gradient-descent]] | [[Batch-Normalization]] | [[Batch-size]] | [[Bazel]] | [[benchdnn]] | [[BERT]] | [[bfloat16]] | [[bfloat16-Arm]] | [[bfloat16-inference]] | [[bfloat16-Intel]] | [[bfloat16-training]] | [[Bias]] | [[Binary-classification]] | [[BLAS]] | [[BLIS]] | [[Book:-ML-for-everyone]] | 
 
- ##C
-[[Caffe.md]] | [[CIFAR.md]] | [[Classification.md]] | [[Clustering.md]] | [[CNN.md]] | [[COCO.md]] | [[Computer-vision.md]] | [[Conda.md]] | [[ConvNet.md]] | [[Convolution.md]] | [[Convolutional-Filter.md]] | [[Convolutional-Layer.md]] | [[Convolutional-Neural-Network.md]] | [[Core-ML.md]] | [[Cost-function.md]] | [[CuBlas.md]] | [[CUDA.md]] | [[cuDNN.md]] | 
+##C
+[[Caffe]] | [[CIFAR]] | [[Classification]] | [[Clustering]] | [[CNN]] | [[COCO]] | [[Computer-vision]] | [[Conda]] | [[ConvNet]] | [[Convolution]] | [[Convolutional-Filter]] | [[Convolutional-Layer]] | [[Convolutional-Neural-Network]] | [[Core-ML]] | [[Cost-function]] | [[CuBlas]] | [[CUDA]] | [[cuDNN]] | 
 
- ##D
-[[Data-formats.md]] | [[Data-mining.md]] | [[Dataset.md]] | [[Deconvolutional-Neural-Network.md]] | [[Deep-learning.md]] | [[Deep-Neural-Network.md]] | [[DenseNet.md]] | [[Depth.md]] | [[Depthwise-Convolution.md]] | [[Dimensionality-reduction.md]] | [[Discrete-Probability-Distribution.md]] | [[DNN.md]] | [[DNNL.md]] | [[Down-Sampling.md]] | [[Dropout.md]] | 
+##D
+[[Data-formats]] | [[Data-mining]] | [[Dataset]] | [[Deconvolutional-Neural-Network]] | [[Deep-learning]] | [[Deep-Neural-Network]] | [[DenseNet]] | [[Depth]] | [[Depthwise-Convolution]] | [[Dimensionality-reduction]] | [[Discrete-Probability-Distribution]] | [[DNN]] | [[DNNL]] | [[Down-Sampling]] | [[Dropout]] | 
 
- ##E
-[[EfficientNet.md]] | [[Eigen.md]] | [[Epoch.md]] | [[Example.md]] | [[Exploding-Gradient-Problem.md]] | 
+##E
+[[EfficientNet]] | [[Eigen]] | [[Epoch]] | [[Example]] | [[Exploding-Gradient-Problem]] | 
 
- ##F
-[[Face-detection.md]] | [[Facebook.md]] | [[Feature-engineering.md]] | [[Feature-extraction.md]] | [[Feature-map.md]] | [[Feature-selection.md]] | [[Feature.md]] | [[Federated-learning.md]] | [[Feedforward-neural-network.md]] | [[FLOPS.md]] | [[Forward-pass.md]] | [[FP16.md]] | [[FP32.md]] | [[Fully-Connected-Layer.md]] | 
+##F
+[[Face-detection]] | [[Facebook]] | [[Feature]] | [[Feature-engineering]] | [[Feature-extraction]] | [[Feature-map]] | [[Feature-selection]] | [[Federated-learning]] | [[Feedforward-neural-network]] | [[FLOPS]] | [[Forward-pass]] | [[FP16]] | [[FP32]] | [[Fully-Connected-Layer]] | 
 
- ##G
-[[GAN.md]] | [[GEMM.md]] | [[Generative-Adversarial-Network.md]] | [[GNMT.md]] | [[Google-Cloud.md]] | [[Google-Colab.md]] | [[Google.md]] | [[GPGPU.md]] | [[GPU.md]] | [[Gradient-Descent.md]] | [[Gradient-step.md]] | [[Gradient.md]] | [[Graph.md]] | [[Graphcore.md]] | [[Groq.md]] | 
+##G
+[[GAN]] | [[GEMM]] | [[Generative-Adversarial-Network]] | [[GNMT]] | [[Google]] | [[Google-Cloud]] | [[Google-Colab]] | [[GPGPU]] | [[GPU]] | [[Gradient]] | [[Gradient-Descent]] | [[Gradient-step]] | [[Graph]] | [[Graphcore]] | [[Groq]] | 
 
- ##H
-[[Habana-Labs.md]] | [[Home.md]] | [[Hyperparameter.md]] | 
+##H
+[[Habana-Labs]] | [[Home]] | [[Hyperparameter]] | 
 
- ##I
-[[Ian-Goodfellow.md]] | [[ILSVRC.md]] | [[im2col.md]] | [[Image-classification.md]] | [[ImageNet.md]] | [[Inception-v1.md]] | [[Inception-v3.md]] | [[Inception.md]] | [[Inference-engine.md]] | [[Inference.md]] | [[INT8.md]] | [[Intel-Optimised-TensorFlow.md]] | [[Intel.md]] | [[Iteration.md]] | 
+##I
+[[Ian-Goodfellow]] | [[ILSVRC]] | [[im2col]] | [[Image-classification]] | [[ImageNet]] | [[Inception]] | [[Inception-v1]] | [[Inception-v3]] | [[Inference]] | [[Inference-engine]] | [[INT8]] | [[Intel]] | [[Intel-Optimised-TensorFlow]] | [[Iteration]] | 
 
- ##J
-[[Jupyter.md]] | 
+##J
+[[Jupyter]] | 
 
- ##K
-[[Keras.md]] | 
+##K
+[[Keras]] | 
 
- ##L
-[[Label-Encoding.md]] | [[Label.md]] | [[Labeled-example.md]] | [[Layer.md]] | [[Learning-rate.md]] | [[Linear-regression.md]] | [[Logistic-regression.md]] | [[Logit.md]] | [[Loss-curve.md]] | [[Loss-function.md]] | [[Loss.md]] | [[LSTM.md]] | 
+##L
+[[Label]] | [[Label-Encoding]] | [[Labeled-example]] | [[Layer]] | [[Learning-rate]] | [[Linear-regression]] | [[Logistic-regression]] | [[Logit]] | [[Loss]] | [[Loss-curve]] | [[Loss-function]] | [[LSTM]] | 
 
- ##M
-[[Machine-learning.md]] | [[Machine-Translation.md]] | [[Max-pooling.md]] | [[Microsoft-Azure.md]] | [[Microsoft-Cognitive-Toolkit.md]] | [[Microsoft.md]] | [[Mini-batch-gradient-descent.md]] | [[Mini-Batch.md]] | [[MKL-DNN.md]] | [[MKL.md]] | [[MLCommons.md]] | [[MLIR.md]] | [[MLPerf-Inference.md]] | [[MLPerf-Training.md]] | [[MLPerf.md]] | [[MNIST.md]] | [[MobileNet-v1.md]] | [[MobileNet-v2.md]] | [[MobileNet.md]] | [[Model-Zoo.md]] | [[Model.md]] | [[MPI.md]] | [[MXNet.md]] | 
+##M
+[[Machine-learning]] | [[Machine-Translation]] | [[Max-pooling]] | [[Microsoft]] | [[Microsoft-Azure]] | [[Microsoft-Cognitive-Toolkit]] | [[Mini-Batch]] | [[Mini-batch-gradient-descent]] | [[MKL]] | [[MKL-DNN]] | [[MLCommons]] | [[MLIR]] | [[MLPerf]] | [[MLPerf-Inference]] | [[MLPerf-Training]] | [[MNIST]] | [[MobileNet]] | [[MobileNet-v1]] | [[MobileNet-v2]] | [[Model]] | [[Model-Zoo]] | [[MPI]] | [[MXNet]] | 
 
- ##N
-[[Natural-Language-Processing.md]] | [[Neural-network.md]] | [[NeurIPS.md]] | [[Neuron.md]] | [[NLP.md]] | [[Normalization.md]] | [[Numerical-linear-algebra.md]] | [[NumPy.md]] | [[Nvidia-Tesla.md]] | [[Nvidia.md]] | 
+##N
+[[Natural-Language-Processing]] | [[Neural-network]] | [[NeurIPS]] | [[Neuron]] | [[NLP]] | [[Normalization]] | [[Numerical-linear-algebra]] | [[NumPy]] | [[Nvidia]] | [[Nvidia-Tesla]] | 
 
- ##O
-[[Object-Detection.md]] | [[One-Hot-Encoding.md]] | [[oneDNN-AArch64.md]] | [[OneDNN-GEMM.md]] | [[oneDNN-performance.md]] | [[oneDNN.md]] | [[ONNX.md]] | [[OpenBLAS.md]] | [[OpenMP.md]] | [[OpenVINO.md]] | [[Operator-Fusion.md]] | [[Operator.md]] | [[Optimizer.md]] | [[Overfitting.md]] | 
+##O
+[[Object-Detection]] | [[One-Hot-Encoding]] | [[oneDNN]] | [[oneDNN-AArch64]] | [[OneDNN-GEMM]] | [[oneDNN-performance]] | [[ONNX]] | [[OpenBLAS]] | [[OpenMP]] | [[OpenVINO]] | [[Operator]] | [[Operator-Fusion]] | [[Optimizer]] | [[Overfitting]] | 
 
- ##P
-[[Pandas.md]] | [[Parameter.md]] | [[Partial-derivative.md]] | [[PASCAL-VOC.md]] | [[Perceptron.md]] | [[pip-(package-manager).md]] | [[Pointwise-Convolution.md]] | [[Poisson-Distribution.md]] | [[Pooling-Layer.md]] | [[Pooling.md]] | [[Prediction.md]] | [[Pruning.md]] | [[Python.md]] | [[PyTorch.md]] | 
+##P
+[[Pandas]] | [[Parameter]] | [[Partial-derivative]] | [[PASCAL-VOC]] | [[Perceptron]] | [[pip-(package-manager)]] | [[Pointwise-Convolution]] | [[Poisson-Distribution]] | [[Pooling]] | [[Pooling-Layer]] | [[Prediction]] | [[Pruning]] | [[Python]] | [[PyTorch]] | 
 
- ##Q
-[[Quantization.md]] | 
+##Q
+[[Quantization]] | 
 
- ##R
-[[Receptive-field.md]] | [[Regression.md]] | [[Regularization.md]] | [[Reinforcement-learning.md]] | [[ReLU.md]] | [[ResNet-50-Performance.md]] | [[ResNet-50.md]] | [[ResNet.md]] | [[ResNeXt.md]] | [[RNN.md]] | 
+##R
+[[Receptive-field]] | [[Regression]] | [[Regularization]] | [[Reinforcement-learning]] | [[ReLU]] | [[ResNet]] | [[ResNet-50]] | [[ResNet-50-Performance]] | [[ResNeXt]] | [[RNN]] | 
 
- ##S
-[[SciPy.md]] | [[Semi-supervised-learning.md]] | [[Sigmoid.md]] | [[Softmax.md]] | [[Speech-recognition.md]] | [[SSD.md]] | [[State-of-the-art.md]] | [[Stochastic-gradient-descent.md]] | [[StyleGAN.md]] | [[Supervised-learning.md]] | [[SVM.md]] | 
+##S
+[[SciPy]] | [[Semi-supervised-learning]] | [[Sigmoid]] | [[Softmax]] | [[Speech-recognition]] | [[SSD]] | [[State-of-the-art]] | [[Stochastic-gradient-descent]] | [[StyleGAN]] | [[Supervised-learning]] | [[SVM]] | 
 
- ##T
-[[Tanh.md]] | [[template.md]] | [[Tensor.md]] | [[TensorBoard.md]] | [[TensorFlow-Benchmarking.md]] | [[TensorFlow-Eager.md]] | [[TensorFlow-Eigen.md]] | [[TensorFlow-examples.md]] | [[TensorFlow-Hub.md]] | [[TensorFlow-Lite.md]] | [[TensorFlow-Serving.md]] | [[TensorFlow-Versions.md]] | [[TensorFlow-XLA.md]] | [[TensorFlow.js.md]] | [[TensorFlow.md]] | [[TensorRT.md]] | [[Test-set.md]] | [[TF-from-source.md]] | [[TFLOPS.md]] | [[TFRT.md]] | [[Tiling.md]] | [[Top-1-Accuracy.md]] | [[Top-5-Accuracy.md]] | [[TOPS.md]] | [[TorchServe.md]] | [[TPU.md]] | [[Training-set.md]] | [[Training.md]] | [[Transfer-learning.md]] | [[TVM.md]] | 
+##T
+[[Tanh]] | [[template]] | [[Tensor]] | [[TensorBoard]] | [[TensorFlow]] | [[TensorFlow-Benchmarking]] | [[TensorFlow-Eager]] | [[TensorFlow-Eigen]] | [[TensorFlow-examples]] | [[TensorFlow-Hub]] | [[TensorFlow-Lite]] | [[TensorFlow-Serving]] | [[TensorFlow-Versions]] | [[TensorFlow-XLA]] | [[TensorFlow.js]] | [[TensorRT]] | [[Test-set]] | [[TF-from-source]] | [[TFLOPS]] | [[TFRT]] | [[Tiling]] | [[Top-1-Accuracy]] | [[Top-5-Accuracy]] | [[TOPS]] | [[TorchServe]] | [[TPU]] | [[Training]] | [[Training-set]] | [[Transfer-learning]] | [[TVM]] | 
 
- ##U
-[[Underfitting.md]] | [[Unlabeled-example.md]] | [[Unsupervised-Learning.md]] | 
+##U
+[[Underfitting]] | [[Unlabeled-example]] | [[Unsupervised-Learning]] | 
 
- ##V
-[[Validation-set.md]] | [[Vanishing-gradient-problem.md]] | [[Vanishing-gradient.md]] | [[VGG.md]] | 
+##V
+[[Validation-set]] | [[Vanishing-gradient]] | [[Vanishing-gradient-problem]] | [[VGG]] | 
 
- ##W
-[[Weight.md]] | 
+##W
+[[Weight]] | 
 
- ##X
-[[Xbyak.md]] | 
+##X
+[[Xbyak]] | 
