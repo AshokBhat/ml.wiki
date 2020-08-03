@@ -1,5 +1,6 @@
 ## Description
 * SSD: Single Shot MultiBox Detector
+* Part of [[MLPerf]] benchmarks
 ## FAQ
 * What is SSD about?
 * Why is SSD important?
