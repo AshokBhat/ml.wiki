@@ -1,8 +1,6 @@
 ## About
-## Description
-* TBD
+* Mask R-CNN
 ## FAQ
-- **Q1**?
-  - A1
+
 ## See also
-* [[Template]] 
+* [[Object detection]] 
