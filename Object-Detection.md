@@ -8,5 +8,9 @@
 - What is object detection used for?
 - What is the difference between object detection and object recognition?
 - What is the best algorithm for object detection?
+
+## Models
+* [R-CNN]] | [[Fast R-CNN]] | [[Faster R-CNN]] | [[Mask R-CNN]] | [[Yolo]]
+
 ## See also
 * [[Image Classification]] 
