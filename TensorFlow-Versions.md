@@ -18,8 +18,9 @@
 ### TF 2.3.0 history
 |Version|Date|
 |-|-|
-|v2.3.0 | ?|
+|v2.3.0 | 27 July 20|
 |v2.3.0-rc0| 27 June 20|
+|v2.3.0-rc1| 08 July 20|
 
 ### TF 2.2.0 history
 |Version|Date|
