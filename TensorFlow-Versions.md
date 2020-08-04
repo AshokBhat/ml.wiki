@@ -2,7 +2,7 @@
 ### Master 
 |Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
 |-|-|-|-|-|-|-|-|
-|Tip     | 29/06/20|-|June 20|3.1.0|0.21.3|1.4.0|>= 1.16.0, < 1.19.0|
+|Tip     | 04/08/20|-|Jul 20|3.1.0|0.21.3|1.4.0|>= 1.16.0, < 1.19.0|
 
 ### Releases
 |Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
