@@ -16,3 +16,4 @@
 
 ## Other datasets
 * [[ImageNet]] | [[PASCAL VOC]] | [[COCO]] | [[MNIST]]
+* [[Object detection]]
