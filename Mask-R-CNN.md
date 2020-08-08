@@ -1,5 +1,5 @@
 ## About
-* A [[state of the art]] [[model]] for instance segmentation#
+* A [[state of the art]] [[model]] for instance segmentation
 * Developed on top of [[Faster R-CNN]]
 
 ## FAQ
