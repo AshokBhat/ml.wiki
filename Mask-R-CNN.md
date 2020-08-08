@@ -1,6 +1,5 @@
 ## About
-* Mask R-CNN
-* [[State-of-the-art]] in [[Object detection]]
+* A [[state of the art]] [[model]] for instance segmentation, developed on top of Faster R-CNN.
 
 ## FAQ
 
