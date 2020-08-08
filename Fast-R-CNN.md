@@ -1,5 +1,9 @@
 ## About
-* Mask R-CNN
+* Fast version of [[R-CNN]]
+
+## Architecture
+![](https://lilianweng.github.io/lil-log/assets/images/fast-RCNN.png)
+
 ## FAQ
 
 ## See also
