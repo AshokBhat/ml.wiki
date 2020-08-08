@@ -1,5 +1,6 @@
 ## About 
 ## PASCAL VOC(Visual Object Classes) project
+* PASCAL (Pattern Analysis, Statistical modelling and ComputAtional Learning)
 * Provides standardized image [[dataset]]s for object class recognition
 * Provides a common set of tools for accessing the [[dataset]]s and annotations
 * Enables evaluation and comparison of different methods 
