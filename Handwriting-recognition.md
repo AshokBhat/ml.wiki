@@ -1,5 +1,5 @@
 ## About
-* Using [[Machine Learning]] to recognize handwriting
+* Recognize handwriting using [[machine learning]]
 
 ## See 
 * [[Image classification]]
