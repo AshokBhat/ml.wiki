@@ -1,4 +1,8 @@
 ## About
-* Semantic segmentation is the task of assigning a class to every pixel in a given image
+* Assigning a class to every pixel in a given image using [[machine learning]]
+
+## Illustration
+![](https://miro.medium.com/max/600/1*rZ1vDrOBWqISFiNL5OMEbg.jpeg)
+
 ## See also
 * [[Object detection]]
