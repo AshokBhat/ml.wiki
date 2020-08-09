@@ -73,6 +73,7 @@
 * [[Depthwise Convolution]]
 * [[Dimensionality reduction]]
 * [[Discrete Probability Distribution]]
+* [[DLRM]]
 * [[DNN]]
 * [[DNNL]]
 * [[Down Sampling]]
@@ -90,6 +91,8 @@
 ## F
 * [[Face detection]]
 * [[Facebook]]
+* [[Fast R CNN]]
+* [[Faster R CNN]]
 * [[Feature]] | [[Feature engineering]] | [[Feature extraction]] | [[Feature map]] | [[Feature selection]]
 * [[Federated learning]]
 * [[Feedforward neural network]]
@@ -156,10 +159,13 @@
 
 ## M
 * [[Machine Learning]] | [[Machine Translation]]
+* [[mAP]]
+* [[Mask R CNN]]
 * [[Matrix multiplication]]
 * [[Max pooling]]
 * [[Microsoft]] | [[Microsoft Azure]] | [[Microsoft Cognitive Toolkit]]
 * [[Mini Batch]] | [[Mini batch gradient descent]]
+* [[MiniGo]]
 * [[MKL]] | [[MKL DNN]]
 * [[MLCommons]]
 * [[MLIR]]
@@ -176,6 +182,7 @@
 * [[Neural network]]
 * [[NeurIPS]]
 * [[Neuron]]
+* [[NGC]]
 * [[NLP]]
 * [[Normalization]]
 * [[Numerical linear algebra]]
@@ -217,6 +224,7 @@
 
 
 ## R
+* [[R CNN]]
 * [[Receptive field]]
 * [[Regression]]
 * [[Regularization]]
@@ -229,6 +237,7 @@
 
 ## S
 * [[SciPy]]
+* [[Semantic segmentation]]
 * [[Semi supervised learning]]
 * [[Sigmoid]]
 * [[Softmax]]
@@ -259,6 +268,7 @@
 * [[TPU]]
 * [[Training]] | [[Training set]]
 * [[Transfer learning]]
+* [[Transformer]]
 * [[TVM]]
 
 
@@ -280,3 +290,7 @@
 
 ## X
 * [[Xbyak]]
+
+
+## Y
+* [[Yolo]]
