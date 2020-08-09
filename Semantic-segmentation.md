@@ -4,5 +4,8 @@
 ## Illustration
 ![](https://miro.medium.com/max/600/1*rZ1vDrOBWqISFiNL5OMEbg.jpeg)
 
+## Applications
+* [[Autonomous driving]]
+
 ## See also
 * [[Object detection]]
