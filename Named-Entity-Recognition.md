@@ -1,6 +1,6 @@
 ## Description
 * Named-entity recognition (NER)
-* Identify relevant nouns (people, places, and organizations) in a string using [[machine learning]]
+* Identify relevant nouns (people, places, and organizations) in text using [[machine learning]]
 
 ## See also
 * [[Applied ML]]
