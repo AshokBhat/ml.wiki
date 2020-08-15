@@ -29,6 +29,7 @@
 
 ### State-of-the-art and benchmarks
 * [[Image classification]]: [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] | [[EfficientNet]] 
+* [[Object detection]]: [[R-CNN]] | [[Fast R-CNN]] | [[Faster R-CNN]] | [[Mask R-CNN]] | [[Yolo]]
 * [[NLP|Natural language processing]]: [[BERT]]
 * [[MLPerf]] : [[MLPerf Inference]] | [[MLPerf Training]] | [[MLCommons]]
 * Data sets : [[MNIST]] | [[ImageNet]] | [[COCO]] | [[PASCAL VOC]] | [[CIFAR]]
