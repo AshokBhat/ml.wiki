@@ -6,4 +6,5 @@
 - What are the different types of ANN?
 ## See also
 * [[CNN]] 
+* [[RNN]]
 * [[Deep Neural Network]]
