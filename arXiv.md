@@ -1,6 +1,6 @@
 ## About
+* Pronounced _archive_
 * An open-access online repository of scientific papers prior to full peer review. 
-* Pronounced "archive"
 * Fields: Mathematics, physics, astronomy, electrical engineering, computer science, quantitative biology, statistics, mathematical finance and economics
 
 ### History and Growth
