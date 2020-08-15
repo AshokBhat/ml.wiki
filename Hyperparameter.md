@@ -20,3 +20,5 @@
 
 ## See also
 * [[Parameter]]
+* [[Learning rate]] | [[Epoch]] | [[Batch size]] 
+* [[Layer]] | [[Activation function]]
