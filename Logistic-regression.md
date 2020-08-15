@@ -15,5 +15,8 @@
 * What are the advantages of logistic regression?
 * Why is logistic regression so popular?
 * When should you use logistic regression?
+* Why is it used in [[binary classification]]?
+
 ## See also
 * [[Linear regression]] 
+* [[Binary classification]]
