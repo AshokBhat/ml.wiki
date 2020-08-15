@@ -1,6 +1,6 @@
 ## About
-* Issue during training where gradient becomes too small 
-* Training takes very long or fails to converge
+* Training issue where [[gradient]] becomes too small 
+* [[Training]] takes very long or fails to converge
 
 ## FAQ
 * What is vanishing gradient problem?
@@ -8,3 +8,4 @@
 
 ## See also
 * [[ReLU]]
+* [[Exploding gradient problem]]
