@@ -11,5 +11,6 @@
 * Why Sigmoid function is used in [[logistic regression]]?
 * What is the drawback of Sigmoid function?
 * Which is better Sigmoid or [[ReLU]]?
+* Which is better Sigmoid or [[Tanh]]?
 ## See also
 * [[Activation function]] : [[ReLU]] | [[Softmax]] | [[Sigmoid]] | [[Tanh]]
