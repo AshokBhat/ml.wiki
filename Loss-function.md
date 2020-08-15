@@ -15,7 +15,7 @@
 - Why does minimizing [[loss function]] help [[training]] algorithms to arrive at the best possible [[parameter]]s?
 - What is the difference between [[loss function]] and [[cost function]]?
 
-## Keras support
+## [[Keras]] support
 * `tf.keras.losses` provides many loss functions.
 
 ## See also
