@@ -12,3 +12,4 @@
 * Can we use [[Softmax]] for binary classification?
 ## See also
 * [[Classification]] 
+* [[Logistic regression]]
