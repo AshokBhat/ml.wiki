@@ -1,5 +1,5 @@
 ## About
-* If the target [[label]] was amongst the top predictions
+* How often is the target [[label]] amongst the top predictions
 * Expressed in percentage terms
 
 ## Types
