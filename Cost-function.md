@@ -1,9 +1,10 @@
 ## Description
 * Interchangeably used with [[loss function]]. However, the two have a slight difference. 
+
+## Loss vs Cost function 
+
 * Loss function - For a single [[training]] [[example]]
 * Cost function - Over the entire [[training set]] (or [[mini-batch]] for [[mini-batch gradient descent]]).
-
-### Loss vs Cost function
 
 |                       |Loss function        | Cost function      |
 |-----------------------|---------------------|--------------------|
