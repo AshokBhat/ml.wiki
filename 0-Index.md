@@ -15,6 +15,7 @@
 * [[AlexNet]]
 * [[Amazon]]
 * [[AMD]]
+* [[Andrew NG]]
 * [[AndroidNN]]
 * [[ANN]]
 * [[Apple]]
@@ -24,6 +25,7 @@
 * [[arXiv]]
 * [[AutoEncoder]]
 * [[AutoML]]
+* [[Autonomous driving]]
 * [[Average Pooling]]
 * [[AWS]] | [[AWS EC2]] | [[AWS Elastic Inference]] | [[AWS Graviton]] | [[AWS Inferentia]] | [[AWS IoT Greengrass]] | [[AWS Lambda]] | [[AWS SageMaker]]
 
@@ -68,6 +70,7 @@
 * [[Dataset]]
 * [[Deconvolutional Neural Network]]
 * [[Deep Learning]] | [[Deep Neural Network]]
+* [[deeplearning.ai]]
 * [[DenseNet]]
 * [[Depth]]
 * [[Depthwise Convolution]]
@@ -116,10 +119,12 @@
 * [[Graph]]
 * [[Graphcore]]
 * [[Groq]]
+* [[GRU]]
 
 
 ## H
 * [[Habana Labs]]
+* [[Handwriting recognition]]
 * [[Home]]
 * [[Hyperparameter]]
 
@@ -143,6 +148,7 @@
 
 ## K
 * [[Keras]]
+* [[Kian Katanforoosh]]
 
 
 ## L
@@ -178,6 +184,7 @@
 
 
 ## N
+* [[Named Entity Recognition]]
 * [[Natural Language Processing]]
 * [[Neural network]]
 * [[NeurIPS]]
@@ -239,6 +246,7 @@
 * [[SciPy]]
 * [[Semantic segmentation]]
 * [[Semi supervised learning]]
+* [[Sentiment analysis]]
 * [[Sigmoid]]
 * [[Softmax]]
 * [[Speech recognition]]
