@@ -1,8 +1,11 @@
-## About
-* Batch normalization (also known as batch norm) 
-* A technique to improve the speed, performance, and stability of [[ANN]]. 
-* Introduced in a 2015 paper
-* Used to normalize the input layer by re-centering and re-scaling
+## Batch Normalization (aka Batch Norm)
+* Normalize layer inputs (similar to input layer normalization)
+* Makes it easier and faster to train
+
+### Paper
+* Batch Normalization: Accelerating Deep Network Training by Reducing Internal Covariate Shift
+* 2015 paper
+* By Sergey Ioffe, Christian Szegedy
 
 ## See also
-* [[ANN]]
+* [[Normalization]]
