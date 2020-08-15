@@ -7,8 +7,7 @@
 * Docker and Python Wheels
 
 ### Intel Docker Hub
-* Docker Hub : intelaipg/intel-optimized-tensorflow
-* [Link](https://hub.docker.com/r/intelaipg/intel-optimized-tensorflow/)
+* Docker Hub: https://hub.docker.com/r/intel/intel-optimized-tensorflow
 
 | Tag| Configuration |
 |----|----|
@@ -16,10 +15,6 @@
 |1.14.0-mkl-py3|
 |2.0.0-mkl-py3|
 |nightly-master-devel-mkl-py3|
-
-
-
-
 
 ### Google DL containers
 * Google released Python3 DL containers for TensorFlow on CPU
