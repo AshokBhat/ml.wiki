@@ -3,7 +3,7 @@
 * Reflects quality of [[neural network]]
 * Training goal is to minimize the loss function
 
-## Examples
+### Example loss functions
 |Function| Operation|
 |-|-|
 |MeanSquaredError | Mean of squares of errors between [[label]]s and predictions|
