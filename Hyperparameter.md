@@ -1,5 +1,5 @@
 ## Description
-* The "knobs" that you tweak during successive runs of training a model
+* The "knobs" that you tweak during successive runs of [[training]] a [[model]]
 * Example - [[learning rate]]
 
 ## Common hyperparameters
