@@ -42,7 +42,7 @@
 * [[Binary classification]]
 * [[BLAS]]
 * [[BLIS]]
-* [[Book: ML for everyone]]
+* [[Book ML for everyone]]
 
 
 ## C
@@ -155,7 +155,7 @@
 * [[Label]] | [[Label Encoding]]
 * [[Labeled example]]
 * [[Layer]]
-* [[Learning rate]]
+* [[Learning rate]] | [[Learning rate decay]]
 * [[Linear regression]]
 * [[Logistic regression]]
 * [[Logit]]
