@@ -1,5 +1,5 @@
 ## About 
-* Optimizations: Using [[MKL-DNN]] is part of upstream TensorFlow.
+* Optimizations: Using [[oneDNN]] is part of upstream [[TensorFlow]].
 * Enabled by default: No
 
 ## Availablity
@@ -11,10 +11,9 @@
 
 | Tag| Configuration |
 |----|----|
-|latest-mkl-py3|
-|1.14.0-mkl-py3|
-|2.0.0-mkl-py3|
-|nightly-master-devel-mkl-py3|
+|latest|
+|1.15.2|
+|2.2.0|
 
 ### Google DL containers
 * Google released Python3 DL containers for TensorFlow on CPU
