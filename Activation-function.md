@@ -1,15 +1,14 @@
 ![](https://pathmind.com/images/wiki/perceptron_node.png)
 ## Description
-* Non-linear output function
+* Non-linear output function 
 * `output = f(input x weight + bias)`
+### Example activation functions
+![](https://res.cloudinary.com/dyd911kmh/image/upload/f_auto,q_auto:best/v1547672259/4_jouacz.png)
 ## FAQ
 - **Is activation function non-linear**?
   - Yes, they are non-linear functions
 - **What are common activation functions**?
   - [[Sigmoid]], [[ReLU]] and [[Softmax]]
-
-## Example activation functions
-![](https://res.cloudinary.com/dyd911kmh/image/upload/f_auto,q_auto:best/v1547672259/4_jouacz.png)
 ## See also
 * [[Neuron]] | [[Neural network]]
 * [[Activation function]] : [[ReLU]] | [[Softmax]] | [[Sigmoid]] | [[Tanh]]
