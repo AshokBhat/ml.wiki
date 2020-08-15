@@ -4,11 +4,8 @@
 * Example - [[learning rate]]
 
 ## Common hyperparameters
-* [[Learning rate]]
-* [[Epoch]]
-* [[Batch size]]
-* Number of [[Layer]]s
-* [[Activation function]]s of layers
+* [[Learning rate]] | [[Epoch]] | [[Batch size]] 
+* Number of [[Layer]]s | [[Activation function]]s of layers
 
 ## Difference between parameter and hyperparameter
 |Area | Hyperparameter| Parameter|
