@@ -23,10 +23,10 @@
 
 | Tag| Configuration |
 |----|----|
-|tf-cpu| Latest Tensorflow 1.x |
-|tf-cpu.1-14| TF 1.14 |
+|tf-cpu| tf-cpu.1-15|
 |tf-cpu.1-15| TF 1.15|
-|tf2-cpu| Latest TF 2.x|
+|tf2-cpu| TF 2.1|
+|tf2-cpu.2-1| TF 2.1|
 |tf2-cpu.2-0| TF 2.0|
 |tf2-cpu.2-2| TF 2.2|
 
