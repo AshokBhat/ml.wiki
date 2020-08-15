@@ -29,4 +29,5 @@
 |tf-cpu.1-15| TF 1.15|
 |tf2-cpu| Latest TF 2.x|
 |tf2-cpu.2-0| TF 2.0|
+|tf2-cpu.2-2| TF 2.2|
 
