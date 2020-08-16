@@ -1,5 +1,5 @@
 ## About
-* Scaling the input feature to allow ML algorithms to train faster
+* Scaling the input [[feature]] to allow [[machine learning]] algorithms to train faster
 
 ## See also
 * [[Normalization]]
