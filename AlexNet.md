@@ -1,7 +1,7 @@
 ## About 
 * A [[convolutional neural network|CNN]]
 * Winner - 2012 [[ILSVRC]] classification 
-* Used [[Convolutional Layer]], [[Max-Pooling Layer]] and [[Fully Connected Layers]]
+* Used [[Convolutional Layer]], [[Pooling Layer]] and [[Fully Connected Layer]]
 * Used [[ReLU]] activation layer
 
 ### Significance
