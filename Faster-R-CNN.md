@@ -1,6 +1,9 @@
 ## About
 * Improved version of [[Fast R-CNN]]
-* Paper title `Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks`
+## Paper
+* Title - **Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks**
+* Link - https://arxiv.org/abs/1506.01497
+
 ## FAQ
 * What is the difference between [[Fast R-CNN]] and [[Faster R-CNN]]?
 
