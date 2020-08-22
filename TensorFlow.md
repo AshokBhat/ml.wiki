@@ -13,7 +13,7 @@
 |Backend | Data type |
 |-|-|
 |[[CUDA]] |FP32, FP16|
-|[[MKL-DNN]] |FP32, INT8|
+|[[oneDNN]] |FP32, INT8|
 |[[Eigen]] |FP32 only|
 |[[TensorRT]]|FP32, ?| 
 |[[TPU]] | FP32, BF16, ?|
