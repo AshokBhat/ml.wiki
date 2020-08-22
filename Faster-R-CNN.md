@@ -1,5 +1,7 @@
 ## About
 * Improved version of [[Fast R-CNN]]
+* ML algorithm for [[object detection]]
+
 ## Paper
 * Title - **Faster R-CNN: Towards Real-Time Object Detection with Region Proposal Networks**
 * Link - https://arxiv.org/abs/1506.01497
