@@ -15,7 +15,8 @@
 * 250,000 people with keypoints
 
 ## Other datasets
-* [[ImageNet]] | [[PASCAL VOC]] | [[COCO]] | [[MNIST]]
+* [[ImageNet]] | [[MNIST]]
+* [[PASCAL VOC]] | [[COCO]] | [[MS COCO]]
 
 ## See also
 * [[Object detection]]
