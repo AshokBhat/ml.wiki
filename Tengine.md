@@ -5,4 +5,4 @@
 * Used in [[OpenCV]] to accelerate DNN applications
 ## See also
 * [[OpenCV]]
-* [[ArmNN]] | [[OpenVINO]] |  [[TensorRT]] | [[Core ML]] | [[Tengine]]
+* [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]] | [[Tengine]]
