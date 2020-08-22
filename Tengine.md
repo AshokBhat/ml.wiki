@@ -5,3 +5,4 @@
 * Used in [[OpenCV]] to accelerate DNN applications
 ## See also
 * [[OpenCV]]
+* [[ArmNN]] | [[OpenVINO]] |  [[TensorRT]] | [[Core ML]] | [[Tengine]]
