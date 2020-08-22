@@ -1,5 +1,5 @@
 ## About
-* Basic Linear Algebra Subprograms (BLAS)
+* Basic [[Linear Algebra]] Subprograms (BLAS)
 * Defacto standard low-level routines for linear algebra libraries
 * Routines: vector addition | scalar/matrix multiplication | dot products | linear combinations 
 
