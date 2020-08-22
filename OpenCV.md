@@ -2,6 +2,7 @@
 * Open source library - https://github.com/opencv/opencv
 * Apache 2 license
 * Original contributor - [[Intel]]
+* DNN acceleration on Arm using [[Tengine]] since April 2020.
 
 ### Versions
 #### 4.x series
