@@ -11,6 +11,6 @@
 ### CIFAR-100
 * Drawn from 100 classes
 
-
 ## Other datasets
-* [[ImageNet]] | [[PASCAL VOC]] | [[COCO]] | [[MNIST]] | [[CIFAR]]
+* [[ImageNet]] | [[MNIST]] | [[CIFAR]]
+* [[PASCAL VOC]] | [[COCO]] | [[MS COCO]]
