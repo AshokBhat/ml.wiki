@@ -4,7 +4,7 @@
 * [[Object detection]] in images using a single [[deep neural network|DNN]]. 
 
 ## Performance
-* For 300 × 300 input, [[SSD]] achieves 74.3% [[mAP]] on [[VOC2007]] test at 59 FPS on a Nvidia Titan X 
+* For 300 × 300 input, [[SSD]] achieves 74.3% [[mAP]] on [[VOC2007|PASCAL VOC]] test at 59 FPS on a Nvidia Titan X 
 * For 512 × 512 input, [[SSD]] achieves 76.9% [[mAP]], outperforming a comparable [[state-of-the-art]] [[Faster R-CNN]] model
 
 ## Paper
