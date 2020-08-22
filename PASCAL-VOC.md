@@ -19,7 +19,8 @@
 * 27450 annotated objects in total
 
 ## Other datasets
-* [[ImageNet]] | [[PASCAL VOC]] | [[COCO]] | [[MNIST]] | [[CIFAR]]
+* [[ImageNet]] | [[MNIST]] | [[CIFAR]]
+* [[PASCAL VOC]] | [[COCO]] | [[MS COCO]]
 
 ## See also
 * [[Object detection]]
