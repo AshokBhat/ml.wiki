@@ -10,7 +10,7 @@
 - What is the best algorithm for object detection?
 
 ## Models
-* [[R-CNN]] | [[Fast R-CNN]] | [[Faster R-CNN]] | [[Mask R-CNN]] | [[Yolo]]
+* [[R-CNN]] | [[Fast R-CNN]] | [[Faster R-CNN]] | [[Mask R-CNN]] | [[SSD]] | [[Yolo]]
 
 ## See also
 * [[Image Classification]] 
