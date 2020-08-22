@@ -1,9 +1,9 @@
 ## About
-* `1x1xdepth` [[convolution]]al filter
+* [[Convolution]] filter - 1x1xdepth 
 * Usage - Change the number of channels (nC)
 
 ### Reduction 
-* Use [[1x1 convolution]]al layer to reduce `nC` but not `nH`, `nW`.
+* Use 1x1 [[convolutional layer]] to reduce `nC` but not `nH`, `nW`.
 * Use [[pooling layer]] to reduce `nH` and `nW`
 
 ## Illustration
