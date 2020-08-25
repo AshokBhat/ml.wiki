@@ -12,15 +12,17 @@
 |Instruction| Description|
 |-|-|
 |sdot  |<code> [[1x1 INT32]  += [1x4 INT8]  * [4x1 INT8] </code>|
-|udot  |<code> [[1x1 UINT32] += [1x4 UINT8] * [4x1 UINT8]</code>|
-|usdot |<code> [[1x1 INT32]  += [1x4 UINT8] * [4x1 UINT8]</code>|
+|udot  |<code> [[1x1 INT32]  += [1x4 UINT8] * [4x1 UINT8]</code>|
+|usdot |<code> [[1x1 INT32]  += [1x4 UINT8] * [4x1 INT8] </code>|
 |sudot |<code> [[1x1 INT32]  += [1x4 INT8]  * [4x1 UINT8]</code>|
 
 ### 4-way dot product (index form)
 |Instruction| Description|
 |-|-|
-|vsdot  | ? |
-|vudot  | ?|
+|sdot  |<code> [[1x1 INT32]  += [1x4 INT8]  * [4x1 INT8] </code>|
+|udot  |<code> [[1x1 INT32]  += [1x4 UINT8] * [4x1 UINT8]</code>|
+|usdot |<code> [[1x1 INT32]  += [1x4 UINT8] * [4x1 INT8] </code>|
+|sudot |<code> [[1x1 INT32]  += [1x4 INT8]  * [4x1 UINT8]</code>|
 
 ## Bfloat16 
 * [[Bfloat16-Arm]]
