@@ -1,4 +1,3 @@
-## Arm
 This page contains the ML related instructions.
 
 ## ML relevant instructions in Arm Architecture
