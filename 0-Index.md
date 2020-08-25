@@ -23,6 +23,7 @@
 * [[Arm]] | [[Arm Compute Library]]
 * [[ArmNN]]
 * [[arXiv]]
+* [[Attention]]
 * [[AutoEncoder]]
 * [[AutoML]]
 * [[Autonomous driving]]
@@ -47,6 +48,7 @@
 
 ## C
 * [[Caffe]]
+* [[Chain rule]]
 * [[CIFAR]]
 * [[Classification]]
 * [[Clustering]]
@@ -152,11 +154,13 @@
 
 
 ## L
+* [[L1 regularization]]
+* [[L2 regularization]]
 * [[Label]] | [[Label Encoding]]
 * [[Labeled example]]
 * [[Layer]]
 * [[Learning rate]] | [[Learning rate decay]]
-* [[Linear regression]]
+* [[Linear Algebra]] | [[Linear regression]]
 * [[Logistic regression]]
 * [[Logit]]
 * [[Loss]] | [[Loss curve]] | [[Loss function]]
@@ -224,6 +228,7 @@
 * [[Poisson Distribution]]
 * [[Pooling]] | [[Pooling Layer]]
 * [[Prediction]]
+* [[Probability distribution]]
 * [[Pruning]]
 * [[Python]]
 * [[PyTorch]]
