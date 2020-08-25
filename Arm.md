@@ -4,17 +4,17 @@
 ### 8-way dot product per destination element
 |Instruction| Description|
 |-|-|
-|vsmmla  |<code>[[2x2 INT32] += [2x8 INT8]  * [8x2 INT8] </code>|
-|vummla  |<code>[[2x2 INT32] += [2x8 UINT8] * [8x2 UINT8]</code>|
-|vusmmla |<code>[[2x2 INT32] += [2x8 UINT8] * [8x2 INT8] </code>|
+|smmla  |<code>[[2x2 INT32] += [2x8 INT8]  * [8x2 INT8] </code>|
+|ummla  |<code>[[2x2 INT32] += [2x8 UINT8] * [8x2 UINT8]</code>|
+|usmmla |<code>[[2x2 INT32] += [2x8 UINT8] * [8x2 INT8] </code>|
 
 ### 4-way dot product per destination element
 |Instruction| Description|
 |-|-|
-|vsdot  |<code> [[1x1 INT32]  += [1x4 INT8]  * [4x1 INT8] </code>|
-|vudot  |<code> [[1x1 UINT32] += [1x4 UINT8] * [4x1 UINT8]</code>|
-|vusdot |<code> [[1x1 INT32]  += [1x4 UINT8] * [4x1 UINT8]</code>|
-|vsudot |<code> [[1x1 INT32]  += [1x4 INT8]  * [4x1 UINT8]</code>|
+|sdot  |<code> [[1x1 INT32]  += [1x4 INT8]  * [4x1 INT8] </code>|
+|udot  |<code> [[1x1 UINT32] += [1x4 UINT8] * [4x1 UINT8]</code>|
+|usdot |<code> [[1x1 INT32]  += [1x4 UINT8] * [4x1 UINT8]</code>|
+|sudot |<code> [[1x1 INT32]  += [1x4 INT8]  * [4x1 UINT8]</code>|
 
 ### 4-way dot product (index form)
 |Instruction| Description|
