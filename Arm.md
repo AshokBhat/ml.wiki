@@ -2,7 +2,7 @@
 This page contains the ML related instructions.
 
 ## ML relevant instructions in Arm Architecture
-* Most vector instructions have an indexed (by-element) version
+* Most instructions have two variants (1) vector (2) indexed (by-element)
 
 ### Dot product extension
 #### 4-way INT8 dot product
@@ -12,7 +12,7 @@ This page contains the ML related instructions.
 |udot  |<code> [1x1 INT32]  += [1x4 UINT8] * [4x1 UINT8]</code>|
 
 ### Matmul extension
-#### 8-way Int8 dot product (NEON)
+#### 8-way INT8 dot product (NEON)
 |Instruction| Description|
 |-|-|
 |smmla  |<code>[2x2 INT32] += [2x8 INT8]  * [8x2 INT8] </code>|
@@ -36,14 +36,7 @@ This page contains the ML related instructions.
 |FMMLA |<code> [2x2 FP64]  += [2x2 FP64] * [2x2 FP64] </code>|
 
 ### BF16 extension
-#### Bfloat16  (NEON)
-|Instruction| Description|
-|-|-|
-|BFDOT  |<code> [1x1 FP32]  += [1x2 BF16] * [2x1 BF16] </code>|
-
-|BFMMLA |<code> [2x2 FP32]  += [2x4 BF16] * [4x2 BF16] </code>|
-
-#### Bfloat16  (SVE)
+#### Bfloat16  (NEON and SVE)
 |Instruction| Description|
 |-|-|
 |BFDOT  |<code> [1x1 FP32]  += [1x2 BF16] * [2x1 BF16] </code>|
