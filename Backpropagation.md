@@ -11,3 +11,4 @@
 ## See also
 * [[Gradient descent]]
 * [[Batch]] | [[Batch size]] | [[Mini-Batch]] | [[Iteration]] | [[Forward pass]] | [[Backpropagation]] 
+* [[Chain rule]]
