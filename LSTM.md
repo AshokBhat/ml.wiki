@@ -1,7 +1,13 @@
 # About
 * Long short-term memory (LSTM)
-* An artificial [[RNN]] architecture used in the field of [[deep learning]]
-* LSTM has feedback connections
-* Can process single data points (such as images) and entire sequences of data (such as speech or video)
+* An [[RNN]] model
+## Applications
+* [[Speech recognition]]
+* Rhythm learning
+* Music composition
+* Grammar learning
+* [[Handwriting recognition]]
+* Semantic parsing
 # See also
-* [[CNN]] | [[RNN]]
+* [[RNN]]
+* [[GRU]]
