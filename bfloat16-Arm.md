@@ -31,7 +31,7 @@
 |BFMLALB |a6b6|a4b4|a2b2|a0b0|
 |BFMLALT |a7b7|a5b5|a3b3|a1b1|
 |BFDOT   |a7b7 + a6b6|a5b5 + a4b4|a3b3 + a2b2|a1b1 + a0b0|
-|BFMMLA  |a7b7 + a6b6 + a5b5 + a4b4 |a7b3 + a6b2 + a5b1 + a4b0|a3b7 + a2b6 + a1b5 + a0b4|a3b3 + a2b2 + a1b1 + a0b0|
+|BFMMLA  |a7b7 + a6b6 +<br>a5b5 + a4b4 |a7b3 + a6b2 +<br> a5b1 + a4b0|a3b7 + a2b6 +<br> a1b5 + a0b4|a3b3 + a2b2 +<br> a1b1 + a0b0|
 
 ## Instruction details
 ### BFDOT
