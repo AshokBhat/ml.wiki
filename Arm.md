@@ -40,10 +40,13 @@
 |-|-|
 |FMMLA |<code> [2x2 FP64]  += [2x2 FP64] * [2x2 FP64] </code>|
 
+
+### BF16 extension
 #### Bfloat16  (NEON)
 |Instruction| Description|
 |-|-|
 |BFDOT  |<code> [1x1 FP32]  += [1x2 BF16] * [2x1 BF16] </code>|
+
 |BFMMLA |<code> [2x2 FP32]  += [2x4 BF16] * [4x2 BF16] </code>|
 
 #### Bfloat16  (SVE)
