@@ -1,7 +1,9 @@
 ## About
 * Fast version of [[R-CNN]]
 ## Paper
-* Fast R-CNN - https://arxiv.org/abs/1504.08083 - 27 Sep 2015 
+* Title : Fast R-CNN
+* Link: https://arxiv.org/abs/1504.08083 
+* Date: 27 Sep 2015 
 ### Abstract
 This paper proposes a Fast Region-based Convolutional Network method (Fast R-CNN) for object detection. 
 
