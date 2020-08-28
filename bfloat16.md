@@ -1,11 +1,13 @@
-![](https://cloud.google.com/tpu/docs/images/bfloat16.png)
 ## bfloat16 
 * 16-bit floating-point format
 * Format: 1 bit sign, 8 bit exponent, 7 bit mantissa
 * Better suited for [[Deep learning]] than [[FP16]]
 
+### Comparison
+![](https://cloud.google.com/tpu/docs/images/bfloat16.png)
+
 ## Advantages
-* Easily replace FP32 
+* Can easily replace FP32 
   * Same dynamic range as FP32, unlike FP16
   * Retains correct NN operation
 * Potential perf uplift 
