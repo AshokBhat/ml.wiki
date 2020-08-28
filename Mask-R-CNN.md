@@ -17,9 +17,6 @@ We show top results in all three tracks of the COCO suite of challenges, includi
 
 Without bells and whistles, Mask R-CNN outperforms all existing, single-model entries on every task, including the COCO 2016 challenge winners. We hope our simple and effective approach will serve as a solid baseline and help ease future research in instance-level recognition
 
-## Illustration
-![](https://miro.medium.com/max/640/1*arJZzlkSDHT1vVufjjjzdA.png)
-
 ## FAQ
 
 ## See also
