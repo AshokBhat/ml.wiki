@@ -5,3 +5,6 @@
 ## Types
 * [[Top-1 accuracy]]
 * [[Top-5 accuracy]]
+
+## See also
+* [[mAP]]
