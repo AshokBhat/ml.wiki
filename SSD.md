@@ -13,7 +13,7 @@
 * Link - https://arxiv.org/abs/1512.02325
 
 ### Abstract
-We present a method for [[detecting objects|object detection]] in images using a single [[deep neural network]]. Our approach, named [[SSD]], discretizes the output space of [[bounding box]]es into a set of default boxes over different aspect ratios and scales per feature map location. At prediction time, the network generates scores for the presence of each object category in each default box and produces adjustments to the box to better match the object shape. Additionally, the network combines predictions from multiple feature maps with different resolutions to naturally handle objects of various sizes. 
+We present a method for [[detecting objects|object detection]] in images using a single [[deep neural network]]. Our approach, named [[SSD]], discretizes the output space of [[bounding box]]es into a set of default boxes over different aspect ratios and scales per [[feature map]] location. At prediction time, the network generates scores for the presence of each object category in each default box and produces adjustments to the box to better match the object shape. Additionally, the network combines predictions from multiple feature maps with different resolutions to naturally handle objects of various sizes. 
 
 Our SSD model is simple relative to methods that require object proposals because it completely eliminates proposal generation and subsequent pixel or feature resampling stage and encapsulates all computation in a single network. This makes SSD easy to train and straightforward to integrate into systems that require a detection component. 
 
