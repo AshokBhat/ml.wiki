@@ -1,23 +1,18 @@
 ## Versions
 ### Master 
-|Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
-|-|-|-|-|-|-|-|-|
-|Tip     | 04/08/20|-|Jul 20|3.1.0|0.21.3|1.4.0|>= 1.16.0, < 1.19.0|
+|Version | Date | Notes| [[OpenBLAS]] |[[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
+|-|-|-|-|-|-|-|
+|Tip | 30 Aug | NA| TBC | TBC|1.5| [[Numpy]]|
 
 ### Future Releases
-|Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
+|Version | Date | Notes| [[OpenBLAS]] |[[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
 |-|-|-|-|-|-|-|-|
-|v2.5.0? | 01/21? |TBC| |||1.7? (Sep release)|-|
-|v2.4.0? | 10/20? |TBC| |||1.6? (July release)|-|
+|Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
 
 ### Past releases
 |Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
 |-|-|-|-|-|-|-|-|
-|v2.3.0  | 07/20 || June 20|3.1.0|0.21.3|1.4.0|>= 1.16.0, < 1.19.0|
-|v2.2.0  | 05/20 |New Profiler & ...| Feb 20|2.0.0|0.21.2|1.2.0|>= 1.16.0 |
-|v2.1.0  | 01/20|Last Python 2 release|Dec 19|0.27.1|0.21.2|1.0.0|>= 1.16.0|
-|v2.0.0  | 09/19|Uses Keras API|Jul 19|0.26.1|0.20.3|1.0.0|>= 1.16.0|
-|v1.15.0 | 10/19|Last 1.x release|Sep 19|0.25.1|0.20.3|NA|>= 1.16.0|
+|Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
 
 ### TF releases history
 |Version |   2.3     |   2.2    |
@@ -29,19 +24,8 @@
 |rc1     | 08 July 20| 18 Mar 20|
 |rc0     | 27 June 20| 10 Mar 20|
 
-### TensorFlow 2.x version
-* Cleaned up interface, based on [[Keras]] API
-* First version 2.0 released in 27 Sep 2019
-
-### TensorFlow 1.x version
-* Last major version - 1.15
-* Security patches till late 2020.
-* No features to be backported to 1.x branch
-
 ## Versions
-* Packages - https://github.com/tensorflow/tensorflow/blob/master/tensorflow/tools/pip_package/setup.py
-* Bazel version - https://github.com/tensorflow/tensorflow/blob/master/.bazelversion
-* Other sources - https://github.com/tensorflow/tensorflow/blob/master/tensorflow/workspace.bzl
+* oneDNN version - https://github.com/pytorch/pytorch/blob/master/third_party/mkl-dnn.BUILD
 
 ##  See also
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
