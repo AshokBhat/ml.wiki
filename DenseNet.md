@@ -11,7 +11,7 @@ Recent work has shown that [[convolutional network|CNN]]s can be substantially d
 
 In this paper, we embrace this observation and introduce the Dense Convolutional Network ([[DenseNet]]), which connects each layer to every other layer in a feed-forward fashion. 
 
-Whereas traditional [[convolutional network]]s with L [[layer]]s have L connections - one between each layer and its subsequent layer - our network has L(L+1)/2 direct connections. For each layer, the [[feature-map]]s of all preceding [[layer]]s are used as inputs, and its own [[feature-map]]s are used as inputs into all subsequent layers. 
+Whereas traditional [[convolutional network|CNN]]s with L [[layer]]s have L connections - one between each layer and its subsequent layer - our network has L(L+1)/2 direct connections. For each layer, the [[feature-map]]s of all preceding [[layer]]s are used as inputs, and its own [[feature-map]]s are used as inputs into all subsequent layers. 
 
 DenseNets have several compelling advantages: they alleviate the [[vanishing-gradient]] problem, strengthen [[feature propagation]], encourage [[feature reuse]], and substantially reduce the number of [[parameter]]s. 
 
