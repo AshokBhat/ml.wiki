@@ -1,0 +1,1 @@
+* Propagation of [[featrure]]s across [[layer]]s of [[neural network]]
