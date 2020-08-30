@@ -15,7 +15,7 @@ Whereas traditional convolutional networks with L [[layer]]s have L connections 
 
 DenseNets have several compelling advantages: they alleviate the [[vanishing-gradient]] problem, strengthen feature propagation, encourage feature reuse, and substantially reduce the number of [[parameter]]s. 
 
-We evaluate our proposed architecture on four highly competitive [[object recognition]] benchmark tasks ([[CIFAR]]-10, [[CIFAR]]-100, SVHN, and [[ImageNet]]). DenseNets obtain significant improvements over the [[state-of-the-art]] on most of them, whilst requiring less computation to achieve high performance.
+We evaluate our proposed architecture on four highly competitive object recognition benchmark tasks ([[CIFAR]]-10, [[CIFAR]]-100, SVHN, and [[ImageNet]]). DenseNets obtain significant improvements over the [[state-of-the-art]] on most of them, whilst requiring less computation to achieve high performance.
 
 ### FAQ
 * What is DenseNet?
