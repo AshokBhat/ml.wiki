@@ -17,6 +17,8 @@
 |1.5.0 | 04/20 |-| [[OpenBLAS]] |[[MKL-DNN]] | [[OneDNN]]| [[Numpy]]|
 |1.4.0 | 01/20 |-| [[OpenBLAS]] |[[MKL-DNN]] | [[OneDNN]]| [[Numpy]]|
 |1.3.0 | 10/19 |-| [[OpenBLAS]] |[[MKL-DNN]] | [[OneDNN]]| [[Numpy]]|
+|1.2.0 | 08/19 |-| [[OpenBLAS]] |[[MKL-DNN]] | [[OneDNN]]| [[Numpy]]|
+|1.1.0 | 05/19 |-| [[OpenBLAS]] |[[MKL-DNN]] | [[OneDNN]]| [[Numpy]]|
 
 ### Release RC history
 |Version |   1.6     |   1.5    |
