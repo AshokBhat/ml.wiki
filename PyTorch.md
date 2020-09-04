@@ -1,8 +1,8 @@
 ## About
-* Popular Machine Learning Framework
+* Popular [[Machine Learning]] Framework
 * Free and Open source - Modified BSD license. 
 * Primary developer: [[Facebook]]
-* Interface: Python interface (polished and primary focus), C++ frontend
+* Interface: [[Python]] interface (polished and primary focus), C++ frontend
 
 ## Users 
 * Uber's Pyro probabilistic programming language software uses PyTorch as a backend
@@ -16,6 +16,15 @@ See [[PyTorch Versions]]
 
 ### Release cycle
 * 90 day release cycle (major releases)
+
+### Key libraries
+|Libraries|Domain|Description|
+|-|-|-|
+|TorchServe | Serving |Tool for serving PyTorch models|
+|TorchVision| Computer Vision |Consists of popular datasets, model architectures, and common image transformations for computer vision.|
+|TorchAudio| Audio | Consists of I/O, popular datasets and common audio transformations.|
+|TorchText | [[NLP]] |Consists of data processing utilities and popular datasets for natural language processing|
+
 
 ### Partners
 * Microsoft 
