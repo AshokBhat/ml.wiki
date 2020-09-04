@@ -1,3 +1,4 @@
+## Generic packages
 |Package|Description|
 |-|-|
 |cython|Cython compiler for writing C extensions for the Python language|
@@ -10,3 +11,12 @@
 |[[scipy]]|-|
 |setuptools|Easily download, build, install, upgrade, and uninstall packages|
 |wheel|A built-package format|
+
+## ML specific
+|Package|Description|
+|-|-|
+|pycocotools|Official APIs for the MS-COCO dataset|
+|torch| PyTorch|
+|onnxruntime|ONNX Runtime Python bindings|
+|onnx|Open Neural Network Exchange|
+|opencv-python-headless|Wrapper package for OpenCV python bindings|
