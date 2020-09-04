@@ -3,7 +3,7 @@
 * Free and Open source - Modified BSD license. 
 * Primary developer: [[Facebook]]
 * Interface: [[Python]] interface (polished and primary focus), C++ frontend
-
+* 90 day release cycle (major releases)
 ## Users 
 * Uber's Pyro probabilistic programming language software uses PyTorch as a backend
 
@@ -14,9 +14,6 @@
 ## Versions
 See [[PyTorch Versions]]
 
-### Release cycle
-* 90 day release cycle (major releases)
-
 ### Key libraries
 |Libraries|Domain|Description|
 |-|-|-|
@@ -24,12 +21,15 @@ See [[PyTorch Versions]]
 |TorchVision| Computer Vision |Consists of popular datasets, model architectures, and common image transformations for computer vision.|
 |TorchAudio| Audio | Consists of I/O, popular datasets and common audio transformations.|
 |TorchText | [[NLP]] |Consists of data processing utilities and popular datasets for natural language processing|
+|TorchElastic | Scaling | For distributed training jobs to be executed in a fault-tolerant and elastic manner|
 
-
-### Partners
+### Ecosystem
 * Microsoft 
   * https://www.cnbc.com/2018/11/15/microsoft-allies-with-facebook-on-pytorch-onnx-ai-software.html
   * https://pytorch.org/blog/microsoft-becomes-maintainer-of-the-windows-version-of-pytorch
+
+* AWS
+  * https://venturebeat.com/2020/04/21/facebook-partners-with-aws-on-pytorch-1-5-upgrades-like-torchserve-for-model-serving/
 
 * Chainer
   * https://syncedreview.com/2019/12/10/japanese-unicorn-preferred-networks-migrates-its-dl-platform-to-pytorch/
