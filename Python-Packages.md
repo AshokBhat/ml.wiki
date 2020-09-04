@@ -6,6 +6,7 @@
 |[[numpy]]|Array computing|
 |pyyaml|YAML parser and emitter|
 |pillow|Imaging Library|
+|pybind11|Seamless operability between C++11 and Python|
 |[[scipy]]|-|
 |setuptools|Easily download, build, install, upgrade, and uninstall packages|
 |wheel|A built-package format|
