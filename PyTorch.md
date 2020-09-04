@@ -4,6 +4,7 @@
 * Primary developer: [[Facebook]]
 * Interface: [[Python]] interface (polished and primary focus), C++ frontend
 * 90 day release cycle (major releases)
+
 ## Users 
 * Uber's Pyro probabilistic programming language software uses PyTorch as a backend
 
@@ -14,7 +15,7 @@
 ## Versions
 See [[PyTorch Versions]]
 
-### Key libraries
+## Key libraries
 |Libraries|Domain|Description|
 |-|-|-|
 |[[TorchServe]] | Serving |Tool for serving PyTorch models|
@@ -23,16 +24,18 @@ See [[PyTorch Versions]]
 |TorchText | [[NLP]] |Consists of data processing utilities and popular datasets for natural language processing|
 |TorchElastic | Scaling | For distributed training jobs to be executed in a fault-tolerant and elastic manner|
 
-### Ecosystem
-* Microsoft 
+## Ecosystem
+### Microsoft 
   * [PyTorch-ONNX colloboration](https://www.cnbc.com/2018/11/15/microsoft-allies-with-facebook-on-pytorch-onnx-ai-software.html)
   * [PyTorch Windows port maintainer](https://pytorch.org/blog/microsoft-becomes-maintainer-of-the-windows-version-of-pytorch)
 
-* AWS
+### AWS
   * [TorchServe co-development](https://venturebeat.com/2020/04/21/facebook-partners-with-aws-on-pytorch-1-5-upgrades-like-torchserve-for-model-serving/)
 
-* Chainer
+### Chainer
   * [Chainer merged with PyTorch](https://syncedreview.com/2019/12/10/japanese-unicorn-preferred-networks-migrates-its-dl-platform-to-pytorch/)
+### OpenAI
+   * [OpenAI Standardizes on PyTorch](https://openai.com/blog/openai-pytorch/)
 
 ## See also
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
