@@ -8,4 +8,4 @@
 |wheel|A built-package format|
 |pyyaml|YAML parser and emitter|
 |pillow|Imaging Library|
-
+|cython|Cython compiler for writing C extensions for the Python language|
