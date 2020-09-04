@@ -7,5 +7,5 @@
 |hypothesis|Advanced testing library|
 |wheel|A built-package format|
 |pyyaml|YAML parser and emitter|
-|Pillow|Imaging Library|
+|pillow|Imaging Library|
 
