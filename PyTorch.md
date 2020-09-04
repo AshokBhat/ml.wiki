@@ -25,14 +25,14 @@ See [[PyTorch Versions]]
 
 ### Ecosystem
 * Microsoft 
-  * https://www.cnbc.com/2018/11/15/microsoft-allies-with-facebook-on-pytorch-onnx-ai-software.html
-  * https://pytorch.org/blog/microsoft-becomes-maintainer-of-the-windows-version-of-pytorch
+  * [PyTorch-ONNX colloboration](https://www.cnbc.com/2018/11/15/microsoft-allies-with-facebook-on-pytorch-onnx-ai-software.html)
+  * [PyTorch Windows port maintainer](https://pytorch.org/blog/microsoft-becomes-maintainer-of-the-windows-version-of-pytorch)
 
 * AWS
-  * https://venturebeat.com/2020/04/21/facebook-partners-with-aws-on-pytorch-1-5-upgrades-like-torchserve-for-model-serving/
+  * [TorchServe co-development](https://venturebeat.com/2020/04/21/facebook-partners-with-aws-on-pytorch-1-5-upgrades-like-torchserve-for-model-serving/)
 
 * Chainer
-  * https://syncedreview.com/2019/12/10/japanese-unicorn-preferred-networks-migrates-its-dl-platform-to-pytorch/
+  * [Chainer merged with PyTorch](https://syncedreview.com/2019/12/10/japanese-unicorn-preferred-networks-migrates-its-dl-platform-to-pytorch/)
 
 ## See also
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
