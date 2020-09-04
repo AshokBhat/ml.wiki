@@ -17,7 +17,7 @@ See [[PyTorch Versions]]
 ### Key libraries
 |Libraries|Domain|Description|
 |-|-|-|
-|TorchServe | Serving |Tool for serving PyTorch models|
+|[[TorchServe]] | Serving |Tool for serving PyTorch models|
 |TorchVision| Computer Vision |Consists of popular datasets, model architectures, and common image transformations for computer vision.|
 |TorchAudio| Audio | Consists of I/O, popular datasets and common audio transformations.|
 |TorchText | [[NLP]] |Consists of data processing utilities and popular datasets for natural language processing|
