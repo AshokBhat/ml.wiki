@@ -5,5 +5,6 @@
 * Based on [[QNNPACK]]
 * Primary developer: [[Google]]
 * https://github.com/google/XNNPACK
+* Unlike QNNPACK, XNNPACK focuses entirely on floating-point operators.
 ## See also
 * [[QNNPACK]] 
