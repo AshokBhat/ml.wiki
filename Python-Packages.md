@@ -11,6 +11,7 @@
 |[[scipy]]|-|
 |setuptools|Easily download, build, install, upgrade, and uninstall packages|
 |wheel|A built-package format|
+|protobuf| Google's mechanism for serializing structured data|
 
 ## ML specific
 |Package|Description|
