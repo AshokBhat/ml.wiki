@@ -4,7 +4,7 @@
 |cython|:x:|Cython compiler for writing C extensions for the Python language|
 |future|NA| Missing compatibility layer between Python 2 and Python 3|
 |hypothesis|NA|Advanced testing library|
-|[[numpy]]|Yes, with some issues |Array computing|
+|[[numpy]]|Yes, with some [issue](https://github.com/numpy/numpy/issues/16677) |Array computing|
 |pyyaml|No wheel for any platform|YAML parser and emitter|
 |pillow|Yes|Imaging Library|
 |pip|NA|Package manager|
