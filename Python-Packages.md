@@ -8,7 +8,7 @@
 |pyyaml|No wheel for any platform|YAML parser and emitter|
 |pillow|Yes|Imaging Library|
 |pybind11|NA|Seamless operability between C++11 and Python|
-|[[scipy]]|:x:|-|
+|[[scipy]]|:x:|Scientific Library|
 |setuptools|NA|Easily download, build, install, upgrade, and uninstall packages|
 |wheel|NA|A built-package format|
 |pip|NA|Package manager|
