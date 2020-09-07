@@ -16,9 +16,9 @@
 ## ML specific
 |Package|Description|
 |-|-|
-|pycocotools|Official APIs for the MS-COCO dataset|
-|torch| [[PyTorch]]|
-|onnxruntime|ONNX Runtime Python bindings|
-|onnx|Open Neural Network Exchange|
-|opencv-python-headless|Wrapper package for OpenCV python bindings|
-|tensorflow|TensorFlow|
+|pycocotools|-|Official APIs for the MS-COCO dataset|
+|torch|-| [[PyTorch]]|
+|onnxruntime|-|ONNX Runtime Python bindings|
+|onnx|-|Open Neural Network Exchange|
+|opencv-python-headless|-|Wrapper package for OpenCV python bindings|
+|tensorflow|-|TensorFlow|
