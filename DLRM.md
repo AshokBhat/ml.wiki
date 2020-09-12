@@ -1,8 +1,5 @@
 ## About
-## Description
-* TBD
-## FAQ
-- **Q1**?
-  - A1
+* An advanced, open-source deep learning recommendation model
+* https://ai.facebook.com/blog/dlrm-an-advanced-open-source-deep-learning-recommendation-model/
 ## See also
-* [[Template]] 
+* [[Facebook]] 
