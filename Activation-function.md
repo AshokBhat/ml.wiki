@@ -1,4 +1,3 @@
-![](https://pathmind.com/images/wiki/perceptron_node.png)
 ## Description
 * Non-linear output function 
 * `output = f(input x weight + bias)`
