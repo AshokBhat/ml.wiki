@@ -44,10 +44,12 @@
 * [[BLAS]]
 * [[BLIS]]
 * [[Book ML for everyone]]
+* [[Bounding box]]
 
 
 ## C
 * [[Caffe]]
+* [[Cascade R CNN]]
 * [[Chain rule]]
 * [[CIFAR]]
 * [[Classification]]
@@ -62,7 +64,7 @@
 * [[Convolutional Filter]] | [[Convolutional Layer]] | [[Convolutional Neural Network]]
 * [[Core ML]]
 * [[Cost function]]
-* [[CuBlas]]
+* [[cuBLAS]]
 * [[CUDA]]
 * [[cuDNN]]
 
@@ -98,7 +100,7 @@
 * [[Facebook]]
 * [[Fast R CNN]]
 * [[Faster R CNN]]
-* [[Feature]] | [[Feature engineering]] | [[Feature extraction]] | [[Feature map]] | [[Feature scaling]] | [[Feature selection]]
+* [[Feature]] | [[Feature engineering]] | [[Feature extraction]] | [[Feature map]] | [[Feature propagation]] | [[Feature scaling]] | [[Feature selection]]
 * [[Federated learning]]
 * [[Feedforward neural network]]
 * [[FLOPS]]
@@ -112,6 +114,7 @@
 * [[GAN]]
 * [[GEMM]]
 * [[Generative Adversarial Network]]
+* [[GLUE]]
 * [[GNMT]]
 * [[Google]] | [[Google Cloud]] | [[Google Colab]]
 * [[GPGPU]]
@@ -196,6 +199,7 @@
 * [[Neuron]]
 * [[NGC]]
 * [[NLP]]
+* [[NNPACK]]
 * [[Normalization]]
 * [[Numerical linear algebra]]
 * [[NumPy]]
@@ -203,7 +207,7 @@
 
 
 ## O
-* [[Object Detection]]
+* [[Object Detection]] | [[Object recognition]]
 * [[One Hot Encoding]]
 * [[oneDNN]] | [[oneDNN AArch64]] | [[oneDNN GEMM]] | [[oneDNN performance]]
 * [[ONNX]]
@@ -220,6 +224,7 @@
 
 ## P
 * [[Pandas]]
+* [[Papers with Code]]
 * [[Parameter]]
 * [[Partial derivative]]
 * [[PASCAL VOC]]
@@ -230,17 +235,19 @@
 * [[Prediction]]
 * [[Probability distribution]]
 * [[Pruning]]
-* [[Python]]
-* [[PyTorch]]
+* [[Python]] | [[Python Packages]]
+* [[PyTorch]] | [[PyTorch Build]] | [[PyTorch Images]] | [[PyTorch Mobile]] | [[PyTorch Versions]]
 
 
 ## Q
+* [[QNNPACK]]
 * [[Quantization]]
 
 
 ## R
 * [[R CNN]]
 * [[Receptive field]]
+* [[Region of Interest]]
 * [[Regression]]
 * [[Regularization]]
 * [[Reinforcement learning]]
@@ -258,6 +265,7 @@
 * [[Sigmoid]]
 * [[Softmax]]
 * [[Speech recognition]]
+* [[SQuAD]]
 * [[SSD]]
 * [[State of the art]]
 * [[Stochastic gradient descent]]
@@ -307,6 +315,7 @@
 
 ## X
 * [[Xbyak]]
+* [[XNNPACK]]
 
 
 ## Y
