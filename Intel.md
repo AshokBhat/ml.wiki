@@ -12,12 +12,10 @@
 |Sapphire Rapids |10nm++ | 2021/22? ||Xeon series |
 |Granite Rapids? |7nm | 2023+? ||Xeon series |
 
-## Microarchitecture roadmap
-![intel-xeon-roadmap](https://images.anandtech.com/doci/14314/intel-xeon-roadmap_575px.png)
-## Process roadmap
-![Process Roadmap](https://images.anandtech.com/doci/14314/intel-process-roadmap_575px.png)
-## Cloud offerings
-![intel-cloud-roadmap](https://images.anandtech.com/doci/14314/intel-cloud-roadmap_575px.png)
+### Features
+* AVX512
+* AVX2
+* SSE
 
 ## Other hardware companies
 * [[AMD]] | [[Arm]]
