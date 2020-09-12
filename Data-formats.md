@@ -19,6 +19,7 @@
 
 ## Blocking format used by [[oneDNN]]
 * In order to achieve better vectorization and cache re-usage [[oneDNN]] introduces blocked layout that splits one or several dimensions into the blocks of fixed size. 
+* Rationale is in the paper [Distributed Deep Learning Using Synchronous Stochastic Gradient Descent](https://arxiv.org/pdf/1602.06709v1.pdf)
 * nChw16c and nChw8c
 * nChw16c on AVX512+ systems - Block of channels and block size of 16
 * nChw8c on SSE4.1+ systems - Block of channels and block size of 8
