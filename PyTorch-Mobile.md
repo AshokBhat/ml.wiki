@@ -1,3 +1,5 @@
+Goal: End-to-end workflow from Training to Deployment for iOS and Android mobile devices
+
 Key features of [[PyTorch]] Mobile:
 
 * Available for iOS, Android and Linux
