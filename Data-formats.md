@@ -11,10 +11,10 @@
 |Format|Commonly used|
 |-|-|
 |NCHW| Optimal to use with [[cuDNN]]|
+|NHWC| Default format in [[TensorFlow]], sometimes faster on CPU|
 |nChw(x)c | Blocking format used by [[oneDNN]] - NCHW16c for AV512 and NCHW8c for SSE4.1 |
 |nChw16c | Blocking format used by [[oneDNN]] for AV512|
 |nChw8c | Blocking format used by [[oneDNN]] for SSE4.1 |
-|NHWC| Default format in [[TensorFlow]], sometimes faster on CPU|
 |CHWN||
 
 ## Blocking format used by [[oneDNN]]
