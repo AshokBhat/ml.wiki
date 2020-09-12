@@ -21,12 +21,12 @@
 |BFMMLA | `[2×4]` × `[4×2]` MAC | 16| `BFMMLA <Vd>.4S, <Vn>.8H, <Vm>.8H` |
 
 #### Illustration
-||H7|H6|H5|H4|H3|H2|H1|H0|
+|<16-bit>|H7|H6|H5|H4|H3|H2|H1|H0|
 |-|-|-|-|-|-|-|-|-|
 |Input 1|a7|a6|a5|a4|a3|a2|a1|a0|
 |Input 2|b7|b6|b5|b4|b3|b2|b1|b0|
 
-|Output|S3+= |S2+= |S1+= |S0+= |
+|<32-bit>|S3+= |S2+= |S1+= |S0+= |
 |------|--|--|--|--|
 |BFMLALB |a6b6|a4b4|a2b2|a0b0|
 |BFMLALT |a7b7|a5b5|a3b3|a1b1|
