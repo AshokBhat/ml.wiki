@@ -18,8 +18,8 @@
 |CHWN||
 
 ## Blocking format used by [[oneDNN]]
-* nChw16c and nChw8c
 * In order to achieve better vectorization and cache re-usage [[oneDNN]] introduces blocked layout that splits one or several dimensions into the blocks of fixed size. 
+* nChw16c and nChw8c
 * nChw16c on AVX512+ systems - Block of channels and block size of 16
 * nChw8c on SSE4.1+ systems - Block of channels and block size of 8
 ### nChw8c
