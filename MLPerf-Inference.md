@@ -10,8 +10,8 @@
 ### Vision - [[Object detection]]
 | Load | Ref Model | Params | GOPS/Input | Data Set | Quality Target | Metric |
 | -- | -- | -- | -- | -- | -- | --|
-| Heavy | [[SSD]]-ResNet34 | 36.3M | 433 | [[COCO]] (1200x1200) | 99% OF FP32 | 0.20 MAP |
-| Light | [[SSD]]-MobileNet-V1 | 6.91M| 2.47 | [[COCO]] (300x300) | 99% OF FP32 | 0.22 MAP |
+| Heavy | [[SSD]]-ResNet34 | 36.3M | 433 | [[COCO]] (1200x1200) | 99% OF [[FP32]] | 0.20 [[mAP]] |
+| Light | [[SSD]]-MobileNet-V1 | 6.91M| 2.47 | [[COCO]] (300x300) | 99% OF [[FP32]] | 0.22 [[mAP]] |
 ### Language - [[Machine translation]]
 | Load | Ref Model | Params | GOPS/Input | Data Set | Quality Target | Metric |
 | -- | -- | -- | -- | -- | -- | --|
