@@ -4,7 +4,7 @@
 
 ## Implementation methods
 * Direct convolution - No usage of [[GEMM]]s or FFTs
-* Indirect convolution - Using [[GEMM]] (via [[im2col]]), [[WinoGrad]] or FFT.
+* Indirect convolution - Using [[GEMM]] (via [[im2col]]), [[Winograd]] or [[FFT]].
 
 ## FAQ
 - What is convolution?
@@ -14,4 +14,4 @@
 * [[Image classification]] 
 * [[CNN]] | [[Convolutional Layer]] | [[1x1 Convolution]]
 * [[Convolutional Filter]]
-* [[GEMM]] | [[Winograd]]
+* [[GEMM]] | [[Winograd]] | [[FFT]]
