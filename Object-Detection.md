@@ -5,8 +5,8 @@
 ![](https://miro.medium.com/max/240/1*xWntyXM0W-SuDMgWMM6mCg.png)
 ## FAQ
 - How do you perform object detection?
-- What is object detection used for?
-- What is the difference between object detection and object recognition?
+- What is [[object detection]] used for?
+- What is the difference between [[object detection]] and object recognition?
 - What is the best algorithm for object detection?
 
 ## Models

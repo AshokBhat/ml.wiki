@@ -10,7 +10,7 @@
 ![](https://lilianweng.github.io/lil-log/assets/images/RCNN.png)
 
 ## Paper
-* Title: Rich feature hierarchies for accurate object detection and semantic segmentation
+* Title: Rich feature hierarchies for accurate [[object detection]] and semantic segmentation
 * Date: 2013-14
 * Link: https://arxiv.org/abs/1311.2524
 ### Abstract
