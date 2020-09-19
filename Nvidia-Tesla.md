@@ -4,7 +4,7 @@
 
 ## Products
 
-| Product | uArch | CUDA Cores | Tensor Cores | FP32 TOPS | Power |
+| Product | uArch | [[CUDA]] Cores | Tensor Cores | FP32 TOPS | Power |
 |---------|-------|------------|--------------|-----------|-------|
 | Tesla T4| Turing | 2560 | 320 | 8.1 TFLOPS |70 W|
 | Tesla V100 for PCIe| Volta| 5120| | 14 TFLOPS |250 W|

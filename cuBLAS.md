@@ -1,5 +1,5 @@
 ## Description
-* CUDA BLAS
+* [[CUDA]] BLAS
 ## FAQ
 - What is cuBLAS?
 ## See also
