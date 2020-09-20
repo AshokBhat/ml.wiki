@@ -6,7 +6,7 @@
 * Can be used for any language in general
 
 ### MLIR Architecture
-![MLIR Architecture ](https://iq.opengenus.org/content/images/2019/09/mlir_architecture.jpg)
+![MLIR Architecture](https://iq.opengenus.org/content/images/2019/09/mlir_architecture.jpg)
 Source: iq.opengenus.org
 
 ### TensorFlow connection 
