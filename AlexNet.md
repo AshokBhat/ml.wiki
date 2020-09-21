@@ -10,7 +10,7 @@ Showed that
 * Computationally expensive
 * Feasible due to the utilization of [[GPU]]s during [[training]]
 
-### Accuracy
+### [[Accuracy]]
 * [[Top-1 Accuracy]]: 57.0%
 * [[Top-5 Accuracy]]: 80.3%
 
@@ -29,9 +29,9 @@ Showed that
 
 ### FAQ
 * What is [[AlexNet]] used for?
-* What is [[AlexNet]] model?
-* How many convolutional layers are there in AlexNet?
-* How long does it take to train AlexNet?
+* What is [[AlexNet]] [[model]]?
+* How many convolutional layers are there in [[AlexNet]]?
+* How long does it take to train [[AlexNet]]?
 * How many parameters does [[AlexNet]] have?
 
 ## See also
