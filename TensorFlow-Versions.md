@@ -8,7 +8,7 @@
 |Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
 |-|-|-|-|-|-|-|-|
 |v2.5.0? | 01/21? |TBC| |||1.7? (Sep release)|-|
-|v2.4.0? | 10/20? |TBC| |||1.6? (July release)|-|
+|v2.4.0? | 11/20? |Branch cutoff - 21/Oct/20| |||1.6? (July release)|-|
 
 ### Past releases
 |Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
