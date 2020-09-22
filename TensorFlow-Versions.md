@@ -2,7 +2,7 @@
 ### Master 
 |Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
 |-|-|-|-|-|-|-|-|
-|Tip     | 04/08/20|-|Jul 20|3.1.0|0.21.3|1.4.0|>= 1.16.0, < 1.19.0|
+|Tip     | 22/Sep/20|-|Jul 20|3.1.0|0.21.3|1.5.1|>= 1.16.0, < 1.19.0|
 
 ### Future Releases
 |Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
@@ -31,7 +31,7 @@
 
 ### TensorFlow 2.x version
 * Cleaned up interface, based on [[Keras]] API
-* First version 2.0 released in 27 Sep 2019
+* First version 2.0 released on 27 Sep 2019
 
 ### TensorFlow 1.x version
 * Last major version - 1.15
