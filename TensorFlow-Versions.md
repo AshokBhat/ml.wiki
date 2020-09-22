@@ -20,14 +20,15 @@
 |v1.15.0 | 10/19|Last 1.x release|Sep 19|0.25.1|0.20.3|NA|>= 1.16.0|
 
 ### TF releases history
-|Version |   2.3     |   2.2    |
-|--------|-----------|----------|
-|Release | 27 July 20| 05 May 20|
-|rc4     | NA        | 29 Apr 20|
-|rc3     | NA        | 10 Apr 20|
-|rc2     | NA        | 26 Mar 20|
-|rc1     | 08 July 20| 18 Mar 20|
-|rc0     | 27 June 20| 10 Mar 20|
+|Version |   2.4     |   2.3    |   2.2    |
+|--------|-----------|----------|----------|
+|Release | TBC       | 27 Jul 20| 05 May 20|
+|rc4     |           | NA       | 29 Apr 20|
+|rc3     |           | NA       | 10 Apr 20|
+|rc2     |           | NA       | 26 Mar 20|
+|rc1     |           | 08 Jul 20| 18 Mar 20|
+|rc0     |           | 27 Jun 20| 10 Mar 20|
+|Branch  | 21 Oct 20 | 27 Jun 20| 10 Mar 20|
 
 ### TensorFlow 2.x version
 * Cleaned up interface, based on [[Keras]] API
