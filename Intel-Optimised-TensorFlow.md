@@ -11,9 +11,9 @@
 
 | Tag| Configuration |
 |----|----|
-|latest|
-|1.15.2|
-|2.2.0|
+|1.15.2| with oneDNN|
+|2.3.0| With oneDNN|
+|2.3.0-avx512-mkl| With MKL and no oneDNN|
 
 ### Google DL containers
 * Google released Python3 DL containers for TensorFlow on CPU
@@ -23,10 +23,7 @@
 
 | Tag| Configuration |
 |----|----|
-|tf-cpu| tf-cpu.1-15|
 |tf-cpu.1-15| TF 1.15|
-|tf2-cpu| TF 2.1|
-|tf2-cpu.2-1| TF 2.1|
 |tf2-cpu.2-0| TF 2.0|
-|tf2-cpu.2-2| TF 2.2|
+|tf2-cpu.2-3| TF 2.3|
 
