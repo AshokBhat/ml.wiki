@@ -17,7 +17,7 @@
 
 ### Google DL containers
 * Google released Python3 DL containers for TensorFlow on CPU
-* Format "tf-cpu.<framework version>"
+* Format "tf-cpu.\<framework version\>"
 * Starting version 1.14,  optimized with Intel MKL DNN by default. 
 * https://cloud.google.com/ai-platform/deep-learning-containers/docs/choosing-container
 
