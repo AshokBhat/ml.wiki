@@ -76,3 +76,4 @@
 ## Resources
 * When will mkl-dnn start supporting fp16 - https://github.com/intel/mkl-dnn/issues/417
 * Intel MKL-DNN does not use Intel MKL anymore - https://intel.github.io/mkl-dnn/dev_guide_transition_to_v1.html
+* Best performance flags for oneDNN - https://software.intel.com/content/www/us/en/develop/articles/maximize-tensorflow-performance-on-cpu-considerations-and-recommendations-for-inference.html
