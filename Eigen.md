@@ -1,6 +1,7 @@
 ## About
 * A C++ template library for [[linear algebra]]: vectors, matrices, and related algorithms.
 * Used by [[TensorFlow]]
+* Releases and history - http://eigen.tuxfamily.org/index.php?title=ChangeLog
 
 ## Getting started
 * Setup up `$WORKDIR`
