@@ -1,5 +1,5 @@
 ## About
-* High-performance open-source kernel library for server-side inference
+* High-performance open-source kernel library, optimized for server-side inference
 * FB (Facebook) + GEMM (General Matrix-Matrix Multiplication) 
 
 ### Features
