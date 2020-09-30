@@ -1,5 +1,5 @@
 ## About
-* Open source library for optimized mobile deep learning (quantized)
+* Mobile-optimized library for low-precision high-performance neural network [[inference]].
 * Quantized Neural Network PACKage by [[Facebook]]
 
 
