@@ -1,10 +1,10 @@
 ## About
 * NNPACK is an acceleration package for neural network computations
 * https://github.com/Maratyszcza/NNPACK
-* Originally developed by Marat Dukhan (GitHub id: Maratyszcza) of Georgia Tech
+* Originally developed by [Marat Dukhan](https://github.com/Maratyszcza) of Georgia Tech
     * With extensive advice from Nicolas Vasilache and Soumith Chintala of [[Facebook]] AI Research
 * No longer actively developed
-    * Maratyszcza now is one of the main contributors to [[XNNPACK]]
+    * [Marat Dukhan](https://github.com/Maratyszcza) now is one of the main contributors to [[XNNPACK]]
 
 ## Features
 * Multiple algorithms for convolutional layers:
@@ -20,8 +20,8 @@
 * [[TVM]] - for inference in convolutional layers
 * [[MXNet]] - for inference in convolutional layers, fully-connected, and max-pooling layers. 
 ### End users
-* [[Facebook]] uses NNPACK in production.
-* Prisma uses NNPACK in the mobile app.
+* [[Facebook]] - in production.
+* Prisma - in the mobile app.
 
 ## See also
 * [[QNNPACK]] 
