@@ -1,8 +1,7 @@
 ## About
 * An acceleration package for neural network computations
 * https://github.com/Maratyszcza/NNPACK
-* Originally developed by [Marat Dukhan](https://github.com/Maratyszcza) of Georgia Tech
-    * With extensive advice from Nicolas Vasilache and Soumith Chintala of [[Facebook]] AI Research
+* Originally developed by [Marat Dukhan](https://github.com/Maratyszcza) of Georgia Tech with guidance from [[Facebook]] AI Research
 * No longer actively developed
     * [Marat Dukhan](https://github.com/Maratyszcza) now is one of the main contributors to [[XNNPACK]]
     * A comment in GitHub - `NNPACK is not actively developed anymore and XNNPACK is the successor and is in my experience faster (as well as having a better and more complete interface)`
