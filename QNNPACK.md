@@ -14,7 +14,7 @@
 * Takes the slow fallback path on x86
 
 ## Integration
-* Part of [[PyTorch]]
+* Caffe2 backend of [[PyTorch]] 1.0 natively integrates QNNPACK
 
 ## Sources
 1. Launch blog - https://engineering.fb.com/ml-applications/qnnpack/
