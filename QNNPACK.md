@@ -1,7 +1,7 @@
 ## About
 * Open source library for optimized mobile deep learning (quantized)
 * Quantized Neural Network PACKage by [[Facebook]]
-* https://github.com/pytorch/QNNPACK
+
 
 ## Performance
 * 2x better than [[state-of-the-art]] on phones for benchmarks such as quantized [[MobileNetV2|MobileNet]]
@@ -13,8 +13,12 @@
 * Fast kernels on ARM
 * Takes the slow fallback path on x86
 
+## Integration
+* Part of [[PyTorch]]
+
 ## Sources
-1. https://engineering.fb.com/ml-applications/qnnpack/
+1. Launch blog - https://engineering.fb.com/ml-applications/qnnpack/
+1. GitHub Repo - https://github.com/pytorch/QNNPACK
 
 ## See also
 * [[Facebook]] 
