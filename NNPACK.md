@@ -1,5 +1,5 @@
 ## About
-* NNPACK is an acceleration package for neural network computations
+* An acceleration package for neural network computations
 * https://github.com/Maratyszcza/NNPACK
 * Originally developed by [Marat Dukhan](https://github.com/Maratyszcza) of Georgia Tech
     * With extensive advice from Nicolas Vasilache and Soumith Chintala of [[Facebook]] AI Research
