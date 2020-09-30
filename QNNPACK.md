@@ -16,6 +16,9 @@
 ## Integration
 * Caffe2 backend of [[PyTorch]] 1.0 natively integrates QNNPACK
 
+## Benchmarking
+* End-to-End benchmarking - https://github.com/pytorch/QNNPACK#end-to-end-benchmarking
+
 ## Sources
 1. Launch blog - https://engineering.fb.com/ml-applications/qnnpack/
 1. GitHub Repo - https://github.com/pytorch/QNNPACK
