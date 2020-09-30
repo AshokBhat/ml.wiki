@@ -5,6 +5,7 @@
     * With extensive advice from Nicolas Vasilache and Soumith Chintala of [[Facebook]] AI Research
 * No longer actively developed
     * [Marat Dukhan](https://github.com/Maratyszcza) now is one of the main contributors to [[XNNPACK]]
+    * A comment in GitHub - `NNPACK is not actively developed anymore and XNNPACK is the successor and is in my experience faster (as well as having a better and more complete interface)`
 
 ## Features
 * Multiple algorithms for convolutional layers:
