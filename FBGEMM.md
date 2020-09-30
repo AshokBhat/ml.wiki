@@ -1,8 +1,9 @@
 ## About
-* High-performance open-source kernel library for low-precision server-side inference
+* High-performance open-source kernel library for server-side inference
 * FB (Facebook) + GEMM (General Matrix-Matrix Multiplication) 
 
 ### Features
+* Low-precision, high-performance matrix-matrix multiplications, and convolution library
 * High performance on native tensor formats (unlike many other libraries that require repacking tensors for best performance)
 * Generates high-performance shape- and size-specific kernels at runtime
 
