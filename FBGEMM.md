@@ -1,10 +1,11 @@
 ## About
-* High-performance open-source kernel library, optimized for server-side inference
+* Low-precision, high-performance matrix-matrix multiplications and convolution library for server-side inference.
 * FB (Facebook) + GEMM (General Matrix-Matrix Multiplication) 
 
 ### Features
-* Low-precision, high-performance matrix-matrix multiplications, and convolution library
-* High performance on native tensor formats (unlike many other libraries that require repacking tensors for best performance)
+* Efficient low-precision general matrix multiplication for small batch sizes
+* Accuracy-loss minimizing techniques such as row-wise quantization and outlier-aware quantization.
+* Exploits fusion opportunities
 * Generates high-performance shape- and size-specific kernels at runtime
 
 ## Performance
@@ -12,6 +13,11 @@
 
 ## Deployment
 * Deployed in FB
+
+## Integration
+* Backend of Caffe2 and PyTorch quantized operators for x86 machines
+   * Caffe2: https://github.com/pytorch/pytorch/tree/master/caffe2/quantization/server
+   * PyTorch: https://github.com/pytorch/pytorch/tree/master/aten/src/ATen/native/quantized/cpu
 
 ## Resources
 * GitHub - https://github.com/pytorch/FBGEMM
