@@ -23,8 +23,8 @@
 Source: https://software.intel.com/content/www/us/en/develop/articles/maximize-tensorflow-performance-on-cpu-considerations-and-recommendations-for-inference.html
 
 # Performance metrics
-* Performance metrics available publically for oneDNN
-### Inference performance 
+### Inference throughput 
+Source: https://software.intel.com/content/www/us/en/develop/articles/maximize-tensorflow-performance-on-cpu-considerations-and-recommendations-for-inference.html
 ![](https://software.intel.com/content/dam/develop/external/us/en/images/tensorflow-inference-training-performance-804042.png)
 * INFERENCE using FP32 Batch Size Caffe* GoogleNet v1 128  AlexNet 256.
 * Tested by Intel as of  6/7/2018: Platform: 2 socket Intel® Xeon® Platinum 8180 processor with 2.50GHz / 28 cores, 
