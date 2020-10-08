@@ -1,5 +1,6 @@
 # Parameters that control performance
 ### KMP_AFFINITY
+* Applicable only when Intel libomp runtime is used
 * Recommended settings with Hyperthreading - `export KMP_AFFINITY=granularity=fine,compact,1,0`
    * `Fine` causes each OpenMP thread to be bound to a single thread context. 
    * `Verbose` prints messages in runtime concerning the supported affinity, and this is optional. 
@@ -7,6 +8,7 @@
 * Recommended settings without Hyperthreading - `export KMP_AFFINITY=granularity=fine,compact`
 
 ### KMP_BLOCKTIME
+* Applicable only when Intel libomp runtime is used
 * Recommended settings for CNN: `export KMP_BLOCKTIME=0`
 * Recommended settings for non-CNN: `export KMP_BLOCKTIME=1`
 
@@ -14,6 +16,7 @@
 * Recommended settings for CNN: `export OMP_NUM_THREADS=<num physical cores>`
 
 ### KMP_SETTINGS
+* Applicable only when Intel libomp runtime is used
 * Recommended settings for verbose : `export KMP_SETTINGS=TRUE`
 * Enables (TRUE) or disables (FALSE) the printing of OpenMP run-time library environment variables during program execution
 
