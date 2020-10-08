@@ -22,6 +22,14 @@
 
 Source: https://software.intel.com/content/www/us/en/develop/articles/maximize-tensorflow-performance-on-cpu-considerations-and-recommendations-for-inference.html
 
+### MKL_NUM_THREADS=N
+* Libraries invovled: MKL
+* Enable MKL threading - use when you are sure that there are enough resources (physical cores) for MKL threading in addition to your own threads.
+### MKL_DYNAMIC
+* Libraries involved: Intel's libomp and MKL
+* Enables Intel® MKL to dynamically change the number of threads
+* When MKL_DYNAMIC is FALSE, MKL uses the suggested number of OpenMP threads whenever the underlying algorithms permit
+
 # Performance metrics
 ### Inference throughput 
 Source: https://software.intel.com/content/www/us/en/develop/articles/maximize-tensorflow-performance-on-cpu-considerations-and-recommendations-for-inference.html
