@@ -6,7 +6,7 @@
    * `Verbose` prints messages in runtime concerning the supported affinity, and this is optional. 
    * `Compact` is value of type, assigning the OpenMP thread <n>+1 to a free thread context as close as possible to the thread context where the <n> OpenMP thread was placed.
 * Recommended settings without Hyperthreading - `export KMP_AFFINITY=granularity=fine,compact`
-
+Illustration of usage: https://cvw.cac.cornell.edu/Hybrid/kmpaffinity
 ### KMP_BLOCKTIME
 * Applicable only when Intel libomp runtime is used
 * Recommended settings for CNN: `export KMP_BLOCKTIME=0`
