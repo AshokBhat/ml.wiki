@@ -1,6 +1,6 @@
 ## About
 * A micro web framework
-* written in [[Python]]
+* Written in [[Python]]
 ### Microframework
 
 #### Default features
