@@ -1,23 +1,23 @@
 ## About
-* Low-precision, high-performance matrix-matrix multiplications and convolution library for server-side inference.
-* FB (Facebook) + GEMM (General Matrix-Matrix Multiplication) 
+* Low-precision, high-performance matrix-matrix multiplications and [[convolution]] library for server-side [[inference]].
+* FB ([[Facebook]]) + [[GEMM]] (General Matrix-Matrix Multiplication) 
 
 ### Features
 * Efficient low-precision general matrix multiplication for small batch sizes
-* Accuracy-loss minimizing techniques such as row-wise quantization and outlier-aware quantization.
+* Accuracy-loss minimizing techniques such as row-wise [[quantization]] and outlier-aware [[quantization]].
 * Exploits fusion opportunities
 * Generates high-performance shape- and size-specific kernels at runtime
 
 ## Performance
-* 2x performance gains with respect to FB production baseline.
+* 2x performance gains vs FB production baseline.
 
 ## Deployment
-* Deployed in FB
+* Deployed at FB
 
 ## Integration
-* Backend of Caffe2 and PyTorch quantized operators for x86 machines
-   * Caffe2: https://github.com/pytorch/pytorch/tree/master/caffe2/quantization/server
-   * PyTorch: https://github.com/pytorch/pytorch/tree/master/aten/src/ATen/native/quantized/cpu
+* Backend of [[Caffe2]] and [[PyTorch]] quantized operators for x86 machines
+   * [[Caffe2]]: https://github.com/pytorch/pytorch/tree/master/caffe2/quantization/server
+   * [[PyTorch]]: https://github.com/pytorch/pytorch/tree/master/aten/src/ATen/native/quantized/cpu
 
 ## Resources
 * GitHub - https://github.com/pytorch/FBGEMM
