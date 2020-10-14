@@ -100,9 +100,12 @@
 * [[Facebook]]
 * [[Fast R CNN]]
 * [[Faster R CNN]]
+* [[FBGEMM]]
 * [[Feature]] | [[Feature engineering]] | [[Feature extraction]] | [[Feature map]] | [[Feature propagation]] | [[Feature scaling]] | [[Feature selection]]
 * [[Federated learning]]
 * [[Feedforward neural network]]
+* [[FFT]]
+* [[Flask]]
 * [[FLOPS]]
 * [[Forward pass]]
 * [[FP16]]
@@ -182,7 +185,7 @@
 * [[MKL]] | [[MKL DNN]]
 * [[MLCommons]]
 * [[MLIR]]
-* [[MLPerf]] | [[MLPerf Inference]] | [[MLPerf Training]]
+* [[MLPerf]] | [[MLPerf Inference]] | [[MLPerf Inference Paper]] | [[MLPerf Training]]
 * [[MNIST]]
 * [[MobileNet]] | [[MobileNet v1]] | [[MobileNet v2]]
 * [[Model]] | [[Model Zoo]]
@@ -199,6 +202,7 @@
 * [[Neuron]]
 * [[NGC]]
 * [[NLP]]
+* [[NMT]]
 * [[NNPACK]]
 * [[Normalization]]
 * [[Numerical linear algebra]]
@@ -311,6 +315,7 @@
 
 ## W
 * [[Weight]]
+* [[Winograd]]
 
 
 ## X
