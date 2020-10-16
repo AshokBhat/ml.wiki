@@ -1,5 +1,4 @@
-## About
-* oneDNN version
+## oneDNN versions
 
 ### Upcoming releases
 |Version | Release month | Target release date| Branch cutoff|
