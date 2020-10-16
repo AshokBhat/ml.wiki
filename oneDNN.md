@@ -2,7 +2,7 @@
 * DNN performance primitives library, with C/C++ API
 * Optimized for [[Intel]] hardware, with runtime detection of ISA and JIT code-gen
 * Open Source GitHub project, `Apache 2.0` license. 
-* Other names - MKL-DNN, DNNL and oneDNN
+* Formerly MKL-DNN and DNNL
 * See [[oneDNN-AArch64]] for 64-bit Arm support
 
 ### Versions
