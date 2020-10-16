@@ -1,9 +1,8 @@
 ## About
-* DNN performance primitives library for [[Intel]] hardware 
-* `C` and `C++` APIs
+* DNN performance primitives library, with C/C++ API
+* Optimized for [[Intel]] hardware, with runtime detection of ISA and JIT code-gen
 * Open Source GitHub project, `Apache 2.0` license. 
-* Detects ISA at runtime and uses JIT code-gen
-* Renamed to [[DNNL]] and now [[oneDNN]]
+* Other names - MKL-DNN, DNNL and oneDNN
 * See [[oneDNN-AArch64]] for 64-bit Arm support
 
 ### Versions
@@ -30,12 +29,13 @@
 
 ### Relationship with Intel MKL
 * 0.21.x - Could use Intel MKL for faster GEMMs on older platforms.
-* 1.x onwards - Does not use MKL anymore. 
-    - `MKLDNN_USE_MKL` is not applicable anymore.
+* 1.x onwards - Does not use MKL anymore - `MKLDNN_USE_MKL` is not applicable anymore.
 
-### Floating point support
-* No support for [[FP16]]
-* Supports [[Bfloat16]], [[FP32]] and [[INT8]]
+### Data type support
+|Usage mode| x86 CPU|	x86 GPU|
+|-|-|-|
+|Inference|f32, bf16, s8/u8|f32, bf16, f16, s8/u8|
+|Training|f32, bf16|f32, bf16|
 
 ### Prebuilt containers with frameworks and DNNL
 * [AWS DL AMI images](https://github.com/aws/deep-learning-containers/blob/master/available_images.md) - TF 1.15.x and 2.3
@@ -44,14 +44,6 @@
 
 ### Prebuilt versions
 * Downloads in the GitHub - Linux/Windows/Mac, GNU/Visual Studio C/C++ Compiler/ICC/Clang, [[OpenMP]]/TBB
-
-### Release contents (1.x series)
-* Size - 10-15MB  
-* Directory structure and contents
-    - lib - `libmkldnn.so`..
-    - include - `mkldnn.h`, `mkldnn.hpp`...
-    - examples - RNN/CNN inference/training FP32/BF16/INT8
-    - LICENSE, README.md
 
 ### Why open source?
 ["As we introduced DNN extensions to Intel MKL 2017, we realized that the area was changing very rapidly...we would like to...launch of Intel MKL-DNN, an open-source performance library for deep learning..."](https://01.org/mkl-dnn/overview)
@@ -74,6 +66,4 @@
 * [[ArmNN]]
 
 ## Resources
-* When will mkl-dnn start supporting fp16 - https://github.com/intel/mkl-dnn/issues/417
-* Intel MKL-DNN does not use Intel MKL anymore - https://intel.github.io/mkl-dnn/dev_guide_transition_to_v1.html
 * Best performance flags for oneDNN - https://software.intel.com/content/www/us/en/develop/articles/maximize-tensorflow-performance-on-cpu-considerations-and-recommendations-for-inference.html
