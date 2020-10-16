@@ -1,4 +1,5 @@
 ## About
+* Convolutional Neural Network (CNN)
 * A class of [[deep neural network]]s, commonly applied to analyzing visual imagery
 * Also called ConvNet
 * Applications: Image and video recognition | Recommender systems | [[Image classification]] | [[NLP]]
