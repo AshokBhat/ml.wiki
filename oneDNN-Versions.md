@@ -1,5 +1,13 @@
 ## About
 * oneDNN version
+
+### Upcoming releases
+|Version | Release month | Target release date| Branch cutoff|
+|-|-|-|-|
+|v1.7 | 10/20 | 23 Oct 20| 23 Sep 20|
+|v2.0 | 12/20 | 08 Dec 20| 21 Oct 20|
+|v2.1 | 01/21 | 15 Jan 21| 23 Dec 20|
+
 ### Versions
 |Version| Release date|Notes|
 |-|-|-|
@@ -14,13 +22,6 @@
 |1.6.x | 07/20| ArmPL CBLAS support|
 |-|-|-|
 |2.x   | 2020 | GPU support| 
-
-### Upcoming releases
-|Version | Release month | Target release date| Branch cutoff|
-|-|-|-|-|
-|v1.7 | 10/20 | 23 Oct 20| 23 Sep 20|
-|v2.0 | 12/20 | 08 Dec 20| 21 Oct 20|
-|v2.1 | 01/21 | 15 Jan 21| 23 Dec 20|
 
 ## See also
 * [[oneDNN]]
