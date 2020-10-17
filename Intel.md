@@ -9,7 +9,7 @@
 |Cascade Lake-SP | 14nm+  |  2019| 4-56| Xeon series <br> + VNNI|
 |Cooper Lake SP| 14nm++ | H1, 2020 | 18-28|Xeon series <br> 4-8 sockets <br> + VNNI, + [[bfloat16]] |
 |Ice Lake SP | 10nm+| 2020/21? | |Xeon series <br> 1-2 sockets|
-|Sapphire Rapids |10nm++ | 2021/22? ||Xeon series |
+|Sapphire Rapids |10nm++ | 2021/22? ||Xeon series + AMX|
 |Granite Rapids? |7nm | 2023+? ||Xeon series |
 
 ### Features
