@@ -8,9 +8,8 @@
 * Contains many machine learning and hardware optimizations like kernel fusion
 
 ## Paper
-* https://arxiv.org/pdf/1805.00907.pdf
 * Glow: Graph Lowering Compiler Techniques for Neural Networks 
-* By [[Facebook]]
+* https://arxiv.org/pdf/1805.00907.pdf
 
 ## See also
 * [[PyTorch]]
