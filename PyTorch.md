@@ -5,24 +5,8 @@
 * Interface: [[Python]] interface (polished and primary focus), C++ frontend
 * 90 day release cycle (major releases)
 
-## Users 
-* Uber's Pyro probabilistic programming language software uses PyTorch as a backend
-
-## History 
-* [[Facebook]] operated both PyTorch and [[Caffe]]2, but models defined by the two frameworks were mutually incompatible. 
-* Caffe2 was merged into PyTorch at the end of March 2018.
-
 ## Versions
 See [[PyTorch Versions]]
-
-## Key libraries
-|Libraries|Domain|Description|
-|-|-|-|
-|[[TorchServe]] | Serving |Tool for serving PyTorch models|
-|TorchVision| Computer Vision |Consists of popular datasets, model architectures, and common image transformations for computer vision.|
-|TorchAudio| Audio | Consists of I/O, popular datasets and common audio transformations.|
-|TorchText | [[NLP]] |Consists of data processing utilities and popular datasets for natural language processing|
-|TorchElastic | Scaling | For distributed training jobs to be executed in a fault-tolerant and elastic manner|
 
 ## Backend libraries
 |Library|Features|Performance on x86|Performance on Arm|
@@ -36,6 +20,15 @@ See [[PyTorch Versions]]
 
 Source: https://caffe2.ai/docs/mobile-integration.html
 
+## Key libraries
+|Libraries|Domain|Description|
+|-|-|-|
+|[[TorchServe]] | Serving |Tool for serving PyTorch models|
+|TorchVision| Computer Vision |Consists of popular datasets, model architectures, and common image transformations for computer vision.|
+|TorchAudio| Audio | Consists of I/O, popular datasets and common audio transformations.|
+|TorchText | [[NLP]] |Consists of data processing utilities and popular datasets for natural language processing|
+|TorchElastic | Scaling | For distributed training jobs to be executed in a fault-tolerant and elastic manner|
+
 ## Ecosystem
 |Partner | Details|
 |-|-|
@@ -43,6 +36,12 @@ Source: https://caffe2.ai/docs/mobile-integration.html
 |AWS|[TorchServe co-development](https://venturebeat.com/2020/04/21/facebook-partners-with-aws-on-pytorch-1-5-upgrades-like-torchserve-for-model-serving/)|
 |Chainer|[Chainer merged with PyTorch](https://syncedreview.com/2019/12/10/japanese-unicorn-preferred-networks-migrates-its-dl-platform-to-pytorch/)
 |OpenAI| [OpenAI Standardizes on PyTorch](https://openai.com/blog/openai-pytorch/)
+|Uber| Uber's Pyro probabilistic programming language software uses PyTorch as a backend|
+
+## History 
+* [[Facebook]] operated both PyTorch and [[Caffe]]2, but models defined by the two frameworks were mutually incompatible. 
+* Caffe2 was merged into PyTorch at the end of March 2018.
+
 
 ## See also
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
