@@ -11,12 +11,12 @@ See [[PyTorch Versions]]
 ## Backend libraries
 |Library|Features|Performance on x86|Performance on Arm|
 |-|-|-|-|
-|[[NNPACK]]|Convolution|| Convolution (2x-3x) faster than standard im2col/sgemm implementation|
-|[[XNNPACK]]||||
-|[[QNNPACK]]|Quantized operators|||
+|[[NNPACK]]|ML operators|| Convolution (2x-3x) faster than standard im2col/sgemm implementation|
+|[[XNNPACK]]|ML operators|||
+|[[QNNPACK]]|Quantized operators|Not optimized|Optimized for Arm|
 |[[Eigen]]|||fastest BLAS benchmarked on ARM|
 |[[FBGEMM]]|Quantized GEMM||Not optimized|
-|[[OpenBLAS]]|BLAS and LAPACK|||
+|[[OpenBLAS]]|BLAS and LAPACK||Optimized on Arm for FP32|
 
 Source: https://caffe2.ai/docs/mobile-integration.html
 
