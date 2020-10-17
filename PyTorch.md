@@ -27,21 +27,22 @@ See [[PyTorch Versions]]
 ## Backend libraries
 |Library|Features|Performance on x86|Performance on Arm|
 |-|-|-|-|
-|NNPACK||||
-|NNPACK||||
+|[[NNPACK]]|Convolution|| Convolution (2x-3x) faster than standard im2col/sgemm implementation|
+|[[XNNPACK]]||||
+|[[QNNPACK]]|Quantized operators|||
+|[[Eigen]]|||fastest BLAS benchmarked on ARM|
+|[[FBGEMM]]|Quantized GEMM||Not optimized|
+|[[OpenBLAS]]|BLAS and LAPACK|||
+
+Source: https://caffe2.ai/docs/mobile-integration.html
 
 ## Ecosystem
-### Microsoft 
-  * [PyTorch-ONNX colloboration](https://www.cnbc.com/2018/11/15/microsoft-allies-with-facebook-on-pytorch-onnx-ai-software.html)
-  * [PyTorch Windows port maintainer](https://pytorch.org/blog/microsoft-becomes-maintainer-of-the-windows-version-of-pytorch)
-
-### AWS
-  * [TorchServe co-development](https://venturebeat.com/2020/04/21/facebook-partners-with-aws-on-pytorch-1-5-upgrades-like-torchserve-for-model-serving/)
-
-### Chainer
-  * [Chainer merged with PyTorch](https://syncedreview.com/2019/12/10/japanese-unicorn-preferred-networks-migrates-its-dl-platform-to-pytorch/)
-### OpenAI
-   * [OpenAI Standardizes on PyTorch](https://openai.com/blog/openai-pytorch/)
+|Partner | Details|
+|-|-|
+|Microsoft | [PyTorch-ONNX colloboration](https://www.cnbc.com/2018/11/15/microsoft-allies-with-facebook-on-pytorch-onnx-ai-software.html) <br> [PyTorch Windows port maintainer](https://pytorch.org/blog/microsoft-becomes-maintainer-of-the-windows-version-of-pytorch) |
+|AWS|[TorchServe co-development](https://venturebeat.com/2020/04/21/facebook-partners-with-aws-on-pytorch-1-5-upgrades-like-torchserve-for-model-serving/)|
+|Chainer|[Chainer merged with PyTorch](https://syncedreview.com/2019/12/10/japanese-unicorn-preferred-networks-migrates-its-dl-platform-to-pytorch/)
+|OpenAI| [OpenAI Standardizes on PyTorch](https://openai.com/blog/openai-pytorch/)
 
 ## See also
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
