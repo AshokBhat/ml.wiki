@@ -17,5 +17,10 @@
 * AVX2
 * SSE
 
+### Deep learning features
+* AVX512_VNNI
+* AVX512_BF16
+* AMX
+
 ## Other hardware companies
 * [[AMD]] | [[Arm]]
