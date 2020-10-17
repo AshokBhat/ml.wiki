@@ -24,6 +24,12 @@ See [[PyTorch Versions]]
 |TorchText | [[NLP]] |Consists of data processing utilities and popular datasets for natural language processing|
 |TorchElastic | Scaling | For distributed training jobs to be executed in a fault-tolerant and elastic manner|
 
+## Backend libraries
+|Library|Features|Performance on x86|Performance on Arm|
+|-|-|-|-|
+|NNPACK||||
+|NNPACK||||
+
 ## Ecosystem
 ### Microsoft 
   * [PyTorch-ONNX colloboration](https://www.cnbc.com/2018/11/15/microsoft-allies-with-facebook-on-pytorch-onnx-ai-software.html)
