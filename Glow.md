@@ -4,8 +4,9 @@
 * No plans to use [[MLIR]]
 
 ## Features
-* Accepts a computation graph from deep learning framework and generates highly optimized code for machine learning accelerators. 
-* Contains many machine learning and hardware optimizations like kernel fusion
+* Input - Computational graph of PyTorch and other frameworks
+* Output - Highly optimized code for machine learning accelerators. 
+* Optimizations - Domain and hardware-specific optimizations like kernel fusion
 
 ## Paper
 * Glow: Graph Lowering Compiler Techniques for Neural Networks 
