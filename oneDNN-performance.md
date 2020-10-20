@@ -27,7 +27,19 @@
 * Source: [Intel's page](https://www.intel.co.uk/content/www/uk/en/benchmarks/server/xeon-scalable/xeon-scalable-artificial-intelligence.html)
 ### Inference using different frameworks (INT8 vs FP32)
 ![](https://www.intel.co.uk/content/dam/www/public/us/en/images/diagrams/rwd/xeon-scalable-ai-resnet-50-benchmark-rwd.png.rendition.intel.web.720.405.png)
-### Inference throughput (2)
+## Comparison of oneDNN vs Eigen 
+### Latency performance of TensorFlow inference (Batch size #1)
+![](https://www.intel.com/content/dam/www/public/us/en/ai/posts/Figure-4-Latency-performance-of-TensorFlow-with-Intel-MKL-DNN--1024x630.png)
+* Source: [Intel's page](https://www.intel.com/content/www/us/en/artificial-intelligence/posts/improving-tensorflow-inference-performance-on-intel-xeon-processors.html)
+* Config: Tested on Feb 2019, Intel Xeon Platinum 8180 (Skylake, 28 core), TensorFlow  
+* Dataset: Inception V3: synthetic data. Resnet50: synthetic data. NCF: MovieLens 1M.Transformer-LT: English-German. Mask R-CNN: MS COCO 2014. SSD-Mobilenet: MS COCO 2017.
+### Throughput performance of TensorFlow inference (Batch size > 1)
+![](https://www.intel.com/content/dam/www/public/us/en/ai/posts/Figure-5-Throughput-performance-of-TensorFlow-with-Intel-MKL-DNN-.png)
+* Source: [Intel's page](https://www.intel.com/content/www/us/en/artificial-intelligence/posts/improving-tensorflow-inference-performance-on-intel-xeon-processors.html)
+* Config: Tested on Feb 2019, Intel Xeon Platinum 8180 (Skylake, 28 core), TensorFlow  
+* Dataset: Inception V3: synthetic data. Resnet50: synthetic data. NCF: MovieLens 1M.Transformer-LT: English-German. Mask R-CNN: MS COCO 2014. SSD-Mobilenet: MS COCO 2017.
+
+### Inference throughput (Skylake vs Haswell)
 Source: https://software.intel.com/content/www/us/en/develop/articles/maximize-tensorflow-performance-on-cpu-considerations-and-recommendations-for-inference.html
 ![](https://software.intel.com/content/dam/develop/external/us/en/images/tensorflow-inference-training-performance-804042.png)
 * INFERENCE using FP32 Batch Size Caffe* GoogleNet v1 128  AlexNet 256.
@@ -47,18 +59,3 @@ Source: https://software.intel.com/content/www/us/en/develop/articles/maximize-t
   * For “ConvNet” topologies, a dummy dataset was used. 
   * For other topologies, data was stored on local storage and cached in memory before training. 
   * BVLC Caffe (http://github.com/BVLC/caffe), revision 2a1c552b66f026c7508d390b526f2495ed3be594.
-## Comparison of oneDNN vs Eigen 
-### Latency performance of TensorFlow inference (Batch size #1)
-![](https://www.intel.com/content/dam/www/public/us/en/ai/posts/Figure-4-Latency-performance-of-TensorFlow-with-Intel-MKL-DNN--1024x630.png)
-* Source: https://www.intel.com/content/www/us/en/artificial-intelligence/posts/improving-tensorflow-inference-performance-on-intel-xeon-processors.html
-* Benchmarking: Intel testing as of February 20, 2019
-* System configuration: Intel® Xeon® Platinum 8180 CPU @ 2.50GHz; OS: CentOS Linux 7 (Core); 
-* TensorFlow Source Code: https://github.com/tensorflow/tensorflow; TensorFlow Commit ID: 355cc566efd2d86fe71fa9d755ceabe546d577a7.
-* Dataset used in benchmarking: Inception V3: synthetic data. Resnet50: synthetic data. NCF: MovieLens 1M.Transformer-LT: English-German. Mask R-CNN: MS COCO 2014. SSD-Mobilenet: MS COCO 2017.
-### Throughput performance of TensorFlow inference (Batch size > 1)
-![](https://www.intel.com/content/dam/www/public/us/en/ai/posts/Figure-5-Throughput-performance-of-TensorFlow-with-Intel-MKL-DNN-.png)
-* Source: https://www.intel.com/content/www/us/en/artificial-intelligence/posts/improving-tensorflow-inference-performance-on-intel-xeon-processors.html
-* Benchmarking: Intel testing as of February 20, 2019
-* System configuration: Intel® Xeon® Platinum 8180 CPU @ 2.50GHz; OS: CentOS Linux 7 (Core); 
-* TensorFlow Source Code: https://github.com/tensorflow/tensorflow; TensorFlow Commit ID: 355cc566efd2d86fe71fa9d755ceabe546d577a7.
-* Dataset used in benchmarking: Inception V3: synthetic data. Resnet50: synthetic data. NCF: MovieLens 1M.Transformer-LT: English-German. Mask R-CNN: MS COCO 2014. SSD-Mobilenet: MS COCO 2017.
