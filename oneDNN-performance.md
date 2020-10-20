@@ -1,4 +1,4 @@
-# Parameters that control performance
+## Parameter knobs
 ### KMP_AFFINITY
 * Applicable only when Intel libomp runtime is used
 * Recommended settings with Hyperthreading - `export KMP_AFFINITY=granularity=fine,compact,1,0`
@@ -30,7 +30,7 @@ Source: https://software.intel.com/content/www/us/en/develop/articles/maximize-t
 * Enables Intel® MKL to dynamically change the number of threads
 * When MKL_DYNAMIC is FALSE, MKL uses the suggested number of OpenMP threads whenever the underlying algorithms permit
 
-# Performance metrics
+## Performance metrics
 ### Inference throughput 
 Source: https://software.intel.com/content/www/us/en/develop/articles/maximize-tensorflow-performance-on-cpu-considerations-and-recommendations-for-inference.html
 ![](https://software.intel.com/content/dam/develop/external/us/en/images/tensorflow-inference-training-performance-804042.png)
