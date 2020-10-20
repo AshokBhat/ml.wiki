@@ -1,3 +1,7 @@
+## Observations
+* Max inference throughput - Use 4 cores per instance, with each instance doing 8-10 images per batch
+* Max inference throughput (<7ms latency) - Use 24-28 cores per instance, with each instance doing 8-12 images per batch
+* INT8 vs FP32 - ~4x scaling (3.9 for TF, 3.7 for PyTorch)
 
 ## Performance metrics
 ### Max Inference throughput (RESNET-50, INT8)
