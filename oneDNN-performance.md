@@ -1,13 +1,23 @@
 
 ## Performance metrics
 ### Max Inference throughput (RESNET-50, INT8)
-|System               | Cores |Images/sec| Instances| Cores per instance| Batch per instance |
+|System | Cores |Images/sec| Instances| Cores per instance| Batch per instance |
 |-|-|-|-|-|-|
 |Intel Xeon Platinum 8280 (2S)|56|3689|14|4|10|
 |Intel Xeon Platinum 9242 (2S)|96|5943|24|4|8|
 |Intel Xeon Platinum 9282 (2S)|112|7736|28|4|8|
 
-* Configuration: INT8, MKLDNN 0.17, Dual socket, Intel's Caffe, Tested on 3/04/2019
+* Configuration: INT8, MKLDNN 0.17, 2-socket, Intel's Caffe, [[RESNET-50]], Tested on 3/04/2019
+* Source: [Intel's page](https://www.intel.co.uk/content/www/uk/en/benchmarks/server/xeon-scalable/xeon-scalable-artificial-intelligence.html)
+
+### Max Inference throughput (RESNET-50, INT8) (Latency <7ms)
+|System | Cores |Images/sec| Latency| Instances| Cores per instance| Batch per instance |
+|-|-|-|-|-|-|-|
+|Intel Xeon Platinum 8280 (2S)|56|3248|6.16ms|2|28|10|
+|Intel Xeon Platinum 9242 (2S)|96|4637|6.90ms|4|24|8|
+|Intel Xeon Platinum 9282 (2S)|112|6950|6.91ms|4|28|12|
+
+* Configuration: INT8, MKLDNN 0.17, 2-socket, Intel's Caffe, [[RESNET-50]], Tested on 3/04/2019
 * Source: [Intel's page](https://www.intel.co.uk/content/www/uk/en/benchmarks/server/xeon-scalable/xeon-scalable-artificial-intelligence.html)
 
 ### Inference throughput (2)
