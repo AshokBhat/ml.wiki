@@ -7,7 +7,7 @@
 |Intel Xeon Platinum 9242 (2S)|96|5943|24|4|8|
 |Intel Xeon Platinum 9282 (2S)|112|7736|28|4|8|
 
-* Configuration: INT8, MKLDNN 0.17, 2-socket, Intel's Caffe, [[RESNET-50]], Tested on 3/04/2019
+* Configuration: INT8, MKLDNN 0.17, 2-socket, HT/Turbo On, Intel's Caffe, [[RESNET-50]], Tested on 3/04/2019
 * Source: [Intel's page](https://www.intel.co.uk/content/www/uk/en/benchmarks/server/xeon-scalable/xeon-scalable-artificial-intelligence.html)
 
 ### Max Inference throughput (RESNET-50, INT8) (Latency <7ms)
@@ -17,9 +17,10 @@
 |Intel Xeon Platinum 9242 (2S)|96|4637|6.90ms|4|24|8|
 |Intel Xeon Platinum 9282 (2S)|112|6950|6.91ms|4|28|12|
 
-* Configuration: INT8, MKLDNN 0.17, 2-socket, Intel's Caffe, [[RESNET-50]], Tested on 3/04/2019
+* Configuration: INT8, MKLDNN 0.17, 2-socket, HT/Turbo On, Intel's Caffe, [[RESNET-50]], Tested on 3/04/2019
 * Source: [Intel's page](https://www.intel.co.uk/content/www/uk/en/benchmarks/server/xeon-scalable/xeon-scalable-artificial-intelligence.html)
-
+### Inference using different frameworks (INT8 vs FP32)
+![](https://www.intel.co.uk/content/dam/www/public/us/en/images/diagrams/rwd/xeon-scalable-ai-resnet-50-benchmark-rwd.png.rendition.intel.web.720.405.png)
 ### Inference throughput (2)
 Source: https://software.intel.com/content/www/us/en/develop/articles/maximize-tensorflow-performance-on-cpu-considerations-and-recommendations-for-inference.html
 ![](https://software.intel.com/content/dam/develop/external/us/en/images/tensorflow-inference-training-performance-804042.png)
@@ -40,7 +41,7 @@ Source: https://software.intel.com/content/www/us/en/develop/articles/maximize-t
   * For “ConvNet” topologies, a dummy dataset was used. 
   * For other topologies, data was stored on local storage and cached in memory before training. 
   * BVLC Caffe (http://github.com/BVLC/caffe), revision 2a1c552b66f026c7508d390b526f2495ed3be594.
-
+## Comparison of oneDNN vs Eigen 
 ### Latency performance of TensorFlow inference (Batch size #1)
 ![](https://www.intel.com/content/dam/www/public/us/en/ai/posts/Figure-4-Latency-performance-of-TensorFlow-with-Intel-MKL-DNN--1024x630.png)
 * Source: https://www.intel.com/content/www/us/en/artificial-intelligence/posts/improving-tensorflow-inference-performance-on-intel-xeon-processors.html
