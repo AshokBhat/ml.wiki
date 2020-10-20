@@ -1,3 +1,4 @@
+# oneDNN x86 performance
 ## Observations for RESNET-50
 |  | Observation|
 |-|-|
@@ -5,6 +6,7 @@
 | Max inference throughput (<7ms latency) | Use 24-28 cores per instance <br> with each instance doing 8-12 images per batch |
 | INT8 vs FP32 | ~4x scaling (3.9 for TF, 3.7 for PyTorch) |
 | oneDNN vs Eigen on TF | 2x faster at batch size 1 and 128 |
+
 ## Performance metrics
 ### Max Inference throughput (RESNET-50, INT8)
 |System | Cores |Images/sec| Instances| Cores per instance| Batch per instance |
@@ -27,6 +29,8 @@
 * Source: [Intel's page](https://www.intel.co.uk/content/www/uk/en/benchmarks/server/xeon-scalable/xeon-scalable-artificial-intelligence.html)
 ### Inference using different frameworks (INT8 vs FP32)
 ![](https://www.intel.co.uk/content/dam/www/public/us/en/images/diagrams/rwd/xeon-scalable-ai-resnet-50-benchmark-rwd.png.rendition.intel.web.720.405.png)
+
+
 ## Comparison of oneDNN vs Eigen 
 ### Latency performance of TensorFlow inference (Batch size #1)
 ![](https://www.intel.com/content/dam/www/public/us/en/ai/posts/Figure-4-Latency-performance-of-TensorFlow-with-Intel-MKL-DNN--1024x630.png)
@@ -46,7 +50,7 @@ Source: https://software.intel.com/content/www/us/en/develop/articles/maximize-t
 * Tested by Intel as of  6/7/2018: Platform: 2 socket Intel® Xeon® Platinum 8180 processor with 2.50GHz / 28 cores, 
   * Measured: 1449 imgs/sec 
   * 4 instances of the framework
-  * Deep Learning Framework: Caffe* version a3d5b022fe026e9092fc7abc7654b1162ab9940d, 
+  * Intel optimized Caffe
   * Topology: GoogLeNet v1, 
   * Intel MKL-DNN: version: 464c268e544bae26f9b85a2acb9122c766a4c396,  No Data Layer. 
 

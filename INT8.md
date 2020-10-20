@@ -1,5 +1,5 @@
 ## About
-* 8-bit integer type
+* 8-bit integer type (signed and unsigned)
 
 ### Comparison
 ![](https://cloud.google.com/tpu/docs/images/bfloat16.png)
