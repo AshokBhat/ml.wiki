@@ -1,5 +1,5 @@
 ## CPU Inference 
-* Intel(R) Xeon(R) Gold 6258R CPU @ 2.70GHz
+* Intel(R) Xeon(R) Gold 6258R CPU @ 2.70GHz (Cascade Lake, 28-cores)
 * ResNet-50
 
 |Id|Software|Server (queries/s)| Offline (samples/s)|
