@@ -38,6 +38,7 @@ Open division - For fostering innovation
 |Version|Date|
 |-|-|
 |MLPerf Inference v0.5|November 6th, 2019|
+|[[MLPerf Inference v0.7]]|October 21st, 2020|
 
 
 ## Further information  
