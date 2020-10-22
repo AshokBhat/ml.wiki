@@ -1,5 +1,5 @@
 ## Description
-* A performance metric using during [[training]]
+* [[Training]] performance metric
 * Reflects quality of [[neural network]]
 * Training goal is to minimize the loss function
 

@@ -1,6 +1,6 @@
 ## Description
 * A coefficient for a [[feature]] 
-* The goal of the training process is to determine the ideal weight for each feature.
+* The goal of the [[training]] process is to determine the ideal weight for each feature.
 
 ## FAQ
 - **Who determines the value of weights**?

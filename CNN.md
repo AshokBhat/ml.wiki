@@ -1,15 +1,17 @@
 ## About
-* Convolutional Neural Network (CNN)
-* A class of [[deep neural network]]s, commonly applied to analyzing visual imagery
-* Also called ConvNet
+* Convolutional Neural Network (CNN) (aka [[ConvNet]])
+* [[Deep neural network]]s commonly applied to analyzing visual imagery
 * Applications: Image and video recognition | Recommender systems | [[Image classification]] | [[NLP]]
 
 ## Illustration
 ![](https://miro.medium.com/max/720/1*vkQ0hXDaQv57sALXAJquxA.jpeg)
+
 ## Common architectures
-* State-of-the-art : [[AlexNet]]| [[VGG]] | [[ResNet]] | [[Inception]] | [[EfficientNet]]
+* [[State-of-the-art]] : [[AlexNet]]| [[VGG]] | [[ResNet]] | [[Inception]] | [[EfficientNet]]
 * Others: [[DenseNet]] | [[MobileNet]] | [[ResNext]]
+
 ### Characterstics
+
 |Name|Year|[[Top-1 accuracy]]|[[Top-5 accuracy]]|[[Layer]]s|[[Parameter]]s| FLOP(s)|
 |-|-|-|-|-|-|-|
 |[[AlexNet]]|2012|57.0%|80.3%|8|60M|-|

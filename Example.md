@@ -6,5 +6,6 @@
 - **What does an example contain**?
   - One or more [[features|feature]]
   - Possibly [[label]]
+
 ## See also
 * [[Labeled example]] | [[Unlabeled example]] 

@@ -1,5 +1,5 @@
 ## About  
-* Training Benchmark
+* [[Training]] Benchmark
 
 ## Timeline
 |Version|Date|
