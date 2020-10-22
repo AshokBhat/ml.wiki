@@ -1,5 +1,5 @@
 ## About
-* Most popular [[Machine Learning]] Framework
+* Popular [[Machine Learning]] Framework
 * Open Source, Apache 2.0, Developed by [[Google]]
 * Launched in 2015
 * For [[training]] and [[inference]]

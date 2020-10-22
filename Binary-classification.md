@@ -10,6 +10,7 @@
 * How do you evaluate binary classification?
 * What loss is used for binary classification?
 * Can we use [[Softmax]] for binary classification?
+
 ## See also
 * [[Classification]] 
 * [[Logistic regression]]

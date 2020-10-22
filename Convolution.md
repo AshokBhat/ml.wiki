@@ -3,7 +3,7 @@
 * Convolution in DSP is a mathematical way of combining two signals to form a third signal
 
 ## Implementation methods
-* Direct convolution - No usage of [[GEMM]]s or FFTs
+* Direct convolution - No usage of [[GEMM]]s or [[FFT]]s
 * Indirect convolution - Using [[GEMM]] (via [[im2col]]), [[Winograd]] or [[FFT]].
 
 ## FAQ
