@@ -1,5 +1,5 @@
 ## Usage
-* Max pooling layer is used after a convolutional layer to reduce the dimension (number of pixels)
+* Max pooling [[layer]] is used after a [[convolutional layer]] to reduce the dimension (number of pixels)
 
 ## Benefits 
 * Reduce computational Load 

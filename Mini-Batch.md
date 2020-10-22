@@ -7,4 +7,5 @@
 * Cons - Staggerred path to minima
 
 ## See also
-* [[Batch]] | [[Batch size]] | [[Mini-Batch]] | [[Iteration]] | [[Forward pass]] | [[Backpropagation]]
+* [[Batch]] | [[Batch size]] | [[Mini-Batch]] 
+* [[Iteration]] | [[Forward pass]] | [[Backpropagation]]

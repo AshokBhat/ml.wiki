@@ -1,5 +1,7 @@
 ## About
 * Rescaling or resampling is the technique used to create a new version of an image with a different size. 
-* Increasing the size of the image is called upsampling, and reducing the size of an image is called downsampling
+* Upsampling - Increasing the size of an image
+* Downsampling - Reducing the size of an image
+
 ## See also
 *

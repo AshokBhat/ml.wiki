@@ -7,10 +7,10 @@
 |-|-|-|
 |0.21.x| May 20| No support|
 |-|-|-|
-|<1.5.x | Jul 19| No support|
-|1.5.x | Jun 20|Yes|
-|1.6.x | Jul 20|CBLAS support|
-|1.7.x | Oct 20|ACL support|
+|<1.5.x | Jul 19| No support
+|1.5.x  | Jun 20| Yes
+|1.6.x  | Jul 20| CBLAS support
+|1.7.x  | Oct 20| ACL support
 |-|-|-|
 |2.0?   | Dec 2020 | ?| 
 |2.1?   | Jan 2021 | ?| 
