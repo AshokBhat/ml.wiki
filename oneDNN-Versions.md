@@ -16,6 +16,7 @@
 #### 1.x
 |Version| Release date|Notes|
 |-|-|-|
+|1.8.x | 12/20| SVE/A64FX support |
 |1.7.x | 10/20| ACL support|
 |1.6.x | 07/20| ArmPL CBLAS support|
 |1.5.x | 06/20| AArch64 (experimental) support|
