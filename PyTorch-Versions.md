@@ -2,7 +2,7 @@
 ### Master 
 |Version | Date | Notes| [[OpenBLAS]] |[[MKL-DNN]] | [[OneDNN]]| [[Numpy]]|
 |-|-|-|-|-|-|-|
-|Tip | 30 Aug | NA| TBC | TBC|1.5| [[Numpy]]|
+|Tip | 27 Oct | NA| TBC | TBC|1.6.3| |
 
 ### Future Releases
 |Version | Date | Notes| [[OpenBLAS]] | [[OneDNN]]| [[Numpy]]|
@@ -35,7 +35,9 @@
 |rc1     | 24 Jun 20 | 19 Mar 20|
 
 ## Versions
-* oneDNN version - https://github.com/pytorch/pytorch/blob/master/third_party/mkl-dnn.BUILD
+* oneDNN version 
+  * https://github.com/pytorch/pytorch/blob/master/third_party/mkl-dnn.BUILD
+  * https://github.com/intel/ideep/tree/pytorch_dnnl
 
 ##  See also
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]]
