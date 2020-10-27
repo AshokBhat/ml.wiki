@@ -5,20 +5,22 @@
 |Tip | 30 Aug | NA| TBC | TBC|1.5| [[Numpy]]|
 
 ### Future Releases
-|Version | Date | Notes| [[OpenBLAS]] |[[MKL-DNN]] | [[OneDNN]]| [[Numpy]]|
-|-|-|-|-|-|-|-|
-|1.8.0 | 01/21? | Notes| [[OpenBLAS]] |[[MKL-DNN]] | [[OneDNN]]| [[Numpy]]|
-|1.7.0 | 10/20? | Notes| [[OpenBLAS]] |[[MKL-DNN]] | [[OneDNN]]| [[Numpy]]|
+|Version | Date | Notes| [[OpenBLAS]] | [[OneDNN]]| [[Numpy]]|
+|-|-|-|-|-|-|
+|1.7.0 | 10/20? | [Release tracker](https://github.com/pytorch/pytorch/issues/45592)|  | TBC | |
+|1.8.0 | 01/21? | Notes|  | TBC| [[Numpy]]|
+
+* Release milestones - https://github.com/pytorch/pytorch/milestones
 
 ### Past releases
 |Version | Date | Notes| [[OpenBLAS]] |[[MKL-DNN]] | [[OneDNN]]| [[Numpy]]|
 |-|-|-|-|-|-|-|
-|1.6.0 | 07/20 |-| [[OpenBLAS]] |[[MKL-DNN]] | [[OneDNN]]| [[Numpy]]|
-|1.5.0 | 04/20 |-| [[OpenBLAS]] |[[MKL-DNN]] | [[OneDNN]]| [[Numpy]]|
-|1.4.0 | 01/20 |-| [[OpenBLAS]] |[[MKL-DNN]] | [[OneDNN]]| [[Numpy]]|
-|1.3.0 | 10/19 |-| [[OpenBLAS]] |[[MKL-DNN]] | [[OneDNN]]| [[Numpy]]|
-|1.2.0 | 08/19 |-| [[OpenBLAS]] |[[MKL-DNN]] | [[OneDNN]]| [[Numpy]]|
-|1.1.0 | 05/19 |-| [[OpenBLAS]] |[[MKL-DNN]] | [[OneDNN]]| [[Numpy]]|
+|1.6.0 | 07/20 |-|  | | | |
+|1.5.0 | 04/20 |-|  | | | |
+|1.4.0 | 01/20 |-|  | | | |
+|1.3.0 | 10/19 |-|  | | | |
+|1.2.0 | 08/19 |-|  | | | |
+|1.1.0 | 05/19 |-|  | | | |
 
 ### Release RC history
 |Version |   1.6     |   1.5    |
