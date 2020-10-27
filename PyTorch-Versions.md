@@ -7,7 +7,7 @@
 ### Future Releases
 |Version | Date | Notes| [[OpenBLAS]] | [[OneDNN]]| [[Numpy]]|
 |-|-|-|-|-|-|
-|1.7.0 | 10/20? | [Release tracker](https://github.com/pytorch/pytorch/issues/45592)|  | TBC | |
+|1.7.0 | 10/20? | [Release tracker](https://github.com/pytorch/pytorch/issues/45592) <br> AArch64 binaries [<sup>1<sup>](https://github.com/pytorch/pytorch/issues/46522#issuecomment-713773472)|  | TBC | |
 |1.8.0 | 01/21? | Notes|  | TBC| [[Numpy]]|
 
 * Release milestones - https://github.com/pytorch/pytorch/milestones
