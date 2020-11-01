@@ -1,1 +1,4 @@
-Neo-AI-DLR is a common runtime for machine learning models compiled by AWS SageMaker Neo, TVM, or TreeLite.
+## About
+* A common runtime for [[machine learning]] [[model]]s compiled by [[AWS SageMaker Neo]], [[TVM]], or TreeLite.
+## See also
+* [[TVM]]
