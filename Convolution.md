@@ -1,6 +1,7 @@
 ![](https://www.semanti.ca/blog/assets/Glossary-of-Machine-Learning-Terms/convolution.gif)
 ## Description
-* Convolution in DSP is a mathematical way of combining two signals to form a third signal
+* The term convolution refers to the mathematical combination of two functions to produce a third function. It merges two sets of information. 
+* In the case of a [[CNN]], the convolution is performed on the input data with the use of a filter/kernel to then produce a [[feature map]]
 
 ## Implementation methods
 * Direct convolution - No usage of [[GEMM]]s or [[FFT]]s
