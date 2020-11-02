@@ -10,7 +10,7 @@
 * Is Winograd faster than direct convolution?
 
 ### [[oneDNN]] and Winograd
-> Executing convolution using the Winograd algorithm often gives a significant performance boost compared with using the Direct algorithm. Details about the algorithm can be found in [Fast Algorithms for Convolutional Neural Networks by A. Lavin and S. Gray](https://arxiv.org/abs/1509.09308).
+> Executing convolution using the Winograd algorithm often **_gives a significant performance boost compared with using the Direct algorithm_**. Details about the algorithm can be found in [Fast Algorithms for Convolutional Neural Networks by A. Lavin and S. Gray](https://arxiv.org/abs/1509.09308).
 
 Source: https://oneapi-src.github.io/oneDNN/winograd_convolution.html
 
