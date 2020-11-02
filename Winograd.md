@@ -9,5 +9,14 @@
 * How does Winograd compare against conventional [[GEMM]] based implementations?
 * Is Winograd faster than direct convolution?
 
+### [[oneDNN]] and Winograd
+> Executing convolution using the Winograd algorithm often gives a significant performance boost compared with using the Direct algorithm. Details about the algorithm can be found in [Fast Algorithms for Convolutional Neural Networks by A. Lavin and S. Gray](https://arxiv.org/abs/1509.09308).
+
+Source: https://oneapi-src.github.io/oneDNN/winograd_convolution.html
+
+### [[cuDNN]] and Winograd
+* Supports `CUDNN_CONVOLUTION_FWD_ALGO_WINOGRAD_NONFUSED` in `cudnnConvolutionForward` function
+* https://docs.nvidia.com/deeplearning/cudnn/developer-guide/index.html#tensor-ops-conv-functions-supported-algos
+
 ## See also
 * [[Convolution]]
