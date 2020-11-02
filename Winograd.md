@@ -15,7 +15,7 @@
 Source: https://oneapi-src.github.io/oneDNN/winograd_convolution.html
 
 ### [[cuDNN]] and Winograd
-* Supports `CUDNN_CONVOLUTION_FWD_ALGO_WINOGRAD_NONFUSED` in `cudnnConvolutionForward` function
+* Supports `CUDNN_CONVOLUTION_FWD_ALGO_WINOGRAD_NONFUSED` algorithm in `cudnnConvolutionForward` function
 * https://docs.nvidia.com/deeplearning/cudnn/developer-guide/index.html#tensor-ops-conv-functions-supported-algos
 
 ## See also
