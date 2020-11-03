@@ -7,6 +7,10 @@
 
 ### Illustration
 ![](https://miro.medium.com/max/364/1*Fr6Umze2waDjWVHB2yzT4A.png)
+![](https://developers.google.com/machine-learning/glossary/images/AnimatedConvolution.gif)
+
+## FAQ
+* What is a convolutional filter?
 
 ## See also
 * [[Convolution]]
