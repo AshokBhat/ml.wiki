@@ -1,5 +1,9 @@
 ## About
-* US based Social Media company
-## See Also
+* American multinational social media company
+
+## Key ML software
 * [[PyTorch]]
-* [[Google]]
+
+## See also
+* [[Google]] | [[Facebook]] | [[Amazon]] | [[Microsoft]] | [[Apple]]
+* [[Intel]] | [[Arm]] | [[AMD]]

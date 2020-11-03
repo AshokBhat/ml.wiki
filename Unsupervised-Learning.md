@@ -1,4 +1,3 @@
-![Unsupervised learning](https://d2h0cx97tjks2p.cloudfront.net/blogs/wp-content/uploads/sites/2/2019/07/unsupervised-learning.png)
 ## Description
 * Learning without having [[labeled|label]] input data
 
@@ -9,6 +8,7 @@
 ## FAQ
 - **Is the input data labeled?**
   - No
+
 ### See also
 * [[Clustering]]
 * [[Supervised Learning]] | [[Unsupervised Learning]] | [[Reinforcement learning]]

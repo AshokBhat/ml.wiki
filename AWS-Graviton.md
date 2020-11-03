@@ -10,7 +10,7 @@
 
 ## See also
 * [[AWS SageMaker]] | [[AWS Lambda]]
-*  [[AWS Elastic Inference]]
+* [[AWS Elastic Inference]]
 * [[AWS Graviton]] | [[AWS Inferentia]]
 
 

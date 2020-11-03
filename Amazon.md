@@ -5,6 +5,5 @@
 * [[AWS]]
 
 ## See also
-* [[Google]] | [[Facebook]]
+* [[Google]] | [[Facebook]] | [[Amazon]] | [[Microsoft]] | [[Apple]]
 * [[Intel]] | [[Arm]] | [[AMD]]
-* [[Apple]]
