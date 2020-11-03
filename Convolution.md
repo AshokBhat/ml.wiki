@@ -13,6 +13,5 @@
 
 ## See also
 * [[Image classification]] 
-* [[CNN]] | [[Convolutional Layer]] | [[1x1 Convolution]]
-* [[Convolutional Filter]]
+* [[CNN]] | [[Convolutional Layer]] | [[1x1 Convolution]] | [[Filter]]
 * [[GEMM]] | [[Winograd]] | [[FFT]]

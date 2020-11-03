@@ -7,7 +7,6 @@
 * c6g - For compute-optimized workloads - HPC, Machine learning inference
 * r6g - For memory-optimized workloads
 
-
 ## See also
 * [[AWS SageMaker]] | [[AWS Lambda]]
 * [[AWS Elastic Inference]]
