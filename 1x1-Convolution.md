@@ -1,6 +1,6 @@
 ## About
-* [[Convolution]] filter - 1x1xdepth 
-* Usage - Change the number of channels (nC)
+* [[Convolution filter | filter]] - 1x1xdepth 
+* Usage - Change the number of [[channel]]s (nC)
 
 ### Reduction 
 * Use 1x1 [[convolutional layer]] to reduce `nC` but not `nH`, `nW`.
@@ -11,6 +11,5 @@
 ![](https://qph.fs.quoracdn.net/main-qimg-80ebcfc916a3016013b14e258c82daaa)
 
 ## See also
-* [[CNN]]
-* [[Convolution]]
+* [[CNN]] | [[Convolution]] | [[Filter]]
 * [[Data formats]]
