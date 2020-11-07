@@ -41,5 +41,5 @@ Showed that
 * How many parameters does [[AlexNet]] have?
 
 ## See also
-* [[State-of-the-art]] : [[AlexNet]]| [[VGG]] | [[ResNet]] | [[Inception]] | [[EfficientNet]]
+* [[State-of-the-art]] : [[AlexNet]] | [[VGG]] | [[ResNet]] | [[Inception]] | [[EfficientNet]]
 * Others: [[DenseNet]] | [[MobileNet]] | [[ResNext]]
