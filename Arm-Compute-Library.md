@@ -1,6 +1,7 @@
 ## Overview
 * A comprehensive collection of software functions
 * Hand optimized for Cortex-A and Mali GPU
+* Abbreviated as ACL
 
 ## Contents
 ### ML related functions 
