@@ -1,5 +1,5 @@
 ## AArch64 support in OneDNN
-* Experimental support in 1.5.x 
+* Most recent 1.7 release has support for Arm Compute Library (ACL)
 * GCC compiler with OpenMP on Linux 
 
 ### Status
