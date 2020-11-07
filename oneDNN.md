@@ -2,7 +2,7 @@
 * DNN performance primitives library, with C/C++ API
 * Optimized for [[Intel]] hardware, with runtime detection of ISA and JIT code-gen
 * Open Source GitHub project, `Apache 2.0` license. 
-* Formerly MKL-DNN and DNNL
+* Formerly [[MKL-DNN]] and [[DNNL]]
 * See [[oneDNN-AArch64]] for 64-bit Arm support
 ### Version
 * See [[oneDNN Versions]]
@@ -11,7 +11,7 @@
 * 0.21.x - Could use Intel MKL for faster GEMMs on older platforms.
 * 1.x onwards - Does not use MKL anymore - `MKLDNN_USE_MKL` is not applicable anymore.
 
-### Data type support
+### Datatype support
 |Usage mode| x86 CPU|	x86 GPU|
 |-|-|-|
 |Inference|f32, bf16, s8/u8|f32, bf16, f16, s8/u8|
