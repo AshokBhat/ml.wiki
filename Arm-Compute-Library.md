@@ -26,4 +26,4 @@
 * [[SVM]] (Support Vector Machines)
 
 ### See also
-* [[oneDNN]]
+* [[oneDNN-AArch64]]
