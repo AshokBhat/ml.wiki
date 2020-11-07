@@ -18,7 +18,7 @@ Showed that
 ![AlexNet CNN layers](http://jeremyjordan.me/content/images/2018/04/AlexNet-CNN-architecture-layers.png)
 
 ## Paper
-* [[ImageNet]] [[Classification]] with Deep Convolutional Neural Networks
+* ImageNet Classification with Deep Convolutional Neural Networks
 * https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf
 
 > We trained a large, deep [[convolutional neural network|CNN]] to classify the 1.2 million high-resolution images in the [[ImageNet]] LSVRC-2010 contest into the 1000 different classes. 
