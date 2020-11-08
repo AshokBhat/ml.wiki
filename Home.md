@@ -1,9 +1,12 @@
 ## [[Machine learning]]
 
-### Applications and networks
+### Applications
 * [[Image classification]]  
-* [[NLP]] | [[Speech recognition]] | [[Sentiment analysis]]
-* [[Semantic segmentation]] | [[Object detection]]  | [[Face detection]]
+* [[Speech recognition]] | [[Sentiment analysis]]
+* [[Object detection]]  | [[Object recognition]] | [[Semantic segmentation]] 
+* [[Face detection]] | [[Pedestrian detection]]
+
+### Networks
 * Networks: [[CNN]] | [[RNN]] | [[GAN]] | [[Deconvnet | Deconvolutional Neural Network]] | [[AutoEncoder]]
 
 ### Common terms
