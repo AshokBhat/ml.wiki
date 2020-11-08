@@ -3,6 +3,12 @@
 * Hand optimized for Cortex-A and Mali GPU
 * Abbreviated as ACL
 
+### Usage
+* [[ONNX runtime]] backend
+* [[oneDNN]] backend
+* [[ArmNN]] backend
+* [[TVM]] 
+
 ## Contents
 ### ML related functions 
 * H/S[[GEMM]] (Half and Single precision General Matrix Multiply)
