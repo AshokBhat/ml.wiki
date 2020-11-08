@@ -2,7 +2,7 @@
 
 ### Applications
 * [[Image classification]]  
-* [[Speech recognition]] | [[Sentiment analysis]]
+* [[Speech recognition]] | [[Sentiment analysis]] | [[Machine translation]]
 * [[Object detection]]  | [[Object recognition]] | [[Semantic segmentation]] 
 * [[Face detection]] | [[Pedestrian detection]]
 
