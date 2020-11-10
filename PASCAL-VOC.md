@@ -24,6 +24,3 @@
 
 ## See also
 * [[Object detection]]
-
-
-
