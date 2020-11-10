@@ -1,11 +1,10 @@
 ## About
 * Generative Pre-trained Transformer 2 (GPT-2)
-* Autoregressive language model
 * Second in a series of autocomplete tools designed by [[OpenAI]]
 
 ## Characteristics
 * ? billion [[parameter]]s
-* 
+* First announced in February 2019
 
 ## Use-cases
 * Predicting text
