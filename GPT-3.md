@@ -11,4 +11,5 @@
 * Predicting text
 
 ## See also
-* [[OpenAI]]
+* [[OpenAI]] 
+* [[GPT-2]] | [[GPT-3]]
