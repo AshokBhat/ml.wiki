@@ -8,7 +8,7 @@
 ## Features  
 * Supports many different types of [[deep learning]] architectures geared towards [[image classification]] and [[image segmentation]].
 * Supports [[CNN]], [[R-CNN]], [[LSTM]] and fully connected neural network designs.
-* Supports [[GPU]]- and CPU-based acceleration computational kernel libraries such as [[NVIDIA]] [[cuDNN]] and [[Intel]] [[MKL]]
+* Supports [[GPU]]- and CPU-based acceleration computational kernel libraries such as NVIDIA [[cuDNN]] and Intel [[MKL]]
 
 ## Caffe2  
 * In April 2017, [[Facebook]] announced [[Caffe2]], which includes new features such as [[Recurrent Neural Network]]s. 

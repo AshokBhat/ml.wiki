@@ -1,5 +1,5 @@
 ## Description
-* An arrangement of nodes that represent the operations in an ML [[model]]
+* Graph where nodes represent the operations in an [[Machine learning]] [[model]]
 ## See also
 * [[Weight]] 
 

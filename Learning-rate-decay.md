@@ -7,3 +7,5 @@
 
 ## See also
 * [[Learning rate]]
+* [[Hyperparameter]]
+* [[Epoch]]
