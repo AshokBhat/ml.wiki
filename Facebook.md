@@ -4,6 +4,11 @@
 ## Key ML software
 * [[PyTorch]]
 
+### Accelerators
+* Zion - AI model training
+* Kings Canyon - ML inference
+* Mount Shasta - Video transcoding
+
 ## See also
 * [[Google]] | [[Facebook]] | [[Amazon]] | [[Microsoft]] | [[Apple]]
 * [[Intel]] | [[Arm]] | [[AMD]]
