@@ -1,8 +1,10 @@
 ## About
 * American multinational technology company that specializes in Internet-related services and products
 
-## Key ML software
-* [[TensorFlow]] | [[MLIR]]
+## ML software
+* [[TensorFlow]] | [[XLA]]
+* [[MLIR]]
+
 ## ML hardware
 * [[TPU]]
 
