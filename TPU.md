@@ -2,13 +2,18 @@
 * Deep Learning ASIC by Google
 
 ## Products  
-||	TPUv1|	TPUv2|	TPUv3|	TPUv4|
+| |TPUv1|TPUv2|TPUv3|
 |-|-|-|-|
-|Date Introduced|	2016|	2017|	2018|
-|Data type| INT8 | INT8 and FP32|||
+|Date Introduced|2016|	2017|	2018|
+|INT8 | :+1: |:+1: |:+1:|
+|BF16 |  |:+1: |:+1:|
+|TOPS|23|45|90|
 
-## Framework support
+## PyTorch support
 * [[PyTorch]] - Starting 1.6 release, TPUs can be used via PyTorch/[[XLA]]
+
+## TensorFlow support
+![](https://cloud.google.com/tpu/docs/images/tpu--sys-arch2.png)
 
 ## See Also 
 * [[Groq]]
