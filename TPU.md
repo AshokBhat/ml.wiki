@@ -1,5 +1,7 @@
 ## About 
-* Deep Learning ASIC by Google
+* Google designed ASIC for [[Deep learning]]
+* In-order CISC instructions
+* [[BFloat16]] and [[INT8]] support
 
 ## Products  
 | |TPUv1|TPUv2|TPUv3|
