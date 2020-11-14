@@ -2,7 +2,7 @@
 * American multinational social media company
 
 ## Key ML software
-* [[PyTorch]]
+* [[PyTorch]] | [[Glow]]
 
 ### Accelerators
 * Zion - AI model training
