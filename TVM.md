@@ -9,6 +9,5 @@
 * Optimizing [[CNN]] [[Model]] [[Inference]] on CPUs
 
 ## See also
-* [[TensorFlow XLA]]
+* [[XLA]] | [[Glow]]
 * [[MLIR]]
-* [[Glow]]
