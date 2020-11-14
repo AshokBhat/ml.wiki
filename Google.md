@@ -3,6 +3,8 @@
 
 ## Key ML software
 * [[TensorFlow]] | [[MLIR]]
+## ML hardware
+* [[TPU]]
 
 ## See also
 * [[Google]] | [[Facebook]] | [[Amazon]] | [[Microsoft]] | [[Apple]]
