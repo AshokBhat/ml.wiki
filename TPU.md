@@ -2,6 +2,7 @@
 * Google designed ASIC for [[Deep learning]]
 * In-order CISC instructions
 * [[BFloat16]] and [[INT8]] support
+* Designed to perform fast, bulky matrix multiplication
 
 ## Products  
 | |TPUv1|TPUv2|TPUv3|
