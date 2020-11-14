@@ -1,5 +1,6 @@
 ## About
-* ML Compiler for hardware accelerators, primarily for internal FB use
+* ML Compiler for hardware accelerators
+* FB uses ML specific ASICs, which require a specialized compiler to translate the graph to instructions that execute on these accelerators.
 * https://github.com/pytorch/glow
 * No plans to use [[MLIR]]
 
