@@ -5,7 +5,7 @@
 * Multiple data types: [[INT8]], [[FP16]], [[BFloat16]]
 * Multiple ML frameworks: [[TensorFlow]], [[MXNet]], [[PyTorch]], [[ONNX]]
 
-### AWS Neuron SDK
+### [[AWS Neuron SDK]]
 * SDK to deploy ML inference on `Amazon EC2 Inf1` instances
 * Consists of a compiler, run-time, and profiling tools
 * Pre-installed in `AWS Deep Learning AMIs`, `AWS Deep Learning Containers` and `Amazon SageMaker`
