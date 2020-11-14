@@ -37,6 +37,7 @@ Source: https://caffe2.ai/docs/mobile-integration.html
 |Chainer|[Chainer merged with PyTorch](https://syncedreview.com/2019/12/10/japanese-unicorn-preferred-networks-migrates-its-dl-platform-to-pytorch/)
 |OpenAI| [OpenAI Standardizes on PyTorch](https://openai.com/blog/openai-pytorch/)
 |Uber| Uber's Pyro probabilistic programming language software uses PyTorch as a backend|
+|Google| Cloud TPUs support the PyTorch 1.7 release, via PyTorch/[[XLA]] integration|
 
 ## History 
 * [[Facebook]] operated both PyTorch and [[Caffe]]2, but models defined by the two frameworks were mutually incompatible. 

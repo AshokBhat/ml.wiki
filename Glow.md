@@ -14,6 +14,5 @@
 
 ## See also
 * [[PyTorch]]
-* [[TVM]]
-* [[TensorFlow-XLA]] 
+* [[TVM]] | [[XLA]] | [[GLOW]]
 * [[MLIR]]
