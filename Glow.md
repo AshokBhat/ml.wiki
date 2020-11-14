@@ -1,5 +1,5 @@
 ## About
-* ML Compiler for hardware accelerators
+* ML Compiler for hardware accelerators, primarily for internal FB use
 * https://github.com/pytorch/glow
 * No plans to use [[MLIR]]
 
@@ -7,6 +7,9 @@
 * Input - Computational graph of PyTorch and other frameworks
 * Output - Highly optimized code for machine learning accelerators. 
 * Optimizations - Domain and hardware-specific optimizations like kernel fusion
+
+## Illustration
+![](https://engineering.fb.com/wp-content/uploads/2019/03/Accelerator51.jpg?resize=800,400)
 
 ## Paper
 * Glow: Graph Lowering Compiler Techniques for Neural Networks 
