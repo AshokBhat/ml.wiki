@@ -1,9 +1,20 @@
 ## About
-* End to End [[Deep Learning]] Compiler Stack for CPUs, GPUs and specialized accelerators
+* End to End [[Deep Learning]] Compiler Stack
+* Models => Minimum deployable modules
+* Hardware - CPU, GPU, and specialized accelerators
+* Frameworks - [[Keras]], [[MXNet]], [[PyTorch]], [[Tensorflow]], [[Core ML]], DarkNet
 
-### Features
-* Models => Minimum deployable modules on diverse hardware backends.
-* Frameworks supported - [[Keras]], [[MXNet]], [[PyTorch]], [[Tensorflow]], [[Core ML]], DarkNet
+### Architecture
+![](https://raw.githubusercontent.com/tvmai/web-data/main/images/design/tvm_static_overview.svg)
+
+### Key components
+|Component|Description|
+|-|-|
+|Relay|High-level functional IR used to represent full models|
+|TOPI| Tensor operator library |
+|Runtime|Executes compiled artifacts|
+|Frontend|ingest models from different frameworks into the TVM stack|
+
 
 ### Versions
 |Releases|Date|Notes|
