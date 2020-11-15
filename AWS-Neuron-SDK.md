@@ -1,5 +1,5 @@
 ## About
-* SDK for using [[AWS Inferentia]] chips
+* SDK for using [[AWS Inferentia]] hardware
 * Models (TF, PyTorch, MXNET) => Binaries for AWS Inferentia hardware
 
 ### Developer flow
