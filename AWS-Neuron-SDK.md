@@ -1,6 +1,6 @@
 ## About
 * SDK for using [[AWS Inferentia]] chips
-* Models (TF, PyTorch, MXNET) => Binaries to run on AWS Inferentia hardware
+* Models (TF, PyTorch, MXNET) => Binaries for AWS Inferentia hardware
 
 ### Developer flow
 ![](https://raw.githubusercontent.com/aws/aws-neuron-sdk/master/misc/images/devflow.png)
