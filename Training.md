@@ -1,5 +1,5 @@
 ## Description
-* The process of determining the ideal [[parameter]]s comprising a [[model]]
+* The process of determining a model's ideal parameter
 
 ## FAQ
 - **What is training**?
