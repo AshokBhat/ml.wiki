@@ -1,5 +1,5 @@
 ## About
-* End to End [[Deep Learning]] Compiler Stack
+* End to End [[Deep Learning]] Compiler Stack, an Apache project.
 * Models => Minimum deployable modules
 * Hardware - CPU, GPU, and specialized accelerators
 * Frameworks - [[Keras]], [[MXNet]], [[PyTorch]], [[Tensorflow]], [[Core ML]], DarkNet
