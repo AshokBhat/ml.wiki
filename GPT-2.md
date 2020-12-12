@@ -1,5 +1,5 @@
 ## About
-* Generative Pre-trained Transformer 2 (GPT-2)
+* Generative [[Pre-trained]] [[Transformer]] 2 (GPT-2)
 * Second in a series of autocomplete tools designed by [[OpenAI]]
 
 ## Characteristics
