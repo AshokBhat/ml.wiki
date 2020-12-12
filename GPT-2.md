@@ -4,7 +4,7 @@
 
 ## Characteristics
 * ? billion [[parameter]]s
-* First announced in February 2019
+* Announced: Feb 2019
 
 ## Use-cases
 * Predicting text
