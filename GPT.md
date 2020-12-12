@@ -1,5 +1,5 @@
 ## About
-* Generative Pre-trained Transformer (GPT)
+* Generative Pre-trained [[Transformer]] (GPT)
 * Designed by [[OpenAI]]
 
 ## Variants
