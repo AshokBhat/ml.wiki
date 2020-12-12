@@ -9,6 +9,7 @@
 
 ## Use-cases
 * Predicting text
+* Produce human like text
 
 ## See also
 * [[OpenAI]] 
