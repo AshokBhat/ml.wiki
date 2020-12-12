@@ -1,4 +1,6 @@
 ## About
+* Generative Pre-trained Transformer (GPT)
+* Designed by [[OpenAI]]
 
 ## Variants
 * [[GPT 2]]
