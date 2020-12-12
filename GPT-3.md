@@ -1,5 +1,5 @@
 ## About
-* Generative Pre-trained Transformer 3 (GPT-3)
+* Generative [[Pre-trained]] [[Transformer]] 3 (GPT-3)
 * Autoregressive language model
 * Third in a series of autocomplete tools designed by [[OpenAI]]
 
