@@ -10,6 +10,7 @@
 
 ## A
 * [[Accuracy]]
+* [[ACL]]
 * [[Activation function]]
 * [[AI]]
 * [[AlexNet]]
@@ -28,7 +29,7 @@
 * [[AutoML]]
 * [[Autonomous driving]]
 * [[Average Pooling]]
-* [[AWS]] | [[AWS EC2]] | [[AWS Elastic Inference]] | [[AWS Graviton]] | [[AWS Inferentia]] | [[AWS IoT Greengrass]] | [[AWS Lambda]] | [[AWS SageMaker]]
+* [[AWS]] | [[AWS EC2]] | [[AWS Elastic Inference]] | [[AWS Graviton]] | [[AWS Inferentia]] | [[AWS IoT Greengrass]] | [[AWS Lambda]] | [[AWS Neuron SDK]] | [[AWS SageMaker]] | [[AWS SageMaker Neo]]
 
 
 ## B
@@ -49,6 +50,7 @@
 
 ## C
 * [[Caffe]]
+* [[Caffe2]]
 * [[Cascade R CNN]]
 * [[Chain rule]]
 * [[CIFAR]]
@@ -61,7 +63,7 @@
 * [[Conda]]
 * [[ConvNet]]
 * [[Convolution]]
-* [[Convolutional Filter]] | [[Convolutional Layer]] | [[Convolutional Neural Network]]
+* [[Convolutional Layer]] | [[Convolutional Neural Network]]
 * [[Core ML]]
 * [[Cost function]]
 * [[cuBLAS]]
@@ -105,6 +107,7 @@
 * [[Federated learning]]
 * [[Feedforward neural network]]
 * [[FFT]]
+* [[Filter]]
 * [[Flask]]
 * [[FLOPS]]
 * [[Forward pass]]
@@ -117,11 +120,12 @@
 * [[GAN]]
 * [[GEMM]]
 * [[Generative Adversarial Network]]
+* [[Glow]]
 * [[GLUE]]
 * [[GNMT]]
 * [[Google]] | [[Google Cloud]] | [[Google Colab]]
 * [[GPGPU]]
-* [[GPT 3]]
+* [[GPT]] | [[GPT 2]] | [[GPT 3]]
 * [[GPU]]
 * [[Gradient]] | [[Gradient Descent]] | [[Gradient step]]
 * [[Graph]]
@@ -134,11 +138,13 @@
 * [[Habana Labs]]
 * [[Handwriting recognition]]
 * [[Home]]
+* [[Hugging Face]]
 * [[Hyperparameter]]
 
 
 ## I
 * [[Ian Goodfellow]]
+* [[iDeep]]
 * [[ILSVRC]]
 * [[im2col]]
 * [[Image classification]]
@@ -167,6 +173,7 @@
 * [[Layer]]
 * [[Learning rate]] | [[Learning rate decay]]
 * [[Linear Algebra]] | [[Linear regression]]
+* [[LLVM]]
 * [[Logistic regression]]
 * [[Logit]]
 * [[Loss]] | [[Loss curve]] | [[Loss function]]
@@ -185,7 +192,7 @@
 * [[MKL]] | [[MKL DNN]]
 * [[MLCommons]]
 * [[MLIR]]
-* [[MLPerf]] | [[MLPerf Inference]] | [[MLPerf Inference Paper]] | [[MLPerf Training]]
+* [[MLPerf]] | [[MLPerf Inference]] | [[MLPerf Inference Paper]] | [[MLPerf Inference v0.5]] | [[MLPerf Inference v0.7]] | [[MLPerf Training]]
 * [[MNIST]]
 * [[MobileNet]] | [[MobileNet v1]] | [[MobileNet v2]]
 * [[Model]] | [[Model Zoo]]
@@ -197,6 +204,7 @@
 ## N
 * [[Named Entity Recognition]]
 * [[Natural Language Processing]]
+* [[Neo AI DLR]]
 * [[Neural network]]
 * [[NeurIPS]]
 * [[Neuron]]
@@ -213,8 +221,8 @@
 ## O
 * [[Object Detection]] | [[Object recognition]]
 * [[One Hot Encoding]]
-* [[oneDNN]] | [[oneDNN AArch64]] | [[oneDNN GEMM]] | [[oneDNN performance]]
-* [[ONNX]]
+* [[oneDNN]] | [[oneDNN AArch64]] | [[oneDNN GEMM]] | [[oneDNN knobs]] | [[oneDNN performance]] | [[oneDNN versions]]
+* [[ONNX]] | [[ONNX runtime]]
 * [[OPEN AI LAB]]
 * [[OpenAI]]
 * [[OpenBLAS]]
@@ -232,10 +240,12 @@
 * [[Parameter]]
 * [[Partial derivative]]
 * [[PASCAL VOC]]
+* [[Pedestrian detection]]
 * [[Perceptron]]
 * [[Pointwise Convolution]]
 * [[Poisson Distribution]]
 * [[Pooling]] | [[Pooling Layer]]
+* [[Pre trained]]
 * [[Prediction]]
 * [[Probability distribution]]
 * [[Pruning]]
@@ -251,6 +261,7 @@
 ## R
 * [[R CNN]]
 * [[Receptive field]]
+* [[Recurrent Neural Network]]
 * [[Region of Interest]]
 * [[Regression]]
 * [[Regularization]]
@@ -284,7 +295,7 @@
 * [[Tengine]]
 * [[Tensor]]
 * [[TensorBoard]]
-* [[TensorFlow]] | [[TensorFlow Benchmarking]] | [[TensorFlow Eager]] | [[TensorFlow Eigen]] | [[TensorFlow examples]] | [[TensorFlow Hub]] | [[TensorFlow Lite]] | [[TensorFlow Serving]] | [[TensorFlow Versions]] | [[TensorFlow XLA]] | [[TensorFlow.js]]
+* [[TensorFlow]] | [[TensorFlow Benchmarking]] | [[TensorFlow Eager]] | [[TensorFlow Eigen]] | [[TensorFlow examples]] | [[TensorFlow Hub]] | [[TensorFlow Lite]] | [[TensorFlow Serving]] | [[TensorFlow Versions]] | [[TensorFlow.js]]
 * [[TensorRT]]
 * [[Test set]]
 * [[TF from source]]
@@ -320,6 +331,7 @@
 
 ## X
 * [[Xbyak]]
+* [[XLA]]
 * [[XNNPACK]]
 
 
