@@ -45,6 +45,7 @@
 * Packages - https://github.com/tensorflow/tensorflow/blob/master/tensorflow/tools/pip_package/setup.py
 * Bazel version - https://github.com/tensorflow/tensorflow/blob/master/.bazelversion
 * Other sources - https://github.com/tensorflow/tensorflow/blob/master/tensorflow/workspace2.bzl
+* Eigen - https://github.com/tensorflow/tensorflow/blob/master/third_party/eigen3/workspace.bzl
 * oneDNN - https://github.com/tensorflow/tensorflow/blob/master/third_party/mkl_dnn/mkldnn_v1.BUILD
 
 ##  See also
