@@ -7,13 +7,14 @@
 ### Future Releases
 |Version | Date | Notes| [[OpenBLAS]] | [[OneDNN]]| [[Numpy]]|
 |-|-|-|-|-|-|
-|1.8.0 | 01/21? | Notes|  | TBC| |
+|1.9.0 | 05/21? | Notes|  | TBC| |
 
 * Release milestones - https://github.com/pytorch/pytorch/milestones
 
 ### Past releases
 |Version | Date | Notes| [[OpenBLAS]] | [[OneDNN]]| [[Numpy]]|
 |-|-|-|-|-|-|
+|1.8.0 | 03/21 |-|  |1.6.3| | |
 |1.7.0 | 10/20 |-|  |1.6.3| | |
 |1.6.0 | 07/20 |-|  | | | |
 |1.5.0 | 04/20 |-|  | | | |
