@@ -1,18 +1,18 @@
 ## Versions
 ### Master 
-|Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
+|Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[oneDNN]]| [[Numpy]]|
 |-|-|-|-|-|-|-|-|
 |Tip     | 05/Mar/21|-||3.7.2|0.21.3|1.6.4|1.19.2|
 |Tip     | 26/Jan/21|-|Jan 12, 21|3.7.2|0.21.3|1.6.4|1.19.2|
 |Tip     | 16/Dec/20|-|Dec 12, 20|3.1.0|0.21.3|1.6.4|>= 1.16.0, < 1.19.0|
 
 ### Future Releases
-|Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
+|Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[oneDNN]]| [[Numpy]]|
 |-|-|-|-|-|-|-|-|
 |v2.5.0? | 04/21? |Cutoff Mar 25| |||2.1? |-|
 
 ### Past releases
-|Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[OneDNN]]| [[Numpy]]|
+|Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[oneDNN]]| [[Numpy]]|
 |-|-|-|-|-|-|-|-|
 |v2.4.0  | 12/20 || Oct 14, 20|3.1.0|0.21.3|1.6.4|>= 1.16.0, < 1.19.0|
 |v2.3.0  | 07/20 || June 20|3.1.0|0.21.3|1.4.0|>= 1.16.0, < 1.19.0|
