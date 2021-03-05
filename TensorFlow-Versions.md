@@ -12,7 +12,7 @@
 |v2.5.0? | 04/21? |Cutoff Mar 25| |||2.1? |-|
 
 ### Past releases
-|Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[oneDNN]]| [[Numpy]]|
+|Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|-|-|-|
 |v2.4.0  | 12/20 || Oct 14, 20|3.1.0|0.21.3|1.6.4|>= 1.16.0, < 1.19.0|
 |v2.3.0  | 07/20 || June 20|3.1.0|0.21.3|1.4.0|>= 1.16.0, < 1.19.0|
