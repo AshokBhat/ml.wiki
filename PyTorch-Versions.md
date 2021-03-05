@@ -1,18 +1,18 @@
 ## Versions
 ### Master 
-|Version | Date | [[OpenBLAS]]  | [[OneDNN]]| [[Numpy]]|
+|Version | Date | [[OpenBLAS]]  | [[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|
 |Tip | 27 Oct | TBC | 1.6.3| |
 
 ### Future Releases
-|Version | Date | Notes| [[OpenBLAS]] | [[OneDNN]]| [[Numpy]]|
+|Version | Date | Notes| [[OpenBLAS]] | [[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|-|
 |1.9.0 | 05/21? | Notes|  | TBC| |
 
 * Release milestones - https://github.com/pytorch/pytorch/milestones
 
 ### Past releases
-|Version | Date | Notes| [[OpenBLAS]] | [[OneDNN]]| [[Numpy]]|
+|Version | Date | Notes| [[OpenBLAS]] | [[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|-|
 |1.8.0 | 03/21 |-|  |1.8.1| | |
 |1.7.0 | 10/20 |-|  |1.6.3| | |
