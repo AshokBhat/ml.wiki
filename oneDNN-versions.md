@@ -9,7 +9,7 @@
 #### 2.x
 |Version| Release date|Notes|
 |-|-|-|
-|2.1 | 02/21 | GPU support| 
+|2.1 | 02/21 | Performance optimizations| 
 |2.0 | 12/20 | GPU support| 
 #### 1.x
 |Version| Release date|Notes|
