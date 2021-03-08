@@ -9,7 +9,7 @@
 ### Future Releases
 |Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|-|-|-|
-|v2.5.0? | 04/21? |Cutoff Mar 25| |||2.2? |-|
+|v2.5.0? | 04/21? |Cutoff Mar 25| |||2.x? |-|
 
 ### Past releases
 |Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[oneDNN]]| [[NumPy]]|
