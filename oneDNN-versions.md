@@ -3,6 +3,7 @@
 ### Upcoming releases
 |Version | Release month | Target release date| Branch cutoff|
 |-|-|-|-|
+|v2.3 | 06/21 | 30 Jun 21| 20 May 21|
 |v2.2 | 03/21 | 30 Mar 21| 18 Feb 21|
 
 ### Versions
@@ -21,7 +22,7 @@
 |1.4.x | 04/20||
 |1.3.x | 04/20||
 |1.2.x | 01/20||
-|1.1.x | 10/19 | Renamed to DNNL|
+|1.1.x | 10/19| Renamed to DNNL|
 |1.0.x | 07/19| Removed dependency to MKL|
 #### 0.21x
 |Version| Release date|Notes|
