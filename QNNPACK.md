@@ -2,11 +2,10 @@
 * Mobile-optimized library for low-precision high-performance neural network [[inference]].
 * Quantized Neural Network PACKage by [[Facebook]]
 
-
 |Area | Details|
 |-|-|
 |Perf| 2x better, see [Performance](#performance) section for details|
-|Deployment| By FB on billions on phones|
+|Deployment| By FB on billions of phones|
 |Arch support| Optimized on ARM, slow fallback on x86|
 |Integration| Part of PyTorch for mobile|
 
