@@ -7,7 +7,7 @@
 |Perf| 2x better, see [Performance](#performance) section for details|
 |Deployment| By FB on billions of phones|
 |Arch support| Optimized on ARM, slow fallback on x86|
-|Integration| Part of PyTorch for mobile|
+|Integration| Part of PyTorch|
 
 ## Performance
 * 2x better than [[state-of-the-art]] on phones for benchmarks such as quantized [[MobileNetV2|MobileNet]]
