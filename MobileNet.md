@@ -1,6 +1,7 @@
 ## About
-* A family of [[model]]s that offer varying compute and [[accuracy]] options
-* Reduced complexity and [[parameter]]s as compared to other [[model]]s
+* A family of mobile-first computer vision models
+* Small, low-latency, low-power models 
+* Target applications - classification, detection, embeddings and segmentation
 ### Types
 * [[MobileNet-v1]] | [[MobileNet-v2]]
 ## Performance
