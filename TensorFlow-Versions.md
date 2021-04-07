@@ -29,8 +29,8 @@
 |rc3     |           | 24 Nov 20 | NA       | 10 Apr 20|
 |rc2     |           | 17 Nov 20 | NA       | 26 Mar 20|
 |rc1     |           | 07 Nov 20 | 08 Jul 20| 18 Mar 20|
-|rc0     |           | 02 Nov 20 | 27 Jun 20| 10 Mar 20|
-|Branch  |           | 21 Oct 20 | 27 Jun 20| 10 Mar 20|
+|rc0     | 02 Apr 21 | 02 Nov 20 | 27 Jun 20| 10 Mar 20|
+|Branch  | 26 Mar 21 | 21 Oct 20 | 27 Jun 20| 10 Mar 20|
 
 ### TensorFlow 2.x version
 * Cleaned up interface, based on [[Keras]] API
