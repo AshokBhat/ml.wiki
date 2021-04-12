@@ -4,7 +4,6 @@
 * Provides low-level performance primitives to accelerate high-level [[machine learning]] frameworks
    * such as [[TensorFlow Lite]], [[TensorFlow.js]], [[PyTorch]], and MediaPipe.
 * Based on [[QNNPACK]]
-* Unlike [[QNNPACK]], XNNPACK focuses entirely on floating-point operators.
 
 ### Primary developers
 * [Marat Dukhan](https://github.com/Maratyszcza), [[Google]]
