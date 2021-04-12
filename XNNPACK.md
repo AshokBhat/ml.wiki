@@ -13,5 +13,11 @@
 ### Repo
 * https://github.com/google/XNNPACK
 
+### Usage
+#### TF 2.3 
+* Add a runtime Android flag for enabling XNNPACK for optimized CPU performance.
+* Add a runtime iOS flag for enabling XNNPACK for optimized CPU performance.
+* Add a compiler flag to enable building a TFLite library that applies XNNPACK delegate automatically when the model has an fp32 operation.
+
 ## See also
 * [[QNNPACK]] 
