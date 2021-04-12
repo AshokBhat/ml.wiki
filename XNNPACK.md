@@ -14,10 +14,17 @@
 * https://github.com/google/XNNPACK
 
 ### Usage
-#### TF 2.3 
-* Add a runtime Android flag for enabling XNNPACK for optimized CPU performance.
-* Add a runtime iOS flag for enabling XNNPACK for optimized CPU performance.
-* Add a compiler flag to enable building a TFLite library that applies XNNPACK delegate automatically when the model has an fp32 operation.
+#### TensorFlow Lite Integration
+* All operators were optimized for ARM NEON. 
+* Critical operators (convolution, depthwise convolution, transposed convolution, fully-connected) handcoded
+  * For commonly-used ARM cores in mobile phones
+  * Cortex-A53/A73 in Pixel 2 
+  * Cortex-A55/A75 in Pixel 3
+* Operator fusion -Looks at the whole computational graph and optimizes it through operator fusion
+
+##### TFLite 2.3 
+* Runtime opt-in in Android and iOS
+* Build-time opt-in on Windows, Linux, and Mac
 
 ## See also
 * [[QNNPACK]] 
