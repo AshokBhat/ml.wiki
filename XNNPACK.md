@@ -9,6 +9,10 @@
 ### Primary developers
 * [Marat Dukhan](https://github.com/Maratyszcza), [[Google]]
 * [F Barchard](https://github.com/fbarchard), [[Google]]
+### Data type support
+* FP32
+* FP16 - Work-in-progress
+* Quantized operators - QS8/QU8 - Work-in-progress
 
 ### Repo
 * https://github.com/google/XNNPACK
