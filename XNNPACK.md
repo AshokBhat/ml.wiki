@@ -9,9 +9,10 @@
 * [Marat Dukhan](https://github.com/Maratyszcza), [[Google]]
 * [F Barchard](https://github.com/fbarchard), [[Google]]
 ### Data type support
-* FP32
+* FP32 - Yes
 * FP16 - Work-in-progress
-* Quantized operators - QS8/QU8 - Work-in-progress
+* Quantized operators - QS8 - Work-in-progress - Focus area
+* Quantized operators - QU8 - Work-in-progress - Not as efficient as [[QNNPACK]] 
 
 ### Repo
 * https://github.com/google/XNNPACK
@@ -28,6 +29,12 @@
 ##### TFLite 2.3 
 * Runtime opt-in in Android and iOS
 * Build-time opt-in on Windows, Linux, and Mac
+
+##### TFLite 2.4
+* ?
+
+##### TFLite 2.5
+* ?
 
 ## See also
 * [[QNNPACK]] 
