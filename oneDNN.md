@@ -18,7 +18,7 @@
 |Training|f32, bf16|f32, bf16|
 
 ### Prebuilt containers with frameworks and DNNL
-* [AWS DL AMI images](https://github.com/aws/deep-learning-containers/blob/master/available_images.md) - TF 1.15.x and 2.3
+* [AWS DL AMI images](https://github.com/aws/deep-learning-containers/blob/master/available_images.md) - TF 1.15.x and 2.4.1
 * [Intel Docker Hub images](https://hub.docker.com/r/intel/intel-optimized-tensorflow) - TF 2.3.0 (with and without oneDNN)
 * [Google DL containers](https://cloud.google.com/ai-platform/deep-learning-containers/docs/choosing-container) - TF 1.13 onwards
 
