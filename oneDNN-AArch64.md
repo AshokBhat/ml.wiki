@@ -1,5 +1,5 @@
 ## AArch64 support in [[OneDNN]]
-* Most recent 1.7 release has support for [[Arm Compute Library]] (ACL)
+* Integrated with [[Arm Compute Library]] (ACL)
 * GCC compiler with OpenMP on Linux 
 
 ### Status
@@ -12,8 +12,7 @@
 |1.6.x  | Jul 20| CBLAS support
 |1.7.x  | Oct 20| ACL support
 |-|-|-|
-|2.0?   | Dec 2020 | ?| 
-|2.1?   | Jan 2021 | ?| 
+|2.2   | Apr 21 | Further integration with ACL|
 
 ### Build steps
 * Prepare build space
