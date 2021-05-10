@@ -25,16 +25,16 @@
 |1.1.0 | 05/19 |-|  | | | |
 
 ### Release RC history
-|Version |   1.7     |   1.6     |   1.5    |
-|--------|-----------|-----------|----------|
-|Release | 23 Oct 20 | 24 Jul 20 | 21 Apr 20|
-|rc7     | NA        | 24 Jul 20 | NA       |
-|rc6     | NA        | 24 Jul 20 | NA       |
-|rc5     | NA        | 24 Jul 20 | 21 Apr 20|
-|rc4     | 23 Oct 20 | 23 Jul 20 | 18 Apr 20|
-|rc3     | 21 Oct 20 | 10 Jul 20 | 09 Apr 20|
-|rc2     | 16 Oct 20 | 01 Jul 20 | 28 Mar 20|
-|rc1     | 30 Sep 20 | 24 Jun 20 | 19 Mar 20|
+|Version |   1.9     |   1.8     |   1.7     |   1.6     |   1.5    |
+|--------|-----------|-----------|-----------|-----------|----------|
+|Release | ? | 26 Feb 21 | 23 Oct 20 | 24 Jul 20 | 21 Apr 20|
+|rc7     | ? | NA        | NA        | 24 Jul 20 | NA       |
+|rc6     | ? | NA        | NA        | 24 Jul 20 | NA       |
+|rc5     | ? | 26 Feb 21 | NA        | 24 Jul 20 | 21 Apr 20|
+|rc4     | ? | 23 Feb 21 | 23 Oct 20 | 23 Jul 20 | 18 Apr 20|
+|rc3     | ? | 19 Feb 21 | 21 Oct 20 | 10 Jul 20 | 09 Apr 20|
+|rc2     | ? | 13 Feb 21 | 16 Oct 20 | 01 Jul 20 | 28 Mar 20|
+|rc1     | ? | 06 Feb 21 | 30 Sep 20 | 24 Jun 20 | 19 Mar 20|    
 
 ## Versions
 * oneDNN version 
