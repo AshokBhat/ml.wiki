@@ -11,11 +11,11 @@
 |Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|-|-|-|
 |v2.6.0?| 07/21? |||||||
-|v2.5.0 | 05/21? |Cutoff Mar 25|Mar 15, 21 |3.7.2|0.21.3|2.2.0|1.19.2|
 
 ### Past releases
 |Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|-|-|-|
+|v2.5.0  | 05/21 ||Mar 15, 21 |3.7.2|0.21.3|2.2.0|1.19.2|
 |v2.4.0  | 12/20 || Oct 14, 20|3.1.0|0.21.3|1.6.4|>= 1.16.0, < 1.19.0|
 |v2.3.0  | 07/20 || June 20|3.1.0|0.21.3|1.4.0|>= 1.16.0, < 1.19.0|
 |v2.2.0  | 05/20 |New Profiler & ...| Feb 20|2.0.0|0.21.2|1.2.0|>= 1.16.0 |
@@ -26,11 +26,11 @@
 ### TF releases history
 |Version |   2.5     |   2.4     |   2.3    |   2.2    |
 |--------|-----------|-----------|----------|----------|
-|Release |           | 12 Dec 20 | 27 Jul 20| 05 May 20|
+|Release | 12 May 21 | 12 Dec 20 | 27 Jul 20| 05 May 20|
 |rc4     |           | 02 Dec 20 | NA       | 29 Apr 20|
-|rc3     |           | 24 Nov 20 | NA       | 10 Apr 20|
-|rc2     |           | 17 Nov 20 | NA       | 26 Mar 20|
-|rc1     |           | 07 Nov 20 | 08 Jul 20| 18 Mar 20|
+|rc3     | 05 May 21 | 24 Nov 20 | NA       | 10 Apr 20|
+|rc2     | 24 Apr 21 | 17 Nov 20 | NA       | 26 Mar 20|
+|rc1     | 12 Apr 21 | 07 Nov 20 | 08 Jul 20| 18 Mar 20|
 |rc0     | 02 Apr 21 | 02 Nov 20 | 27 Jun 20| 10 Mar 20|
 |Branch  | 26 Mar 21 | 21 Oct 20 | 27 Jun 20| 10 Mar 20|
 
