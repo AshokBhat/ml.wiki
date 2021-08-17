@@ -3,13 +3,13 @@
 ### Upcoming releases
 |Version | Release month | Target release date| Branch cutoff|
 |-|-|-|-|
-|v2.3 | 06/21 | 30 Jun 21| 20 May 21|
 |v2.4 | 10/21 | 22 Oct 21| 29 Sep 21|
 
 ### Versions
 #### 2.x
 |Version| Release date|Notes|
 |-|-|-|
+|2.3 | 06/21 | | 
 |2.2 | 04/21 | ACL integration | 
 |2.1 | 02/21 | Performance optimizations| 
 |2.0 | 12/20 | GPU support| 
