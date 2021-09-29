@@ -8,8 +8,8 @@
 |Skylake-SP | 14nm+|2017 | 4-28|  Xeon Bronze, Xeon Silver <br> Xeon Gold, and Xeon Platinum|
 |Cascade Lake-SP | 14nm+  |  2019| 4-56| Xeon series <br> + VNNI|
 |Cooper Lake SP| 14nm++ | H1, 2020 | 18-28|Xeon series <br> 4-8 sockets <br> + VNNI, + [[bfloat16]] |
-|Ice Lake SP | 10nm+| 2020/21? | |Xeon series <br> 1-2 sockets|
-|Sapphire Rapids |10nm++ | 2021/22? ||Xeon series,  + VNNI, + [[bfloat16]] + AMX|
+|Ice Lake SP | 10nm+| 2021 | |Xeon series <br> 1-2 sockets|
+|Sapphire Rapids |10nm++ | 2022? ||Xeon series,  + VNNI, + [[bfloat16]] + [[AMX]], FP16|
 |Granite Rapids? |7nm | 2023+? ||Xeon series |
 
 ### Features
@@ -20,7 +20,7 @@
 ### Deep learning features
 * AVX512_VNNI
 * AVX512_BF16
-* AMX
+* [[AMX]]
 
 ## Other hardware companies
 * [[AMD]] | [[Arm]]
