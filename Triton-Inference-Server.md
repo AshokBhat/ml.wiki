@@ -1,7 +1,7 @@
 ## About
 * Open-source inference serving software
 * To deploy AI models 
-  * from TensorFlow, NVIDIA TensorRT, PyTorch, ONNX Runtime
+  * from [[TensorFlow]], NVIDIA [[TensorRT]], [[PyTorch]], [[ONNX Runtime]]
   * from local storage or cloud platform
   * on CPU and CPU+GPU based
   * on server or edge
@@ -12,7 +12,7 @@
 ## Backends
 #### TensorRT
 #### PyTorch
-#### ONNX
+#### [[ONNX Runtime]]
 * Supports [[OpenVINO]] and [[TensorRT]] execution providers.
 #### TensorFlow
 
