@@ -7,6 +7,10 @@
 * [[Microsoft]] is primary developer
 * NXP has contributed [[ACL]] backend
 
+### Usage
+* Used in Office 365, Visual Studio, and Bing
+* Delivering half trillion inferences every day
+
 ## Sources
 * https://cloudblogs.microsoft.com/opensource/tag/onnx/
 
