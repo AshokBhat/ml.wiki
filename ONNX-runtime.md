@@ -12,4 +12,4 @@
 
 ## See also
 * [[Inference engine]]
-* [[Triton Inferencing Server]]
+* [[Triton Inference Server]]
