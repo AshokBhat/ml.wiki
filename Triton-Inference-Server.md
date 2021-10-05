@@ -15,6 +15,9 @@
 #### [[ONNX Runtime]]
 * Supports [[OpenVINO]] and [[TensorRT]] execution providers.
 #### TensorFlow
+#### TFLite backend (armnn_tflite)
+* To run [[TFLite]] models on Linux AArch64 machines.
+* Using [[ArmNN]] and [[XNNPACK]] TFLite delegates
 
 #### OpenVINO 
 * As per https://github.com/triton-inference-server/openvino_backend, it is of BETA quality.
