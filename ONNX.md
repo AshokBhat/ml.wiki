@@ -9,7 +9,7 @@
 
 ## Governance
 * Graduate level project in Linux Foundation
-* Steering committee : [[Microsoft]], [[Facebook]], [[Amazon]], [[NVIDIA] and [[Intel]]
+* Steering committee : [[Microsoft]], [[Facebook]], [[Amazon]], [[NVIDIA]] and [[Intel]]
 
 ## ONNX runtime
 * Inference engine for models in the ONNX format
