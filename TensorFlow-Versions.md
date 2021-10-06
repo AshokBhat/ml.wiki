@@ -11,6 +11,7 @@
 ### Future Releases
 |Version | Date | Notes| [[Eigen]] | [[Bazel]] | [[MKL-DNN]]|[[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|-|-|-|
+|v2.8.0?| 01/22? |||||||
 |v2.7.0?| 10/21? |||||||
 
 ### Past releases
