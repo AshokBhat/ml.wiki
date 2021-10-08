@@ -4,12 +4,12 @@
 |Version | Release month | Target release date| Branch cutoff|
 |-|-|-|-|
 |v2.5 | 12/21 | 10 Dec 21 | 29 Oct 21|
-|v2.4 | 10/21 | 29 Sep 21 | 29 Aug 21|
 
 ### Versions
 #### 2.x
 |Version| Release date|Notes|
 |-|-|-|
+|2.4 | 10/21 | Matmul, Eltwise and Inner product call to ACL| 
 |2.3 | 06/21 | | 
 |2.2 | 04/21 | ACL integration | 
 |2.1 | 02/21 | Performance optimizations| 
