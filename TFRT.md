@@ -24,10 +24,10 @@
 ## FAQ
 * What is [[TFRT]]?
 * When is TFRT going to be the default runtime?
-* What are the main problems being solved by TFRT?
+* What main problems does TFRT solve?
 * What are the main use-cases for TFRT?
 * What does TFRT rely on for CPU kernels?
-* How are TFRT and MLIR related?
+* How are TFRT and [[MLIR]] related?
 * How are TFRT and [[TensorRT]] related? 
 * How are TFRT and [[OneDNN]] related?
 * How are TFRT and [[TensorFlow Lite]] related?
