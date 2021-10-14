@@ -1,10 +1,10 @@
 ## Overview
-* A comprehensive collection of software functions
+* A comprehensive collection of ML related software functions
 * Hand optimized for Cortex-A and Mali GPU
 * Abbreviated as ACL
 
 ### Usage
-* [[ONNX runtime]] backend
+* [[ONNX Runtime]] backend (aka Execution Provider)
 * [[oneDNN]] backend
 * [[ArmNN]] backend
 * [[TVM]] 
@@ -21,15 +21,6 @@
 * [[Normalization]]
 * [[Pooling]]
 * [[Softmax]]
-
-### Generic functions
-* Basic arithmetic, mathematical, and binary operator functions
-* Color manipulation (conversion, channel extraction, and more)
-* [[Convolution]] filters (Sobel, Gaussian, and more)
-* Canny Edge, Harris corners, optical flow, and more
-* Pyramids (such as Laplacians)
-* HOG (Histogram of Oriented Gradients)
-* [[SVM]] (Support Vector Machines)
 
 ### See also
 * [[oneDNN-AArch64]]
