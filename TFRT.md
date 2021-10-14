@@ -1,6 +1,8 @@
 ## Description
-* New runtime that will replace the existing TensorFlow runtime. 
+* New runtime aimed to replace the existing TensorFlow runtime. 
 * Responsible for efficient execution of kernels – low-level device-specific primitives – on targeted hardware. 
+* An early-stage project and is not yet ready for general use.
+
 #### TFRT’s role in graph and eager execution within the TensorFlow training stack
 ![](https://1.bp.blogspot.com/-0m9v6oLvo70/XqhqxI8rAfI/AAAAAAAADDE/tvUuamxh7L4A2DTaG4LD99Eka3tEQBzxACLcBGAsYHQ/s1600/tfrtroleingraph.png)
 
@@ -25,10 +27,10 @@
 * What are the main problems being solved by TFRT?
 * What are the main use-cases for TFRT?
 * What does TFRT rely on for CPU kernels?
-* What is the relation of TFRT and MLIR?
-* What is the relation between TFRT and [[TensorRT]]? 
-* What is the relation between TFRT and [[OneDNN]]?
-* What is the relation between TFRT and [[TensorFlow Lite]]?
+* How are TFRT and MLIR related?
+* How are TFRT and [[TensorRT]] related? 
+* How are TFRT and [[OneDNN]] related?
+* How are TFRT and [[TensorFlow Lite]] related?
 
 ## See also
 * [[TensorFlow]] 
