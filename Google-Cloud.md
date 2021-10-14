@@ -2,7 +2,7 @@
 * [[Google]] Cloud
 * Cloud service provider
 
-## AI Products
+## AI and machine learning solutions
 * https://cloud.google.com/products/ai
 
 ## Financials
