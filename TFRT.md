@@ -10,7 +10,7 @@
 * Efficient use of multithreaded host CPUs
 * Supports fully asynchronous programming models
 * Low-level efficiency
-* Help Hardware makers integrate edge and datacenter devices into TensorFlow in a modular way.
+* Help hardware makers integrate edge and datacenter devices into TensorFlow in a modular way.
 
 ### TFTR and MLIR
 * TFRT utilizes [[MLIR]]’s compiler infrastructure to generate an optimized, target-specific representation of your computational graph that the runtime executes.
