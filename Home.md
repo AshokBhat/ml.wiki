@@ -41,12 +41,12 @@
 * [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]
 * Libraries: [[cuDNN]] | [[MKL-DNN]] | [[Arm Compute Library]] | [[XNNPACK]] | [[QNNPACK]]
 * [[BLAS]] libraries: [[Eigen]] | [[OpenBLAS]] | [[MKL]] | [[BLIS]] | [[cuBLAS]]
-* Compiler tech: [[MLIR]] | [[TensorFlow XLA]] | [[TVM]]
+* Compiler tech: [[MLIR]] | [[TensorFlow XLA | XLA]] | [[TVM]]
 
 ### TensorFlow related
 * [[TensorFlow]] | [[TensorFlow.js]] | [[TensorFlow Lite]] | [[TensorFlow Serving]]
 * [[TensorFlow Versions]]
-* [[TFRT]] | [[MLIR]]  | [[TensorFlow XLA]]
+* [[TFRT]] | [[MLIR]]  | [[TensorFlow XLA| XLA]]
 * [[TensorBoard]] | [[TensorFlow Hub]]
 * [[Eigen]] | [[MKL-DNN]]
 
