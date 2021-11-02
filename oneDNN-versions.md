@@ -3,6 +3,8 @@
 ### Upcoming releases
 |Version | Release month | Target release date| Branch cutoff|
 |-|-|-|-|
+|v2.7 | 06/22 | 24 June 22 | 20 May 22|
+|v2.6 | 03/22 | 25 Mar 22 | 25 Mar 22|
 |v2.5 | 12/21 | 10 Dec 21 | 29 Oct 21|
 
 ### Versions
