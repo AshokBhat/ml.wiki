@@ -2,7 +2,8 @@
 * Build system used by [[TensorFlow]]
 
 ### Bazelisk
-* Bazelisk is a launcher for Bazel which automatically downloads and installs an appropriate version of Bazel. 
+* Launcher for Bazel
+* Automatically downloads and installs an appropriate version
 
 ### Versions
 * Bazel 4.0 - First LTS release
