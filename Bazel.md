@@ -6,12 +6,12 @@
 
 ### Versions
 * Bazel 4.0 - First LTS release
-* Baze 5.0 - Preview available in Jun 2021
+* Bazel 5.0 - Preview available in Jun 2021
 
 ### Arm support 
 |Feature|x86_64|Arm|
 |-|-|-|
-|Bazelisk | ✔️ | ✔️ |
+|Bazelisk | ✅ | ✅ |
 |Release binary | bazel-\<version\>-linux-x86_64|bazel-\<version\>-linux-arm64|
 |Installer | installer-linux-x86_64.sh| ❌ |
 |Ubuntu package in Google repo|bazel-\<version\>-amd64.deb| ❌ |
