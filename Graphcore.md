@@ -14,6 +14,12 @@ GC2
 * Mixed-precision floating-point processor
 * Available in 2018
 
+## Availablity
+* As part of Cirrascale Cloud Services
+
+## Adoption
+* Korea Telecom (KT)
+
 ## See Also 
 * [[Groq]] | [[Graphcore]] | [[SambaNova]] | [[Cerebras]] | [[Habana labs]]
 * [[NVIDIA]] | [[AMD]]
