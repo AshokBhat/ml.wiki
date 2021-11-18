@@ -4,7 +4,7 @@
 
 ## Funding 
 * Founded in 2016, by Simon Knowles and Nigel Toon.
-* Total Funding: $450 million
+* Total Funding: $682 million
 * Key investors: Microsoft, BMW, Samsung, Sequoia Capital
 
 ## Products 
