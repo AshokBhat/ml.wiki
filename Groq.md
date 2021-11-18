@@ -9,8 +9,11 @@
 ## Tensor Streaming Processor (TSP) Architecture
 ![](https://www.linleygroup.com/mpr/h/2020/12245/Y1_Groq_F1.png)
 
-
+## Adoption
+* Argonne National Lab (https://venturebeat.com/2021/11/17/groq-accelerates-covid-drug-discovery-at-argonne-national-laboratory/)
 ## See Also  
 * [[Habana Labs]]
 * [[Graphcore]]
 * [[NVIDIA]]
+* [[SambaNova]]
+* [[Cerebras]]
