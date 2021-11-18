@@ -7,4 +7,5 @@
 * [[ResNet-50]]: 15,453 images-per-second throughput
 * [[BERT]]: 1,527 sentences per second
 ## See also
-* [[Groq]] | [[Graphcore]]
+* [[Groq]] | [[Graphcore]] | [[SambaNova]] | [[Cerebras]] | [[Habana labs]]
+* [[NVIDIA]] | [[AMD]]
