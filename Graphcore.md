@@ -1,6 +1,5 @@
 ## About 
 * Accelerators for AI and machine learning, a semiconductor company
-* Deployed by [[Microsoft Azure]]
 
 ## Funding 
 * Founded in 2016, by Simon Knowles and Nigel Toon.
