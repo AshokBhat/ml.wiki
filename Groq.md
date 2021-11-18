@@ -12,8 +12,5 @@
 ## Adoption
 * Argonne National Lab (https://venturebeat.com/2021/11/17/groq-accelerates-covid-drug-discovery-at-argonne-national-laboratory/)
 ## See Also  
-* [[Habana Labs]]
-* [[Graphcore]]
-* [[NVIDIA]]
-* [[SambaNova]]
-* [[Cerebras]]
+* [[Groq]] | [[Graphcore]] | [[SambaNova]] | [[Cerebras]] | [[Habana labs]]
+* [[NVIDIA]] | [[AMD]]
