@@ -1,7 +1,6 @@
 ## About
-* ML Accelerator company
-* Based in Palo Alto, California, United States
-* Raised $1.1 billion so far, with $676 million raised in 2021.
+* US-based ML Accelerator company
+* Raised $720 million so far, with $250 million raised in 2021.
 
 ## Product  
 
