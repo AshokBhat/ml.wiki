@@ -15,5 +15,5 @@ GC2
 * Available in 2018
 
 ## See Also 
-* [[Groq]]
-* [[Habana Labs]]
+* [[Groq]] | [[Graphcore]] | [[SambaNova]] | [[Cerebras]] | [[Habana labs]]
+* [[NVIDIA]] | [[AMD]]
