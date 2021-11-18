@@ -6,6 +6,10 @@
 ## Product  
 ![](https://www.linleygroup.com/mpr/h/2020/12245/Y1_Groq_T1.png)
 
+## Tensor Streaming Processor (TSP) Architecture
+![](https://www.linleygroup.com/mpr/h/2020/12245/Y1_Groq_F1.png)
+
+
 ## See Also  
 * [[Habana Labs]]
 * [[Graphcore]]
