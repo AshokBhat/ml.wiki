@@ -1,11 +1,12 @@
 ## About
 * ML Accelerator company started in 2016
 * Started by ex-Googler Jonathan Ross who designed [[Tensor Processing Unit | TPU]]s
-* Raised $60 million so far
+* Raised $360 million so far, with $300 million raised in 2021.
 
 ## Product  
-
+![](https://www.linleygroup.com/mpr/h/2020/12245/Y1_Groq_T1.png)
 
 ## See Also  
 * [[Habana Labs]]
 * [[Graphcore]]
+* [[NVIDIA]]
