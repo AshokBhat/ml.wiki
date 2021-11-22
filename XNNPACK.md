@@ -2,7 +2,7 @@
 * Highly optimized library of floating-point [[neural network]] [[inference]] operators 
 * For [[ARM]], WebAssembly, and x86 platforms
 * Provides low-level performance primitives to accelerate high-level [[machine learning]] frameworks
-   * such as [[TensorFlow Lite]], [[TensorFlow.js]], [[PyTorch]], and MediaPipe.
+* Usage - TensorFlow Lite, TensorFlow.js, PyTorch Mobile, Alibaba HALO, Samsung ONE
 * Based on [[QNNPACK]]
 
 ## Developer's view
