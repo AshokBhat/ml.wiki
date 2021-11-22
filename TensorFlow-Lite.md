@@ -1,5 +1,5 @@
 ## About 
-* For Mobile & IoT on-device [[inference]] by [[Google]]
+* For Mobile & IoT on-device [[inference]] and [[training]] by [[Google]]
 * An open-source [[deep learning]] framework
 * Uses [[XNNPACK]] by default (Nov 2021)
 
