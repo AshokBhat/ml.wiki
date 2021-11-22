@@ -22,5 +22,5 @@
 * [[Pooling]]
 * [[Softmax]]
 
-### See also
+## See also
 * [[oneDNN-AArch64]]
