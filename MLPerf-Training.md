@@ -14,4 +14,4 @@
 
 ## See also 
 * [[MLPerf Inference]]
-* [[ResNet-50]] | [[MobileNet]] | [[SSD]]
+* [[ResNet-50]] | [[MobileNet]] | [[SSD]] | [[BERT]]
