@@ -1,6 +1,7 @@
 ## About 
 * For Mobile & IoT on-device [[inference]] by [[Google]]
 * An open-source [[deep learning]] framework
+* Uses [[XNNPACK]] by default (Nov 2021)
 
 ## Training
 * TF 2.7 added training support
