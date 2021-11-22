@@ -6,6 +6,9 @@
 
 Source: https://ai.googleblog.com/2020/12/transformers-for-image-recognition-at.html
 
+## How does it work?
+![](https://1.bp.blogspot.com/-_mnVfmzvJWc/X8gMzhZ7SkI/AAAAAAAAG24/8gW2AHEoqUQrBwOqjhYB37A7OOjNyKuNgCLcBGAsYHQ/s16000/image1.gif)
+
 ## See also
 * [[Transformer]]
 * [[Image classification]]
