@@ -3,3 +3,5 @@
 
 ## See also
 * [[Transformer]]
+* [[Image classification]]
+* [[CNN]]
