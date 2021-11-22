@@ -1,6 +1,6 @@
 ## About
 * A broad ML benchmark suite
-* for measuring the performance of ML software frameworks, ML hardware accelerators, and ML cloud platforms.
+* To measure the performance of ML software frameworks, ML hardware accelerators, and ML cloud platforms.
 
 ### Variants
 * [[MLPerf Inference]]
