@@ -46,3 +46,4 @@
 * [[Recurrent neural network|RNN]]
 * [[Deconvolutional neural network]]
 * [[GAN]]
+* [[Vision Transformer]]
