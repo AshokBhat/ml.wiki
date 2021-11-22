@@ -1,5 +1,6 @@
 ## About
-* A deep learning model introduced in 2017, used primarily in the field of [[NLP]]
+* A deep learning model introduced in 2017
+* Originally used in the field of [[NLP]]
 * For handling sequential data
 
 ### vs RNN
@@ -15,3 +16,4 @@
 * [[RNN]] 
 * [[BERT]]
 * [[GPT]]
+* [[Vision Transformer]]
