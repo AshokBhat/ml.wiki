@@ -5,7 +5,7 @@
 |-|-|-|-|-|-|
 |uArch     |Zen|Zen2|Zen3|Zen4|Zen4c|
 |Process   |14nm|7nm|7nm+|5nm|5nm|
-|PCIe      |3.0|4.0|4.0|5.0|
+|PCIe      |3.0|4.0|4.0|5.0|5.0|
 |PCIe Lanes|128|128|128|128||
 |Memory channels|8|8|8|12|||
 |Memory frequency|2666|3200|?|?|?|
