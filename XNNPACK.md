@@ -5,9 +5,11 @@
 * Usage - TensorFlow Lite, TensorFlow.js, PyTorch Mobile, Alibaba HALO, Samsung ONE
 * Based on [[QNNPACK]]
 
-## Developer's view
+## Developer's view (Marat's view)
 > XNNPACK is the inference engine for CPU.
+
 > CPU is the default backend in TensorFlow Lite, and CPU inference always works and produces the correct result. 
+
 > GPU/DSP/NPU inference can be faster, particularly for large models on high-end SoCs, but generally, you need to make sure that the model is supported on the IP block, the result is correct and performance is better than the CPU baseline. 
 
 > And that quickly gets very complicated:
