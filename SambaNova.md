@@ -5,11 +5,9 @@
 
 ## Product  
 
-
 ## Architecture
 
 ## Adoption
-* 
 
 ## See Also  
 * [[Groq]] | [[Graphcore]] | [[SambaNova]] | [[Cerebras]] | [[Habana labs]]
