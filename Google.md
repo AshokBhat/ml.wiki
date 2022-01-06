@@ -1,6 +1,27 @@
 ## About
 * American multinational technology company that specializes in Internet-related services and products
 
+## ML Inference
+
+|Name|Program| Size (MB) (Avg/Max)| Avg Programs| Std Dev| Range|
+|-|-|-|-|-|-|
+|MLP0|-|580/2500|27|±17|1-93|
+|MLP1|RankBrain|90/NA|5|±0.3|1-5|
+|CNN0|AlphaZero|60/454|1|-|1|
+|CNN1|Image Classification Model|120/680|6|±10|1-34|
+|RNN0|Transformer encoder +  LSTM decoder|1300/1300|13|±3|1-29|
+|RNN1|Wave RNN|120/400|1|-|-|
+|BERT0|-|3000/3000|9|±2|1-14|
+|BERT1|DeepRank|90/N.A|5|±0.3|1-5|
+
+### Percentage usage
+|Type|% use in 2016| % use in 2020|
+|-|-|-|
+|MLP|61%|25%|
+|CNN|5%|18%|
+|RNN|0%|29%|
+|BERT|0%|28%|
+
 ## ML software
 * [[TensorFlow]] | [[XLA]]
 * [[MLIR]]
