@@ -3,7 +3,7 @@
 
 ## ML Inference
 
-|Name|Program| Size (MB) (Avg/Max)| Avg Programs| Std Dev| Range|
+|Name|Program| Size (MB) (Avg/Max)| Programs| Std Dev| Range|
 |-|-|-|-|-|-|
 |MLP0|-|580/2500|27|±17|1-93|
 |MLP1|RankBrain|90/NA|5|±0.3|1-5|
