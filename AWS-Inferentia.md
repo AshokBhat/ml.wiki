@@ -16,6 +16,9 @@
 * 2nd generation Intel Xeon Scalable processors
 * up to 100 Gbps networking
 
+### Users
+* [[AirBnB]] - [[PyTorch]] [[NLP]] [[BERT]] [[Model]]s - [[ChatBot]]
+
 ### Machine learning workflow
 * Building your model in one of the popular machine learning frameworks
 * Use GPU instances such as `P3` or `P3dn` to train your model
