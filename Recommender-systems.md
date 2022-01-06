@@ -1,5 +1,6 @@
 ## About
-* A system that filters items and only show those most likely to induce an interaction.
+* Recommendation systems.
+
 ## Mechanisms
 <img width="320" src="https://developer-blogs.nvidia.com/wp-content/uploads/2021/04/Whats-recommendation-system_Pic-2.png"> 
 <img width="320" src="https://developer-blogs.nvidia.com/wp-content/uploads/2021/04/whats-recommendation_Pic0.png">
