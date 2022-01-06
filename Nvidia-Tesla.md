@@ -4,8 +4,8 @@
 
 ## Products
 
-| Product | Micro Arch | [[CUDA]] Cores | Tensor Cores | FP32 TOPS | Power |Segment|
-|---------|------------|----------------|--------------|-----------|-------|-------|
+| Product | Arch | [[CUDA]] Cores | Tensor Cores | FP32 TOPS | Power |Segment|
+|---------|------|----------------|--------------|-----------|-------|-------|
 | Tesla T4| Turing | 2560 | 320 | 8.1 TFLOPS |70 W| Inference
 | Tesla A100 for PCIe| Ampere| ?| | ? TFLOPS |? W| Training, Inference
 | Tesla V100 for PCIe| Volta| 5120| | 14 TFLOPS |250 W| ?
