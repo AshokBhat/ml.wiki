@@ -5,12 +5,16 @@
 * Designed to perform fast, bulky matrix multiplication
 
 ## Products  
-| |TPUv1|TPUv2|TPUv3| TPUv4i| TPUv4|
+| |TPUv1|TPUv2|TPUv3| TPUv4i|
 |-|-|-|-|-|-|
-|Date Introduced|2016|	2017|	2018|2021|2021|
-|INT8 | :+1: |:+1: |:+1:|:+1:|:+1:
-|BF16 |  |:+1: |:+1:|:+1:|:+1:
-|TOPS|23|45|90|||
+|GA|2015|2017|2018|2020|
+|INT8 |:+1:|:+1:|:+1:|:+1:|
+|BF16 |:x:|:+1:|:+1:|:+1:|
+|FP32 |||||
+|TOPS|23|45|90|123|
+|Node|28nm|16nm|16nm|7nm|
+|TDP|75|280|450|175|
+
 
 ## PyTorch support
 * [[PyTorch]] - Starting 1.6 release, TPUs can be used via PyTorch/[[XLA]]
