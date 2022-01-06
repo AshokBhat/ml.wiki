@@ -24,7 +24,7 @@
 
 > Thus, we started a high-priority project to quickly produce **a custom ASIC for inference (and bought off-the-shelf GPUs for training)**. The goal was to improve cost-performance by 10X over GPUs. Given this mandate, the TPU was designed, verified, built, and deployed in datacenters in just 15 months.
 
-Source: "In-Datacenter Performance Analysis of a Tensor Processing Unit" Paper.
+Source: "In-Datacenter Performance Analysis of a Tensor Processing Unit" Paper by Google.
 
 ## PyTorch support
 * [[PyTorch]] - Starting 1.6 release, TPUs can be used via PyTorch/[[XLA]]
