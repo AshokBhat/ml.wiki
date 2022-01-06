@@ -1,8 +1,13 @@
 ## AWS Trainium
-* Machine Learning [[training]] chip
-* "Most cost-efficient training in the cloud."
-*  60 percent more memory than the Nvidia A100 based instances and 2X the networking bandwidth
-
+* Machine Learning [[training]] chip by AWS
+* vs Nvidia A100 GPU
+  - 60 percent more memory
+  - 2X the networking bandwidth
+* Performance
+   - GPT-3 training in under two weeks 
+     - with 130 Trainium instances.
+     - vs 600 P3DN instances 
+     - vs 200 P4 instances
 
 
 ### AWS EC2 Trn1
