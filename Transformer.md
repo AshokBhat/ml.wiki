@@ -11,8 +11,8 @@
 ### Adoption
 * Adopted widely in [[NLP]], replacing older [[RNN]] models such as the [[LSTM]]
 * Enabled training on larger [[dataset]]s
-* Led to the development of [[pretrained]] systems such as [[BERT]] and [[GPT]]
-* BERT and GPT were trained with huge general language datasets, and can be fine-tuned to specific language tasks.
+* Led to the development of pre-trained systems such as [[BERT]] and [[GPT]]
+* BERT and GPT were trained with huge general language datasets and can be fine-tuned to specific language tasks.
 
 ## Types of transformers
 * [[Vision Transformer]]
