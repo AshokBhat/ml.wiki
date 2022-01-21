@@ -1,5 +1,6 @@
 ## About
-* A Vision Transformer (ViT) is a [[transformer]] that is targeted at vision processing tasks such as image recognition.
+* Vision Transformer (ViT) 
+* [[Transformer]] model for vision processing tasks
 
 ## Comparison
 > ViT demonstrates excellent performance when trained on sufficient data, outperforming a comparable state-of-the-art CNN with four times fewer computational resources.
