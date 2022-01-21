@@ -1,6 +1,6 @@
 ## About
 * Founded in 2008
-* San Francisco-based Airbnb
+* Based in San Francisco
 * Community marketplace with > 4 million hosts and > 900 million guests
 
 ## Information
