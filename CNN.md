@@ -1,7 +1,7 @@
 ## About
 * Convolutional Neural Network (aka CNN, ConvNet)
 * [[Deep neural network]]s commonly applied to analyzing visual imagery
-* Applications: Image and video recognition | [[Recommender systems]] | [[Image classification]] | [[NLP]]
+* Applications: Image and video recognition | [[Image classification]] | [[NLP]]
 
 ## Illustration
 ![](https://miro.medium.com/max/720/1*vkQ0hXDaQv57sALXAJquxA.jpeg)
