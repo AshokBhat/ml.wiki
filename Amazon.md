@@ -2,7 +2,7 @@
 * American multinational technology company
 
 ### ML related
-* ML hardware : [[AWS inferentia]]
+* ML hardware : [[AWS Inferentia]] | [[AWS Trainium]]
 * ML services : [[AWS Sagemaker]]
 * ML software that AWS contributes to : [[MXNET]] | [[TVM]] | [[PyTorch]]
 
