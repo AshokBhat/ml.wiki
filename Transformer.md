@@ -23,7 +23,7 @@
 
 ## FAQ
 1. How are transformers different?
-2. In which areas, have transformers achieved state-of-the-art performance?
+1. In which areas, have transformers achieved [[state-of-the-art]] performance?
 
 ## See also
 * [[RNN]] 
