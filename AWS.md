@@ -5,10 +5,11 @@
 ## Financials
 |Year|Revenue|Change|
 |-|-|-|
+|2021|?||
+|2020|$45.4 billion|+29%|
 |2019|$35 billion|+36%|
-|2018|||
-|2017|||
-
+|2018|$25.7 billion|+46%|
+|2017|$17.5 billion||
 
 ## Key services
 * [[AWS SageMaker]] | [[AWS Lambda]]
