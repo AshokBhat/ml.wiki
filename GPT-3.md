@@ -3,6 +3,16 @@
 * Autoregressive language model
 * Third in a series of autocomplete tools designed by [[OpenAI]]
 
+## GPT-3 Training Data
+
+|Dataset|# Tokens|Weight in Training Mix|
+|-|-|-|
+|Common Crawl|410 billion|60%|
+|WebText2|19 billion|22%|
+|Books1	|12 billion|8%|
+|Books2	|55 billion|8%|
+|Wikipedia|3 billion|3%|
+
 ## Characteristics
 * 175 billion [[parameter]]s
 * Introduced in May 2020, and is in beta testing as of July 2020
