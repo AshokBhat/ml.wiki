@@ -1,7 +1,7 @@
 ## About
-* Deep learning model
-* Introduced in 2017 in the field of [[NLP]]
+* [[Deep learning]] [[model]]
 * For handling sequential data
+* Introduced in 2017 in the field of [[NLP]]
 
 ### vs [[RNN]]
 * Does not require in-order processing of sequential data
