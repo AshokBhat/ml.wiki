@@ -9,7 +9,7 @@
 |2020|$45.4 billion|+29%|
 |2019|$35 billion|+36%|
 |2018|$25.7 billion|+46%|
-|2017|$17.5 billion||
+|2017|$17.5 billion|+43.4%|
 
 ## Key services
 * [[AWS SageMaker]] | [[AWS Lambda]]
