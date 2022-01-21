@@ -7,7 +7,7 @@
 
 |Dataset|# Tokens|Weight in Training Mix|
 |-|-|-|
-|Common Crawl|410 billion|60%|
+|[[Common Crawl]]|410 billion|60%|
 |WebText2|19 billion|22%|
 |Books1	|12 billion|8%|
 |Books2	|55 billion|8%|
