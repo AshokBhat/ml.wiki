@@ -20,6 +20,11 @@
 * Vision - [[Vision Transformer]]
 * NLP - [[BERT]], [[GPT]]
 
+
+## FAQ
+1. How are transformers different?
+2. In which areas, have transformers achieved state-of-the-art performance?
+
 ## See also
 * [[RNN]] 
 * [[GPT]]
