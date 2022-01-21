@@ -13,12 +13,12 @@
 * Enabled training on larger [[dataset]]s
 
 ### Pretrained Transformer Models - BERT, GPT
-* Led to the development of pre-trained systems such as [[BERT]] and [[GPT]]
+* Led to the development of [[pre-trained]] systems such as [[BERT]] and [[GPT]]
 * They were trained with huge general language datasets and can be fine-tuned to specific language tasks.
 
 ## Types of transformers
 * [[Vision Transformer]]
-* [[BERT]]
+* NLP - [[BERT]], [[GPT]]
 
 ## See also
 * [[RNN]] 
