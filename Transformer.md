@@ -17,7 +17,7 @@
 * They were trained with huge general language datasets and can be fine-tuned to specific language tasks.
 
 ## Types of transformers
-* [[Vision Transformer]]
+* Vision - [[Vision Transformer]]
 * NLP - [[BERT]], [[GPT]]
 
 ## See also
