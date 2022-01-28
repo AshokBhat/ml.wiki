@@ -16,6 +16,10 @@
 * A Python package - Enabling [[PyTorch]] on Google [[TPU]] via [[XLA]]
 * https://github.com/pytorch/xla
 
+## TensorFlow/XLA
+![](https://cloud.google.com/tpu/docs/images/tpu--sys-arch2.png)
+
+
 ## See Also 
 * [[MLIR]] 
 * [[XLA]] | [[TVM]] | [[GLOW]]
