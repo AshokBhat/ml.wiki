@@ -12,7 +12,7 @@
 * Up to 3x on Google's internal models
 * [[ResNet]]-50 trains 1.6x faster
 
-### PyTorch/XLA
+## PyTorch/XLA
 * A Python package - Enabling [[PyTorch]] on Google [[TPU]] via [[XLA]]
 * https://github.com/pytorch/xla
 
