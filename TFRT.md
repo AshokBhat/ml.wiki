@@ -1,10 +1,15 @@
 ## Description
 * New runtime aimed to replace the existing TensorFlow runtime. 
 * Responsible for efficient execution of kernels – low-level device-specific primitives – on targeted hardware. 
-* Integrated with CPU and TPU, GPU in progress.
 
-### Usage
-* As of 2022, "deployed broadly inside Google for training and inference"
+### Device support (as of 2022)
+* CPU - yes
+* TPU - Yes
+* Cloud TPU - In progress
+* GPU - In progress 
+
+### Usage (as of 2022)
+* "Deployed broadly inside Google for training and inference"
 * Pixel phones - Being explored.
 * Vertex AI - Being integrated.
 * Waymo - Being integrated.
