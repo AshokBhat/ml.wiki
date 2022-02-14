@@ -1,6 +1,6 @@
 ## Description
 * New runtime aimed to replace the existing TensorFlow runtime. 
-* Responsible for efficient execution of kernels – low-level device-specific primitives – on targeted hardware. 
+* Responsible for efficient execution of kernels – low-level device-specific primitives – on target hardware. 
 
 ### Device support (as of 2022)
 * CPU - yes
