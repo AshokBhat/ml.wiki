@@ -1,7 +1,8 @@
 ## Description
 * New runtime aimed to replace the existing TensorFlow runtime. 
 * Responsible for efficient execution of kernels – low-level device-specific primitives – on targeted hardware. 
-* An early-stage project and is not yet ready for general use.
+* As of 2022, deployed broadly inside Google for training and inference
+* Integrated with CPU and TPU, GPU in progress.
 
 #### TFRT’s role in graph and eager execution within the TensorFlow training stack
 ![](https://1.bp.blogspot.com/-0m9v6oLvo70/XqhqxI8rAfI/AAAAAAAADDE/tvUuamxh7L4A2DTaG4LD99Eka3tEQBzxACLcBGAsYHQ/s1600/tfrtroleingraph.png)
@@ -32,9 +33,12 @@
 * How are TFRT and [[OneDNN]] related?
 * How are TFRT and [[TensorFlow Lite]] related?
 
+## Resources
+* TFRT: A new TensorFlow runtime - https://blog.tensorflow.org/2020/04/tfrt-new-tensorflow-runtime.html
+* TFRT: Progress update - https://blog.tensorflow.org/2022/02/tfrt-progress-update.html
+
 ## See also
 * [[TensorFlow]] 
-* TFRT: A new TensorFlow runtime - https://blog.tensorflow.org/2020/04/tfrt-new-tensorflow-runtime.html
 * [[TVM]]
 * [[MLIR]]
 * [[OneDNN]] | [[Eigen]]
