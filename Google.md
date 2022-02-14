@@ -1,6 +1,10 @@
 ## About
 * American multinational technology company that specializes in Internet-related services and products
 
+## Small CPU models usage in Ads team.
+> Small CPU models that are embedded in application servers, invoked within the application process instead of via RPC/REST calls, remain critical for some of Google’s business workloads from users like Ads.
+Source: https://blog.tensorflow.org/2022/02/tfrt-progress-update.html
+
 ## ML Inference
 
 |Name|Program| Size (MB) (Avg/Max)| Programs| Std Dev| Range|
