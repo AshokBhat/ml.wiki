@@ -17,6 +17,12 @@
 ## JAX and XLA 
 * Uses [[XLA]] to compile and run your [[NumPy]] code on accelerators, like GPUs and TPUs
 
+## Arm support
+|PyPi Package | arm64 (Apple M1) | aarch64 |
+|-|-|-|
+|jaxlib|(/)|Missing|
+|jax|NA|NA|
+
 ## See also
 * [[TensorFlow]]
 * [[PyTorch]]
