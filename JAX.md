@@ -4,10 +4,18 @@
 * Uses [[XLA]] to compile and run your programs on [[GPU]]s and [[TPU]]s
 * [[Google]] research project, not an official Google product.
 
+## Positioning
+* `NumPy on the CPU, GPU, and TPU`
+* `with great automatic differentiation`
+* `for high-performance machine learning research`
+
 ## Key functions
 * `jit()` - for speeding up your code
 * `grad()`- for taking derivatives
 * `vmap()`- for automatic vectorization or batching
+
+## JAX and XLA 
+* Uses [[XLA]] to compile and run your [[NumPy]] code on accelerators, like GPUs and TPUs
 
 ## See also
 * [[TensorFlow]]
