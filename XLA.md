@@ -12,13 +12,15 @@
 * Up to 3x on Google's internal models
 * [[ResNet]]-50 trains 1.6x faster
 
-## PyTorch/XLA
+## Framework support
+### PyTorch/XLA
 * A Python package - Enabling [[PyTorch]] on Google [[TPU]] via [[XLA]]
 * https://github.com/pytorch/xla
 
-## TensorFlow/XLA
-![](https://cloud.google.com/tpu/docs/images/tpu--sys-arch2.png)
+### TensorFlow/XLA
 
+### JAX/XLA
+* Python package `jaxlib` is the XLA library for JAX
 
 ## See Also 
 * [[MLIR]] 
