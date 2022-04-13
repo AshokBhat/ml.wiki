@@ -24,4 +24,5 @@
 
 ## See Also 
 * [[MLIR]] 
-* [[XLA]] | [[TVM]] | [[GLOW]]
+* [[XLA]] | [[TVM]] | [[GLOW]] 
+* [[TensorFlow]] | [[PyTorch]] | [[JAX]]
