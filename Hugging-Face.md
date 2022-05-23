@@ -5,8 +5,8 @@
 * $161 million raised (as of May 22)
 
 ## Transformers
-* https://github.com/huggingface/transformers
 * Transformers: [[State-of-the-art]] [[Natural Language Processing]] for [[Pytorch]] and [[TensorFlow]] 2.0.
+* https://github.com/huggingface/transformers
 
 ## Links
 * https://huggingface.co/
