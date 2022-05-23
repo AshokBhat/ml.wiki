@@ -7,11 +7,11 @@
 ## Architecture
 <img src="https://google.github.io/iree/assets/images/iree_architecture.svg" width=640>
 
-## Resources
-* https://google.github.io/iree/
-
 ## Roadmap
 * https://github.com/google/iree/blob/main/docs/developers/objectives.md
+
+## Resources
+* https://google.github.io/iree/
 
 ## See also
 * [[MLIR]] | [[TOSA]] | [[Torch-MLIR]]
