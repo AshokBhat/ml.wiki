@@ -24,3 +24,4 @@ Source: iq.opengenus.org
 * [[TensorFlow Runtime | TFRT]]
 * [[TVM]]
 * [[Torch-MLIR]]
+* [[IREE]]
