@@ -8,7 +8,7 @@
 ## Deployments
 |Company|Deployment|
 |-|-|
-|[[Google]] | Better discern the context of words in search queries|
+|[[Google]] | BERT powers almost every single English based query done on Google Search - 2020|
 |[[Microsoft]] | In `Bing` to improve the quality of search results since April 2019|
 
 ## MobileBERT 
