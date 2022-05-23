@@ -67,3 +67,4 @@
 * [[TVM]]
 * [[MLIR]]
 * [[OneDNN]] | [[Eigen]]
+* [[IREE]]
