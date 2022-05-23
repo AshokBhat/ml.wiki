@@ -9,6 +9,9 @@
 ![MLIR Architecture](https://iq.opengenus.org/content/images/2019/09/mlir_architecture.jpg)
 Source: iq.opengenus.org
 
+### Dialects
+<img src="https://user-images.githubusercontent.com/10148468/71177417-f78e4d80-2239-11ea-92ef-700f42ea503f.png" width=640>
+
 ### TensorFlow connection 
 * Developed primarily to improve the support of [[TensorFlow]] on different backends 
 * Used as part of [[TensorFlow Runtime|TFRT]]
