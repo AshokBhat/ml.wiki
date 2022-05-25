@@ -31,7 +31,7 @@
   - αAB + βC
   - α and β = scalar , A, B and C = matrix (2D Array)
   - O(n<sup>3</sup>)
-- Who implements BLAS?
+- **Who implements BLAS**?
   - Open Source Libraries like ATLAS and [[OpenBLAS]]
   - Commercial libraries like Intel MKL
 - Routines have bindings for both C and Fortran
