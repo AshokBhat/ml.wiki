@@ -7,7 +7,8 @@
 
 ### Versions
 * Bazel 4.0 - First LTS release
-* Bazel 5.0 - Preview available in Jun 2021
+* Bazel 5.0 - Second LTS release - Released in Jan 2022
+* Bazel 6.0 - Prerelease available in May 2022
 
 ### Arm support 
 |Feature|x86_64|Arm|
@@ -19,6 +20,7 @@
 
 ### Key links
 * Bazel 4.0 LTS blog - https://blog.bazel.build/2021/01/19/bazel-4-0.html
+* Bazel 5.0 LTS blog - https://blog.bazel.build/2022/01/19/bazel-5.0.html
 * Installing on Ubuntu - https://docs.bazel.build/versions/master/install-ubuntu.html
 * Releases - https://github.com/bazelbuild/bazel/releases
 
