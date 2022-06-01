@@ -4,7 +4,7 @@
 |Version | Release month | Target release date| Branch cutoff|
 |-|-|-|-|
 |v2.8 | ? | ||
-|v2.7 | 06/22 | 24 June 22 | 20 May 22|
+|v2.7 | Sep 22 | Sep 22 | Aug 22|
 
 ### Versions
 #### 2.x
