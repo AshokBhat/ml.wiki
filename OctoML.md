@@ -2,7 +2,7 @@
 * Founded in 2019 in Seattle
 * To help enterprises optimize machine learning model deployment
 * Goal: Transform machine learning models into software functions
-* Built [[TVM]]
+* Built on [[TVM]]
 
 ### Funding
 * $132 million till Aug 22.
