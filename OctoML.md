@@ -1,12 +1,13 @@
 ## About
-* Founded in 2019 in Seattle
-* To help enterprises optimize machine learning model deployment
-* Goal: Transform machine learning models into software functions
-* Built on [[TVM]]
+* Founded in 2019
+* Seattle, WA
+
+### Goal
+* Transform machine learning models into software functions
 
 ### Products
 * Apache [[TVM]]
-* OctoML SaaS Platform
+* OctoML SaaS Platform - Built on [[TVM]]
 
 ### Funding
 * $132 million till Aug 2022.
