@@ -16,12 +16,15 @@
 * MobileBERT is a thin version of BERT_LARGE
 
 ## DistilBERT
-* How is DistilBERT different than BERT?
-* Is DistilBERT is better than BERT?
+* Small, fast, cheap and light Transformer model
+* 40% less parameters than bert-base-uncased
+* Runs 60% faster while preserving over 95% of BERT's performances as measured on the GLUE language understanding benchmark.
 
 ## FAQ
 * What is [[BERT]] useful for?
 * Why is it so quoted and important?
+* How is DistilBERT different than BERT?
+* Is DistilBERT is better than BERT?
 
 ## See more 
 * [[Google]] Research [[BERT]] Repo - https://github.com/google-research/bert
