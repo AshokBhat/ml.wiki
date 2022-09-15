@@ -15,6 +15,10 @@
 * BERT has high latency and a large number of model parameters
 * MobileBERT is a thin version of BERT_LARGE
 
+## DistilBERT
+* How is DistilBERT different than BERT?
+* Is DistilBERT is better than BERT?
+
 ## FAQ
 * What is [[BERT]] useful for?
 * Why is it so quoted and important?
