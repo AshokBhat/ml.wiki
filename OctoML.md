@@ -2,6 +2,7 @@
 * Founded in 2019
 * Seattle, WA
 
+## Details
 ### Goal
 * Transform machine learning models into software functions
 
