@@ -3,7 +3,7 @@
 * Second in a series of autocomplete tools designed by [[OpenAI]]
 
 ## Characteristics
-* ? billion [[parameter]]s
+*  1.5 billion [[parameter]]s
 * Announced: Feb 2019
 
 ## Use-cases
