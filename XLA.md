@@ -9,10 +9,10 @@
 * [[ResNet]]-50 trains 1.6x faster
 
 ## StableHLO
-* TBD
+* https://github.com/openxla/stablehlo
 
 ## XLA Runtime
-* TBD
+* https://github.com/tensorflow/tensorflow/tree/master/tensorflow/compiler/xla/runtime
 
 ## Framework support
 |Framework | Description|
