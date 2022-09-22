@@ -8,6 +8,12 @@
 * Up to 3x on Google's internal models
 * [[ResNet]]-50 trains 1.6x faster
 
+## StableHLO
+* TBD
+
+## XLA Runtime
+* TBD
+
 ## Framework support
 |Framework | Description|
 |-|-|
