@@ -3,13 +3,14 @@
 ### Upcoming releases
 |Version | Release month | Target release date| Branch cutoff|
 |-|-|-|-|
-|v2.8 | ? | ||
-|v2.7 | Sep 22 | Sep 22 | Aug 22|
+|v3.0 | Dec 22 | | Oct 22|
+
 
 ### Versions
 #### 2.x
 |Version| Release date|Notes|
 |-|-|-|
+|2.7 | 09/22 | ?
 |2.6 | 03/22 | Binary primitive uses ACL. Shuffle SVE-512 primitive.
 |2.5 | 12/21 | Softmax and logsoftmax primitives use ACL
 |2.4 | 10/21 | Matmul, Eltwise and Inner product primitives use ACL| 
