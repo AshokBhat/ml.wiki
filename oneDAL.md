@@ -18,7 +18,7 @@
 * Linear Regression
  
 
-Supported CPU & GPU Algorithms via SYCL* Interfaces:
+## Supported CPU & GPU Algorithms via SYCL* Interfaces:
 
 K-Means Clustering
 K-Nearest Neighbor (KNN)
