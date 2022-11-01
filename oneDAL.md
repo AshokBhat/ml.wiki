@@ -19,13 +19,12 @@
  
 
 ## Supported CPU & GPU Algorithms via SYCL* Interfaces:
-
-K-Means Clustering
-K-Nearest Neighbor (KNN)
-Support Vector Machines (SVM) with Linear and Radial Basis Function (RBF) Kernels
-Principal Components Analysis (PCA)
-Density-based Special Clustering of Applications with Noise (DBSCAN)
-Random Forest
+* K-Means Clustering
+* K-Nearest Neighbor (KNN)
+* Support Vector Machines (SVM) with Linear and Radial Basis Function (RBF) Kernels
+* Principal Components Analysis (PCA)
+* Density-based Special Clustering of Applications with Noise (DBSCAN)
+* Random Forest
 
 ## Users
 * Popular data platforms including Hadoop, Spark, R, and Matlab
