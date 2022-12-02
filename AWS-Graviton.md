@@ -1,7 +1,7 @@
 ## Graviton series
 * First-generation  - a1
 * Second-generation - m6g, c6g, r6g
-* Third-generation - c7g
+* Third-generation - c7g, c7gn 
 
 ### Graviton2 - EC2 instances
 * m6g - For general purpose
@@ -10,6 +10,7 @@
 
 ### Graviton3 EC2 instances
 * c7g - For compute-optimized workloads
+* c7gn -  Graviton3E processors and the latest generation Nitro Cards
 
 ## See also
 * [[AWS SageMaker]] | [[AWS Lambda]]
