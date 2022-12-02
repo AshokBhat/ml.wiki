@@ -7,4 +7,4 @@
 
 ## See also 
 * [[AWS SageMaker]] | [[AWS Elastic Inference]] | [[AWS Inferentia]]
-* [[DataRobot]] | [[H20.AI]]
+* [[DataRobot]] | [[H2O.AI]]
