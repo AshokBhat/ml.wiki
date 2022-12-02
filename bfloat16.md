@@ -24,7 +24,7 @@
 * Different architectures, accelerators and software libraries have adopted slightly different aspects of the IEEE 754 floating-point standard to govern the numeric behavior of arithmetic on BF16 values.
 
 ## Support 
-* By [[Intel| bfloat16 Intel]], [[Arm| bfloat16 Arm]], AMD, [[NVIDIA]] and [[Google]] [[TPU]]
+* By [[Intel AMD| bfloat16 x86_64]], [[Arm| bfloat16 Arm]], [[NVIDIA]] and [[Google]] [[TPU]]
 
 ## See Also 
 * [[FP16]] | [[FP32]] | [[bfloat16]] | [[INT8]]
