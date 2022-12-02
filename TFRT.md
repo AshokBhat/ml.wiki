@@ -11,7 +11,7 @@
 ### Usage (as of 2022)
 * "Deployed broadly inside Google for training and inference"
 * Pixel phones - Being explored.
-* Vertex AI - Being integrated.
+* Vertex AI - Available as a preview (https://cloud.google.com/vertex-ai/docs/predictions/optimized-tensorflow-runtime)
 * Waymo - Being integrated.
 
 ### Why?
