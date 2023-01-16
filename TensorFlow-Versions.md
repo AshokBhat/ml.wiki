@@ -14,6 +14,7 @@
 ### Future Releases
 |Version | Date | Notes| [[Eigen]] | [[Bazel]] |[[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|-|-|
+|v2.13.0?| 04/23? ||||||
 |v2.12.0?| 02/23? ||||||
 
 ### Past releases
