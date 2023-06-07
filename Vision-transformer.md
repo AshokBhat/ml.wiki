@@ -1,6 +1,7 @@
 ## About
 * Vision Transformer (ViT) 
 * [[Transformer]] model for vision processing tasks
+* Introduced in 2020
 
 ## Comparison
 > ViT demonstrates excellent performance when trained on sufficient data, outperforming a comparable state-of-the-art CNN with four times fewer computational resources.
