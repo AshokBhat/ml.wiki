@@ -16,8 +16,8 @@
 | Model | Year | Details|
 |-|-|-|
 | [[AlexNet]]  |2012|
-| [[VGGNet]] | 2014|
-|[[GoogLeNet]] (Inception v1)| 2014|
+| [[VGG]]Net | 2014|
+|GoogLeNet ([[Inception v1]])| 2014|
 |[[ResNet]] (Residual Network)| 2015|
 |[[DenseNet]]|2016|
 |[[EfficientNet]]|2019|
