@@ -1,5 +1,5 @@
 ## About
-* Generative [[Pre-trained]] [[Transformer]] version 4 (GPT-3)
+* Generative [[Pre-trained]] [[Transformer]] version 4 (GPT-4)
 * Autoregressive language model
 * Fourth in a series of autocomplete tools designed by [[OpenAI]]
 
