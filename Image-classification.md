@@ -9,10 +9,10 @@
 ## Models
 * [[CNN]]
 
-### Dataset
+## Dataset
 * [[ImageNet]] | [[MNIST]] | [[CIFAR]]
 
-### State-of-the-art models
+## State-of-the-art models
 | Model | Year | Details|
 |-|-|-|
 | [[AlexNet]]  |2012|
