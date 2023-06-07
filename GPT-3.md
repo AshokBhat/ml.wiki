@@ -27,5 +27,5 @@
 
 ## See also
 * [[OpenAI]] 
-* [[GPT-2]] | [[GPT-3]]
+* [[GPT-2]] | [[GPT-3]] | [[GPT-4]]
 * [[BERT]]
