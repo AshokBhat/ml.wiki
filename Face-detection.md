@@ -1,5 +1,6 @@
 ## Description
-* Detecting faces using [[Machine Learning]]
+* Locating and identifying faces within an image [[Machine Learning]]
+* Can be considered a subtask of [[object detection]], with faces being a specific object of interest.
 
 ## FAQ
 * What are the [[state-of-the-art]] models for face detection?
