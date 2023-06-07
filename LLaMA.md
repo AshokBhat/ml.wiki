@@ -1,6 +1,6 @@
 ## About
 * LLaMA (Large Language Model Meta AI)
-* A large language model ([[LLM]])
+* An [[LLM]]
 * Released by Meta in February 2023
 
 ## Model sizes
