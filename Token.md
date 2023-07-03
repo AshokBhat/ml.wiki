@@ -6,5 +6,8 @@
 * Translates to roughly 0.75 words.
 * 100 tokens ~= 75 words
 
+### Specific examples
+* Collected works of Shakespeare are about 900,000 words or 1.2M tokens
+
 ## See also
 * [[LLM]]
