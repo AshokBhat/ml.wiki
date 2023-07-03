@@ -4,4 +4,4 @@
 * 6 Billion trainable [[parameter]]s
 
 ## See also
-* [GPT]]
+* [[GPT]]
