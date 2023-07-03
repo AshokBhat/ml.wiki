@@ -5,3 +5,4 @@
 
 ## See also
 * [[GPT]]
+* https://huggingface.co/docs/transformers/model_doc/gptj
