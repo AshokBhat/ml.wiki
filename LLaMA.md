@@ -21,5 +21,8 @@
 * The LaTeX source code for scientific papers uploaded to [[ArXiv]]
 * Questions and answers from Stack Exchange sites
 
+### Inference implementation in C++
+* [[LLaMa-cpp]]
+
 ## See also
 * [[GPT-4]]
