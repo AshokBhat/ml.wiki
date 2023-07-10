@@ -5,11 +5,19 @@
 |-|-|-|-|
 |v3.0 | Dec 22 | | Oct 22|
 
-
 ### Versions
+#### 3.x
+|Version| Release date|Notes|
+|-|-|-|
+|3.2 | 06/23 |
+|3.1.1 | 06/23 |
+|3.1 | 03/23 |
+|3.0.1 | 02/23 |
+
 #### 2.x
 |Version| Release date|Notes|
 |-|-|-|
+|v2.7.4| 04/23|
 |2.7 | 09/22 | PReLU, Batchnorm, Pooling use ACL. 
 |2.6 | 03/22 | Binary primitive uses ACL. Shuffle SVE-512 primitive.
 |2.5 | 12/21 | Softmax and logsoftmax primitives use ACL
