@@ -35,5 +35,5 @@ Source: https://blog.tensorflow.org/2022/02/tfrt-progress-update.html
 * [[TPU]]
 
 ## See also
-* [[Google]] | [[Facebook]] | [[Amazon]] | [[Microsoft]] | [[Apple]]
+* [[Google]] | [[Meta]] | [[Amazon]] | [[Microsoft]] | [[Apple]]
 * [[Intel]] | [[Arm]] | [[AMD]]
