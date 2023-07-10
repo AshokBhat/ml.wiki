@@ -1,5 +1,6 @@
 ## About
 * American multinational social media company
+* Changed its name to Meta in 2022.
 
 ## Key ML software
 * [[PyTorch]] | [[Glow]]
