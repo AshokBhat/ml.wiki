@@ -1,5 +1,5 @@
 ## About 
-* Deformable Convolutional Network
+* Deformable Convolutional Network (DCN)
 
 ## See also 
-* [[Convolutional Network]]
+* [[CNN]]
