@@ -3,6 +3,7 @@
 * Trained on the Pile. 
 * Released on Jun 2021. 
 * Part of [[MLPerf]] Inference benchmark.
+* By [[EleutherAI]]
 
 ## Characteristics
 |Model Component | Value|
