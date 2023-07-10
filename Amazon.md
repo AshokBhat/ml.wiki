@@ -6,5 +6,5 @@
 * ML services : [[AWS Sagemaker]]
 
 ## See also
-* [[Google]] | [[Facebook]] | [[Amazon]] | [[Microsoft]] | [[Apple]]
+* [[Google]] | [[Meta]] | [[Amazon]] | [[Microsoft]] | [[Apple]]
 * [[Intel]] | [[Arm]] | [[AMD]]
