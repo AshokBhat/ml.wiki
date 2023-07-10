@@ -16,7 +16,7 @@
 ## Further information  
 * MLPerf Training Benchmark Paper - https://arxiv.org/pdf/1910.01500.pdf
 
-## Benchmarks
+## Benchmarks (MLPerf v3.0)
 | Benchmark                   | Details                |
 |-----------------------------|------------------------|
 | Task                        | Image classification   |
