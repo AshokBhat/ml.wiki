@@ -1,6 +1,5 @@
 ## About
-* A 6 Billion [[Parameter]] Autoregressive Language [[Model]]
-* A [[transformer]] [[model]] trained using Ben Wang's Mesh Transformer [[JAX]].
+* A 6 Billion [[Parameter]] English Autoregressive Language [[Model]]
 * Trained on the Pile. 
 * Released on Jun 2021. 
 * Part of [[MLPerf]] Inference benchmark.
