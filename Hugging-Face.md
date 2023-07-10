@@ -4,6 +4,10 @@
 * $2 billion valuation (as of May 22)
 * $161 million raised (as of May 22)
 
+## Business model
+* Provide platforms and services for ML users
+* Inference and training on the cloud
+
 ## Transformers
 * Transformers: [[State-of-the-art]] [[Natural Language Processing]] for [[Pytorch]] and [[TensorFlow]] 2.0.
 * https://github.com/huggingface/transformers
