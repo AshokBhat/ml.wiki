@@ -2,5 +2,5 @@
 * American multinational technology company
 
 ## See also
-* [[Google]] | [[Facebook]] | [[Amazon]] | [[Microsoft]] | [[Apple]]
+* [[Google]] | [[Meta]] | [[Amazon]] | [[Microsoft]] | [[Apple]]
 * [[Intel]] | [[Arm]] | [[AMD]]
