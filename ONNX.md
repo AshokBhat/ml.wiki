@@ -1,6 +1,6 @@
 ## About 
 * Stands for "Open Neural Network Exchange"
-* Original developers: [[Microsoft]] and [[Facebook]]
+* Original developers: [[Microsoft]] and [[Meta]]
 
 ## ONNX Format
 * Open format to represent deep learning models
@@ -9,7 +9,7 @@
 
 ## Governance
 * Graduate level project in Linux Foundation
-* Steering committee : [[Microsoft]], [[Facebook]], [[Amazon]], [[NVIDIA]] and [[Intel]]
+* Steering committee : [[Microsoft]], [[Meta]], [[Amazon]], [[NVIDIA]] and [[Intel]]
 
 ## ONNX runtime
 * Inference engine for models in the ONNX format
