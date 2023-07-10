@@ -8,7 +8,7 @@
 * 825 GiB English text corpus
 * From 22 different sources.
 
-### GPT-J
+### [[GPT-J]]
 * 6B parameter
 * Open source 
 * English autoregressive language model 
