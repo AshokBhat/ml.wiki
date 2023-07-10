@@ -12,7 +12,7 @@
 * 2x performance gains vs FB production baseline.
 
 ## Deployment
-* Deployed at FB
+* Deployed at Meta
 
 ## Integration
 * Backend of [[Caffe2]] and [[PyTorch]] quantized operators for x86 machines
