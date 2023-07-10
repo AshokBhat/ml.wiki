@@ -1,7 +1,7 @@
 ## About
 * Popular [[Machine Learning]] Framework
 * Free and Open source - Modified BSD license. 
-* Primary developer: [[Facebook]]
+* Primary developer: [[Meta]]
 * Interface: [[Python]] interface (polished and primary focus), C++ frontend
 * 90 day release cycle (major releases)
 
