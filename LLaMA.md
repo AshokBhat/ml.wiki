@@ -15,7 +15,7 @@
 
 ### Sources
 * Webpages scraped by [[CommonCrawl]]
-* Open source repositories of source code from GitHub
+* Open source repositories of source code from [[GitHub]]
 * [[Wikipedia]]
 * Public domain books from [[Project Gutenberg]]
 * The LaTeX source code for scientific papers uploaded to [[ArXiv]]
