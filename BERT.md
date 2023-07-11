@@ -3,6 +3,7 @@
 * for [[Natural Language Processing]] (NLP) pre-training
 * Open-sourced in 2018 by [[Google]]
 
+## Quote
 > 'BERT is a substantial breakthrough and has helped researchers and data engineers across the industry achieve state-of-art results in many NLP tasks' - AWS blog
 
 ## Deployments
