@@ -9,10 +9,10 @@
 - Extension of text input to [[multimodal]] signals
 - Stronger capacities in solving complex tasks
 - Large performance improvement on evaluation tasks
-- Superior performance compared to prior GPT models
+- Superior performance compared to prior [[GPT]] models
 - Safer response to malicious or provocative queries
-- Six-month iterative alignment process in RLHF training
-- Intervention strategies to mitigate LLM issues
+- Six-month iterative alignment process in [[RLHF]] training
+- Intervention strategies to mitigate [[LLM]] issues
 - Introduction of red teaming for reducing harmful content
 - Developed on a well-established deep-learning infrastructure
 - Improved optimization methods
