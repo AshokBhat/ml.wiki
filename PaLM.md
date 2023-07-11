@@ -1,1 +1,8 @@
-![](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgLXCWMlipdu0gFF6hsiJHbxg1zSaEkdDWfl-8RakQuW__8RPvlOS9KGIScNCytxT4jz9isnx0GLMwbS1G0Q4WdXzT42GszgfwIIAVX1H3J-43lVWWqcb--q9cPsxCsJFFz2dRfpKgEmLe-xfIyBqQuPq1BPYcK9CtAK1_xnhgvgAAx0GeZmODJxGNMYQ/s16000/image8.gif)
+## About
+* PaLM (Pathways Language Model)
+* Dense decoder-only [[Transformer]] [[model]] with 540 billion [[parameter]]s.
+* Demonstrated [[state-of-the-art]] few-shot performance on most tasks.
+* By [[Google]].
+
+## See also 
+* [[LLama]] | [[GPT]]
