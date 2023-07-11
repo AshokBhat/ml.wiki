@@ -25,10 +25,6 @@
 * MobileBERT is a thin version of BERT_LARGE
 
 ## DistilBERT
-* Small, fast, cheap, and light Transformer model
-* 40% fewer parameters than bert-base-uncased
-* Runs 60% faster while preserving over 95% of BERT's performances as measured on the GLUE language understanding benchmark.
-
 | Aspect          | BERT                                     | DistilBERT                                     |
 |-----------------|------------------------------------------|------------------------------------------------|
 | Model Size      | Larger (e.g., BERT-base has 110M params) | Smaller (e.g., around 66M params)              |
