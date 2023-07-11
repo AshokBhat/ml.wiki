@@ -5,4 +5,4 @@
 * Supports a wide range of research and development applications.
 
 ## See also
-* [[LLama]]
+* [[LLaMA]]
