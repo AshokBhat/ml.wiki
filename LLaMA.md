@@ -7,13 +7,13 @@
 *  7 billion to 65 billion parameters
 
 ## Performance vs other LLMs
-* 13 billion parameter model's performance on most [[NLP]] benchmarks exceeded that of the much larger [[GPT-3]]
-* The largest model was competitive with state-of-the-art models such as [[PaLM]] and [[Chinchilla]]
+* 13B model outperforms much larger [[GPT-3]]
+* 65B competitive with [[state-of-the-art]] models such as [[PaLM]] and [[Chinchilla]]
 
 ## Training data
 * Trained on 1.4 trillion [[token]]s, drawn from publicly available data sources
 
-### Sources
+### Training Data Sources
 * Webpages scraped by [[CommonCrawl]]
 * Open source repositories of source code from [[GitHub]]
 * [[Wikipedia]]
