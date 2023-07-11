@@ -5,4 +5,4 @@
 * By [[Google]].
 
 ## See also 
-* [[LLama]] | [[GPT]]
+* [[LLaMA]] | [[GPT]]
