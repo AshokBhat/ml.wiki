@@ -1,0 +1,8 @@
+## About
+* A publicly available [[deep learning]] [[model]]
+* Generates detailed images based on text descriptions 
+* Can be used in tasks such as inpainting and image-to-image translations
+* Alternative to previous cloud-based text-to-image models like [[DALL-E]] and Midjourney
+
+## See also
+*  [[DALL-E]]
