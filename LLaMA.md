@@ -14,12 +14,12 @@
 * Trained on 1.4 trillion [[token]]s, drawn from publicly available data sources
 
 ### Training Data Sources
-* Webpages scraped by [[CommonCrawl]]
-* Open source repositories of source code from [[GitHub]]
+* [[CommonCrawl]] - Webpages
+* [[GitHub]]  - Open source repositories of source code
 * [[Wikipedia]]
-* Public domain books from [[Project Gutenberg]]
-* The LaTeX source code for scientific papers uploaded to [[ArXiv]]
-* Questions and answers from [[Stack Exchange]] sites
+* [[Project Gutenberg]]: Public domain books
+* [[ArXiv]]: The LaTeX source code for scientific papers
+* [[Stack Exchange]]: Questions and answers
 
 ## Inference implementation in C++
 * [[LLaMa-cpp]]
