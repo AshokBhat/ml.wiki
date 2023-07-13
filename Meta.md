@@ -6,9 +6,8 @@
 * [[PyTorch]] | [[Glow]] | [[LLaMA]]
 
 ### Accelerators
-* Zion - AI model training
-* Kings Canyon - ML inference
-* Mount Shasta - Video transcoding
+* MTIA v1: Meta’s first-generation AI inference accelerator
+* MSVP: Meta’s first ASIC for video transcoding
 
 ### GPU Usage
 * 2022- June: Needs to increase its fleet of data center GPUs 5x to help it compete against TikTok.
