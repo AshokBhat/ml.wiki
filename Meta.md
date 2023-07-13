@@ -3,7 +3,7 @@
 * Formerly [[Facebook]]
 
 ## Key ML software
-* [[PyTorch]] | [[Glow]]
+* [[PyTorch]] | [[Glow]] | [[LLaMA]]
 
 ### Accelerators
 * Zion - AI model training
