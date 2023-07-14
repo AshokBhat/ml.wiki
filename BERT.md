@@ -2,6 +2,7 @@
 * Bidirectional Encoder Representations from [[Transformer]]s (BERT)
 * for [[Natural Language Processing]] (NLP) pre-training
 * Open-sourced in 2018 by [[Google]]
+* BERT uses a self-[[attention]] mechanism to learn the relationship between different words in a sentence
 
 ## Quote
 > 'BERT is a substantial breakthrough and has helped researchers and data engineers across the industry achieve state-of-art results in many NLP tasks' - AWS blog
@@ -9,7 +10,7 @@
 ## Deployments
 |Company|Deployment|
 |-|-|
-|[[Google]] | BERT powers almost every single English based query done on Google Search - 2020|
+|[[Google]] | BERT powers almost every single English-based query done on Google Search - 2020|
 |[[Microsoft]] | In `Bing` to improve the quality of search results since April 2019|
 
 ## Applications
