@@ -8,7 +8,7 @@
 * Supported in [[Microsoft Cognitive Toolkit]], [[MXNet]], and [[PyTorch]]
 
 ## Governance
-* Graduate level project in Linux Foundation
+* Graduate-level project in Linux Foundation
 * Steering committee : [[Microsoft]], [[Meta]], [[Amazon]], [[NVIDIA]] and [[Intel]]
 
 ## ONNX runtime
