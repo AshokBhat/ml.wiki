@@ -16,7 +16,7 @@
 |Version | Date | Notes| [[Eigen]] | [[Bazel]] |[[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|-|-|
 |v2.15.0?| 11/23? ||||||
-|v2.14.0?| 08/23? ||||||
+|v2.14.0?| 09/23? ||||||
 
 ### Past releases
 |Version | Date | Notes| [[Eigen]] | [[Bazel]] |[[oneDNN]]| [[NumPy]]|
