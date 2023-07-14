@@ -2,7 +2,7 @@
 ### Master 
 |Version | Date | [[OpenBLAS]]  | [[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|
-|Tip | Jul 22 | TBC | 2.6.0| |
+|Tip | Jul 23 | TBC | 2.7.3| |
 
 ### Future Releases
 |Version | Date | Notes| [[OpenBLAS]] | [[oneDNN]]| [[NumPy]]|
