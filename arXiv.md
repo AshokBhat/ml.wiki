@@ -3,7 +3,7 @@
 * An open-access online repository of scientific papers prior to full peer review. 
 * Fields: Mathematics, physics, astronomy, electrical engineering, computer science, quantitative biology, statistics, mathematical finance and economics
 
-### History and Growth
+## History and Growth
 |Timeline|Event|
 |-|-|
 |1991| Began on Aug 14, 1991|
