@@ -6,13 +6,13 @@
 * Similar to humans, attention models focus on a specific bit of complex input before trying to understand the rest.
 * Once a specific bit is reasonably understood, the focus shifts to the other parts to gain the big picture.
 
-### Application in machine translation
-* Used in [[NMT]] to improve accuracy and reduce training time
-* Mechanism - Translate by paying attention to high-level sentiment rather than doing word-by-word.
-  1. Map the entire input sentence to a fixed-length vector
-  1. Generate translated text based on full vector
-
 ## FAQ
+* What is an attention model?
+* How does attention work?
+* What are the benefits of using attention models?
+* What are the limitations of attention models?
+* What are some applications of attention models?
+* What are the future directions of attention models?
 
 ## See also
 * [[RNN]]
