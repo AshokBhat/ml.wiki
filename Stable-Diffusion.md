@@ -5,4 +5,5 @@
 * Alternative to models like [[DALL-E]] and [[Midjourney]]
 
 ## See also
-*  [[DALL-E]]
+* [[DALL-E]]
+* [[Midjourney]]
