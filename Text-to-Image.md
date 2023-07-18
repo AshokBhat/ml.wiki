@@ -1,5 +1,5 @@
 ### About
-* Text to image using [[Machine Learning]
+* Text to image using [[Machine Learning]]
 ### Models
 * [[CM3Leon]]
 
