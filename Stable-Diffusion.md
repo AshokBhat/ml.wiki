@@ -5,5 +5,5 @@
 * Alternative to models like [[DALL-E]] and [[Midjourney]]
 
 ## See also
-* [[DALL-E]]
-* [[Midjourney]]
+* [[DALL-E]] | [[CM3Leon]] | [[MidJourney]]
+* [[Stable Diffusion]]
