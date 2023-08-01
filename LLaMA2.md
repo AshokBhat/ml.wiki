@@ -9,7 +9,7 @@
 ### License
 * Commercial use permitted in products < 700 million monthly active users.
 * A form needs to be filled.
-* Model available from [[HuggingFace]]
+* Model available from [[Hugging Face]]
 
 ## See also
 * [[GPT-4]]
