@@ -11,7 +11,7 @@
 * Graduate-level project in Linux Foundation
 * Steering committee : [[Microsoft]], [[Meta]], [[Amazon]], [[NVIDIA]] and [[Intel]]
 
-## ONNX runtime
+## [[ONNX runtime]]
 * Inference engine for models in the ONNX format
 * Open source project, released by [[Microsoft]]
 
