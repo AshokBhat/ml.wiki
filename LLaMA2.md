@@ -11,6 +11,10 @@
 * A form needs to be filled.
 * Model available from [[Hugging Face]]
 
+### ONNX model
+* https://github.com/microsoft/Llama-2-Onnx
+* Needs a form to be filled to get access to submodules
+
 ## See also
 * [[GPT-4]]
 * [[LLaMA]]
