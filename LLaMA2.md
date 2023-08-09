@@ -1,6 +1,7 @@
 ## About
 * By [[Meta]] and [[Microsoft]]
 * Released in July 2023
+
 ### Details
 * 7, 13, and 70 billion parameters.
 * Trained on a dataset of 2 trillion tokens.
@@ -10,6 +11,11 @@
 * Commercial use permitted in products < 700 million monthly active users.
 * A form needs to be filled.
 * Model available from [[Hugging Face]]
+
+## Variants
+### LLaMA2.c
+* https://github.com/karpathy/llama2.c
+* Train the Llama 2 LLM architecture from scratch in PyTorch => Export the weights to a binary file => Load that into one ~simple 500-line C file that inferences the model.
 
 ### ONNX model
 * https://github.com/microsoft/Llama-2-Onnx
