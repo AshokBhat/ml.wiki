@@ -30,11 +30,10 @@ Source: https://caffe2.ai/docs/mobile-integration.html
 |TorchElastic | Scaling | For distributed training jobs to be executed in a fault-tolerant and elastic manner|
 
 ## Components
-### TorchInductor
-* Compiler for PyTorch models
-### TorchDyanmo 
-* Python-level JIT compiler for PyTorch
-* To make unmodified PyTorch programs faster by generating machine code from the Python bytecode.
+|Component|Domain|Description|
+|-|-|-|
+|TorchInductor | Compiler for PyTorch models |
+|TorchDyanmo |Python-level JIT compiler for PyTorch| To make unmodified PyTorch programs faster by generating machine code from the Python bytecode.
 
 ## Ecosystem
 |Partner | Details|
