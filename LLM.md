@@ -14,8 +14,8 @@
 * How are large language models trained?
 * What are the different tasks that large language models can be used for?
 * What are the advantages and disadvantages of large language models?
+
 ## See also
 * [[ChatGPT]]
 * [[BERT]]
-* [[GPT]]
-* [[LLAMA]]
+* [[GPT]] | [[LLAMA]] | [[LLAMA2]]
