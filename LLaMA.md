@@ -23,5 +23,12 @@
 ## Inference implementation in C++
 * [[LLaMa-cpp]]
 
+## Questions
+* What is the size of the LLaMA model?
+* What are the different tasks that the LLaMA model can be used for?
+* How does the LLaMA model compare to other large language models?
+* What are the advantages and disadvantages of the LLaMA model?
+* What are the potential applications of the LLaMA model?
+
 ## See also
 * [[GPT-4]] | [[LLaMA2]]
