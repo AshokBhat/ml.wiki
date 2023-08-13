@@ -29,6 +29,12 @@ Source: https://caffe2.ai/docs/mobile-integration.html
 |TorchText | [[NLP]] |Consists of data processing utilities and popular datasets for natural language processing|
 |TorchElastic | Scaling | For distributed training jobs to be executed in a fault-tolerant and elastic manner|
 
+## TorchInductor
+* What is TorchInductor?
+* How does TorchInductor work?
+* What are the benefits of using TorchInductor?
+* What are the limitations of TorchInductor?
+
 ## Ecosystem
 |Partner | Details|
 |-|-|
