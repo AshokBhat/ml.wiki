@@ -13,14 +13,6 @@
 |[[Google]] | BERT powers almost every single English-based query done on Google Search - 2020|
 |[[Microsoft]] | In `Bing` to improve the quality of search results since April 2019|
 
-## Applications
-* Text Classification: for tasks such as sentiment analysis, topic classification, intent recognition, and spam detection
-* Named Entity Recognition (NER): Identify and classify named entities like names of people, organizations, locations, and more within a given text. 
-* Question Answering
-* Text Summarization
-* Language Generation
-* Machine Reading Comprehension
-
 ## MobileBERT 
 * BERT has high latency and a large number of model parameters
 * MobileBERT is a thin version of BERT_LARGE
