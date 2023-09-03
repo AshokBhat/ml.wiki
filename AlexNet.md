@@ -1,20 +1,17 @@
 ## About 
 * A [[convolutional neural network|CNN]]
-* Winner - 2012 [[ILSVRC]] [[classification]] 
-* Used [[Convolutional Layer]], [[Pooling Layer]] and [[Fully Connected Layer]]
-* Used [[ReLU]] [[activation function]]s
+
+### Network
+![AlexNet CNN layers](http://jeremyjordan.me/content/images/2018/04/AlexNet-CNN-architecture-layers.png)
 
 ### Significance
+* Winner - 2012 [[ILSVRC]] [[classification]] 
 * First [[CNN]] to use [[GPU]]s for [[training]]. 
 * Introduced  [[ReLU]] [[activation function]] and  [[dropout]] [[regularization]].
-
 
 ### [[Accuracy]]
 * [[Top-1 Accuracy]]: 57.0%
 * [[Top-5 Accuracy]]: 80.3%
-
-### Network
-![AlexNet CNN layers](http://jeremyjordan.me/content/images/2018/04/AlexNet-CNN-architecture-layers.png)
 
 ### PyTorch model
 * https://github.com/pytorch/vision/blob/master/torchvision/models/alexnet.py
