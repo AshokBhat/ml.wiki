@@ -5,10 +5,9 @@
 * Used [[ReLU]] [[activation function]]s
 
 ### Significance
-Showed that
-* [[Depth]] of the [[model]] was essential for its high performance
-* Computationally expensive
-* Feasible due to the utilization of [[GPU]]s during [[training]]
+* First [[CNN]] to use [[GPU]]s for [[training]]. 
+* Introduced  [[ReLU]] [[activation function]] and  [[dropout]] [[regularization]].
+
 
 ### [[Accuracy]]
 * [[Top-1 Accuracy]]: 57.0%
