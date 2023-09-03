@@ -12,6 +12,8 @@
 |-|-|
 |[[Google]] | BERT powers almost every single English-based query done on Google Search - 2020|
 |[[Microsoft]] | In `Bing` to improve the quality of search results since April 2019|
+|IBM|IBM Watson Natural Language Understanding
+|AWS|Amazon Comprehend: A natural language processing service based on BERT
 
 ## MobileBERT 
 * BERT has high latency and a large number of model parameters
