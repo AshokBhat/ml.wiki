@@ -1,6 +1,5 @@
 ## About
-* Cloud computing and E-commerce giant.
-* Based of China
+* Cloud computing and E-commerce giant in China
 
 ## Models
 * [[Tongyi Wanxiang]]
