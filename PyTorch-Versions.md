@@ -5,12 +5,16 @@
 |Tip | Jul 23 | TBC | 2.7.3| |
 
 ### Future Releases
-|Version | Date | Notes| [[OpenBLAS]] | [[oneDNN]]| [[NumPy]]|
-|-|-|-|-|-|-|
-|2.1.0 |10/23?| ?|  | TBC| |
-
+|Minor Version | Release branch cut | Release date | First patch release date | Second patch release date| [[OpenBLAS]]  | [[oneDNN]]| [[NumPy]]|
+|-|-|-|-|-|-|-|-|
+|2.1 | Aug 2023 | Oct 2023 | Nov 2023 | Dec 2023|-|-|-|
+|2.2 | Dec 2023 | Jan 2024 | Feb 2024 | Mar 2024|-|-|-|
+|2.3 | Mar 2024 | Apr 2024 | May 2024 | Jun 2024|-|-|-|
+|2.4 | May 2024 | Jul 2024 | Aug 2024 | Sep 2024|-|-|-|
+|2.5 | Aug 2024 | Oct 2024 | Nov 2024 | Dec 2024|-|-|-|
 
 * Release milestones - https://github.com/pytorch/pytorch/milestones
+* Release cadence - https://github.com/pytorch/pytorch/blob/main/RELEASE.md#release-cadence
 
 ### Past releases
 |Version | Date | Notes| [[OpenBLAS]] | [[oneDNN]]| [[NumPy]]|
