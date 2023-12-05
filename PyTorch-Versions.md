@@ -7,7 +7,6 @@
 ### Future Releases
 |Minor Version | Release branch cut | Release date | First patch release date | Second patch release date| [[OpenBLAS]]  | [[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|-|-|-|
-|2.1 | Aug 2023 | Oct 2023 | Nov 2023 | Dec 2023|-|-|-|
 |2.2 | Dec 2023 | Jan 2024 | Feb 2024 | Mar 2024|-|-|-|
 |2.3 | Mar 2024 | Apr 2024 | May 2024 | Jun 2024|-|-|-|
 |2.4 | May 2024 | Jul 2024 | Aug 2024 | Sep 2024|-|-|-|
@@ -19,6 +18,7 @@
 ### Past releases
 |Version | Date | Notes| [[OpenBLAS]] | [[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|-|
+|2.1| 08/23 ||  || |
 |2.0| 03/23 ||  |2.7.3| |
 |1.13.0| 10/22 ||  |2.6.0| |
 |1.12.0| 06/22 |Channel Last support|  |2.6.0| |
