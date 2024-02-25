@@ -7,7 +7,7 @@
 
 ## Highlights
 - Extension of text input to [[multimodal]] signals
-- Stronger capacities in solving complex tasks
+- Stronger capacity to solve complex tasks
 - Large performance improvement on evaluation tasks
 - Superior performance compared to prior [[GPT]] models
 - Safer response to malicious or provocative queries
