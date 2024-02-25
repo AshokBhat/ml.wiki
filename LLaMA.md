@@ -6,7 +6,7 @@
 *  7 billion to 65 billion parameters
 
 ## Performance vs other LLMs
-* 13B model outperforms much larger [[GPT-3]]
+* 13B model outperforms much larger [[GPT-3]] (175B model)
 * 65B competitive with [[state-of-the-art]] models such as [[PaLM]] and [[Chinchilla]]
 
 ## Training data
