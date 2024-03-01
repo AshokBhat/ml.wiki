@@ -1,7 +1,7 @@
 ## Description
 * New runtime aimed to replace the existing TensorFlow runtime. 
 * Responsible for efficient execution of kernels – low-level device-specific primitives – on target hardware. 
-* Last update in Feb 2022 via blog. No update since then.
+* **Last update in Feb 2022** via blog. **No update since then**.
 
 ### Device support (as of 2022)
 * CPU - yes
@@ -23,5 +23,5 @@
 * [[TensorFlow]] 
 * [[TVM]]
 * [[MLIR]]
-* [[OneDNN]] | [[Eigen]]
+* [[oneDNN]] | [[Eigen]]
 * [[IREE]]
