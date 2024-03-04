@@ -3,10 +3,17 @@
 * Free and Open source - Modified BSD license. 
 * Primary developer: [[Meta]]
 * Interface: [[Python]] interface (polished and primary focus), C++ frontend
-* 90 day release cycle (major releases)
+* 90-day release cycle (major releases)
 
 ## Versions
 See [[PyTorch Versions]]
+
+## Modes
+|Mode|Work|
+|-|-|
+|Eager mode|Default execution mode. <br> Operations are executed immediately. <br> Allows for dynamic computation graphs and easy debugging.|
+|FX Graph mode|Stands for "Function Exchange Graph" <br> IR used for optimizing and transforming PyTorch models. <br> Enables better performance and serialization. <br> Particularly useful for quantization and deployment tasks|
+
 
 ## Backend libraries
 |Library|Features|Performance on x86|Performance on Arm|
