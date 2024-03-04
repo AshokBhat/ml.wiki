@@ -14,7 +14,12 @@ See [[PyTorch Versions]]
 |Eager mode|Default execution mode. <br> Operations are executed immediately. <br> Allows for dynamic computation graphs <br> Easy debugging.|
 |Graph mode|FX Graph ("Function Exchange Graph") mode <br> Operators are first synthesized into a graph, which will then be compiled and executed as a whole. <br> Typically delivers higher performance and hence is heavily used in production. <br> Useful for quantization tasks|
 
-
+## Feature level
+|Feature|Desc|Backwards Compatibility| Future |
+|-|-|-|-|
+|Stable||Yes|Yes|
+|Beta |(previously Experimental)| No|Aim to become Stable|
+|Prototype| (previously Nightlies)|No|Collect feedback, Fail fast|
 
 ## Backend libraries
 |Library|Features|Performance on x86|Performance on Arm|
