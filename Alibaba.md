@@ -3,6 +3,7 @@
 
 ## Models
 * [[Tongyi Wanxiang]]
+* [[Qwen]]
 
 ## See also
 * [[Amazon]] | [[Google]] | [[Microsoft]] | [[Alibaba]]
