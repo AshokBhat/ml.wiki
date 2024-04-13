@@ -10,5 +10,5 @@
 * Converted from [[PyTorch]] to GGUF for use in [[GGML]].
 
 ## See also 
-* [[GGML]] | [[LLaMA.cpp]]
+* [[GGML]] | [[LLaMa.cpp]]
 
