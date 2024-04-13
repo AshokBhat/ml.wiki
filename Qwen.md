@@ -8,7 +8,7 @@
 | **Qwen-72B**  | 72 billion      | Multilingual capabilities, agent tasks                  | -              |
 
 ## Qwen 1.5 
-Qwen1.5 is the improved version of Qwen, the large language model series developed by Alibaba Cloud.
+Qwen1.5 is the improved version of Qwen, the large language model series developed by [[Alibaba]] Cloud.
 
 * Qwen/Qwen1.5-0.5B
 * Qwen/Qwen1.5-0.5B-Chat
