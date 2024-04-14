@@ -1,5 +1,5 @@
 ## About
-* GGML ([[Georgi Gerganov]] Machine Learning)
+* GGML (Georgi Gerganov Machine Learning)
 * C Library
 * Suited for handling large models on standard hardware (CPUs)
 
