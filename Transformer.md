@@ -1,9 +1,9 @@
 ## About
-* [[Deep learning]] [[model]]
+* [[Deep learning]] [[model]] architecture
 * For handling sequential data
 * Introduced in 2017 in the field of [[NLP]]
 
-### vs [[RNN]]
+### Benefits vs [[RNN]]
 * Does not require in-order processing of sequential data
 * Higher parallelization than RNNs
 * Reduced training time
