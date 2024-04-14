@@ -34,6 +34,9 @@ Source: https://blog.tensorflow.org/2022/02/tfrt-progress-update.html
 ## ML hardware
 * [[TPU]]
 
+## ML models
+* [[BERT]] [[T5]] 
+
 ## See also
 * [[Google]] | [[Meta]] | [[Amazon]] | [[Microsoft]] | [[Apple]]
 * [[Intel]] | [[Arm]] | [[AMD]]
