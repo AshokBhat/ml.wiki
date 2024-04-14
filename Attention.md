@@ -10,6 +10,49 @@
 * Higher computational cost
 * Interpretability:  Understanding how attention models arrive at their decisions can be difficult. 
 
+### Sequence
+       +-----------------+
+       |    Input Data   |
+       |  (Sequence of   |
+       |     Vectors)    |
+       +-----------------+
+                  |
+                  |  Embedding
+                  v
+         +------------------+
+         | Query, Key, Value|  
+         |  Computation     |
+         +------------------+
+                  |
+                  |  Similarity Scores
+                  v
+         +------------------+
+         | Similarity Score | 
+         |    Calculation   |
+         +------------------+
+                  |
+                  |  Attention Weights
+                  v
+         +------------------+
+         |  Softmax Function| 
+         |   (Normalization)|
+         +------------------+
+                  |
+                  |  Weighted Sum
+                  v
+         +------------------+
+         |  Weighted Sum of | 
+         |     Values       |
+         +------------------+
+                  |
+                  |  Integration
+                  v
+         +------------------+
+         |  Final Context   | 
+         |    Vector        |
+         +------------------+
+
+
 ## FAQ
 * What is an attention model?
 * How does attention work?
