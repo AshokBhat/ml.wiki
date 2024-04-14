@@ -10,4 +10,5 @@
 
 
 ## See also
-* [[LLama]] | [[Mistral]] | [[Qwen]]
+* [[LLama]] | [[Mistral]] | [[Qwen]] 
+* [[Gemini]] | [[GPT-4]]
