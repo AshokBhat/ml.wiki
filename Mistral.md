@@ -22,5 +22,9 @@
 | Mixtral-8x7B-v0.1                | Base model pre-trained to predict the next token on internet-scale data.  |
 | Mixtral-8x7B-Instruct-v0.1       | Instruction tuned model optimized for chat purposes|
 
+### Performance
+* Outperforms [[Llama2]] 70B on most benchmarks with 6x faster inference.
+* Matches or outperforms GPT3.5 on most standard benchmarks.
+
 ## See also
 * [[OpenAI]] | [[Google]] | [[Microsoft]] | [[Meta]]
