@@ -1,6 +1,6 @@
 ## About
 * Generative [[Pre-trained]] [[Transformer]] version 3 (GPT-3)
-* Large Language Model (LLM) launched by [[OpenAI]] in 2020.
+* Large Language Model ([[LLM]]) launched by [[OpenAI]] in 2020.
 
 ## Characteristics
 * 175 billion [[parameter]]s
