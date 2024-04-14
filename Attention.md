@@ -6,6 +6,10 @@
 * Similar to humans, attention models focus on a specific bit of complex input before trying to understand the rest.
 * Once a specific bit is reasonably understood, the focus shifts to the other parts to gain the big picture.
 
+### Limitations
+* Higher computational cost
+* Interpretability:  Understanding how attention models arrive at their decisions can be difficult. 
+
 ## FAQ
 * What is an attention model?
 * How does attention work?
