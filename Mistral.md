@@ -1,10 +1,9 @@
 ## About
 * Mistral AI, a French company 
 * Founded in April 2023, by former employees of Meta Platforms and Google DeepMind
+* Has released open source models (Apache 2.0 license)
 
 ## Models
-* Apache 2.0 license
-
 | Model | Size | Release date | Details |
 |-|-|-|-|
 | Mistral-7B|7B| Sep 23 | First model family from mistral.ai|
