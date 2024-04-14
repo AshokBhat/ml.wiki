@@ -2,30 +2,24 @@
 * Bidirectional Encoder Representations from [[Transformer]]s (BERT)
 * for [[Natural Language Processing]] (NLP) pre-training
 * Open-sourced in 2018 by [[Google]]
-* BERT uses a self-[[attention]] mechanism to learn the relationship between different words in a sentence
+* Uses self-[[attention]] mechanism to learn the relationship between different words in a sentence
 
 ## Quote
 > 'BERT is a substantial breakthrough and has helped researchers and data engineers across the industry achieve state-of-art results in many NLP tasks' - AWS blog
 
-## Deployments
-|Company|Deployment|
-|-|-|
-|[[Google]] | BERT powers almost every single English-based query done on Google Search - 2020|
-|[[Microsoft]] | In `Bing` to improve the quality of search results since April 2019|
-|IBM|IBM Watson Natural Language Understanding
-|AWS|Amazon Comprehend: A natural language processing service based on BERT
-
 ## MobileBERT 
-* BERT has high latency and a large number of model parameters
-* MobileBERT is a thin version of BERT_LARGE
+* Lightweight version of BERT designed for mobile devices
+* Fewer parameters, faster inference
+* Lower accuracy compared to BERT
+* Ideal for mobile applications where efficiency is crucial
 
 ## DistilBERT
 | Aspect          | BERT                                     | DistilBERT                                     |
 |-----------------|------------------------------------------|------------------------------------------------|
 | Model Size      | Larger (e.g., BERT-base has 110M params) | Smaller (e.g., around 66M params)              |
-| Training Process| Pre-training + Fine-tuning                | Pre-training + Distillation                    |
+| Training Process| Pre-training + [[Fine-tuning]]           | Pre-training + Distillation                    |
 | Performance     | High performance on NLP tasks            | Slightly lower performance compared to BERT    |
-| Inference Speed | Slower due to larger model size           | Faster due to smaller model size               |
+| Inference Speed | Slower due to larger model size          | Faster due to smaller model size               |
 
 ## FAQ
 * What is [[BERT]] useful for?
