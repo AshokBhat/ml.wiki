@@ -2,27 +2,22 @@
 * Mistral AI, a French company 
 * Founded in April 2023, by former employees of Meta Platforms and Google DeepMind
 
-## Mistral-7B
-* Launched in Sep 2023
-* Apache 2.0 license.
+## Models
+* Apache 2.0 license
+
+| Model | Size | Release date | Details |
+|-|-|-|-|
+| Mistral-7B|7B| Sep 23 | First model family from mistral.ai|
+| Mixtral-8x7B|12B active| Dec 23 | Sparse [[Mixture-of-Experts]] model |
+
 ### Variants
 | Model Name                     | Description                                                           |
 |--------------------------------|------------------------------------------------------------------------|
-| Mistral-7B-v0.1                | Base model pre-trained to predict the next token on internet-scale data.  |
-| Mistral-7B-Instruct-v0.1       | Instruction tuned model optimized for chat purposes|
-| Mistral-7B-Instruct-v0.2       | Improved instruction tuned model, building upon v0.1.   |
+| <>-v0.1                | Base model  |
+| <>-Instruct-v0.1       | Instruction-tuned model optimized for chat purposes|
+| <>-Instruct-v0.2       | Improved instruction-tuned model, building upon v0.1.   |
 
-## Mixtral-8x7B 
-* Second LLM released by mistral.ai in Dec 2023
-* A high quality Sparse [[Mixture-of-Experts]]
-* Apache 2.0 license.
-### Variants
-| Model Name                     | Description                                                           |
-|--------------------------------|------------------------------------------------------------------------|
-| Mixtral-8x7B-v0.1                | Base model pre-trained to predict the next token on internet-scale data.  |
-| Mixtral-8x7B-Instruct-v0.1       | Instruction tuned model optimized for chat purposes|
-
-### Performance
+### Mixtral-8x7B  Performance
 * Outperforms [[Llama2]] 70B on most benchmarks with 6x faster inference.
 * Matches or outperforms GPT3.5 on most standard benchmarks.
 
