@@ -1,8 +1,6 @@
 ## About
 * Generative [[Pre-trained]] [[Transformer]] version 4 (GPT-4)
-* Autoregressive language model
-* Fourth in a series of autocomplete tools designed by [[OpenAI]]
-* Released in March 2023
+* Released in March 2023 by [[OpenAI]]
 * Rumored to have one trillion parameters ( 6x parameters of [[GPT-3]])
 
 ## Highlights
