@@ -10,7 +10,7 @@
 * Higher computational cost
 * Interpretability:  Understanding how attention models arrive at their decisions can be difficult. 
 
-### Sequence
+### Steps involved in an attention mechanism
        +-----------------+
        |    Input Data   |
        |  (Sequence of   |
