@@ -4,6 +4,7 @@
 
 ## Model sizes
 *  7 billion to 65 billion parameters
+
 | **Model Size** | **Description** | **Use Case** |
 |----------------|-----------------|--------------|
 | **7 billion parameters** | Pretrained and fine-tuned generative text model | Suitable for various natural language generation tasks |
@@ -17,7 +18,7 @@
 * Trained on 1.4 trillion [[token]]s, drawn from publicly available data sources
 
 ## Inference implementation in C++
-* [[LLaMa-cpp]]
+* [[LLaMa.cpp]]
 
 ## Questions
 * What is the size of the LLaMA model?
