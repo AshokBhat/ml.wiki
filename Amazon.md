@@ -3,7 +3,7 @@
 
 ### ML related
 * ML hardware : [[AWS Inferentia]] | [[AWS Trainium]]
-* ML services : [[AWS Sagemaker]]
+* ML services : [[AWS Sagemaker]], [[Amazon Bedrock]]
 
 ## See also
 * [[Google]] | [[Meta]] | [[Amazon]] | [[Microsoft]] | [[Apple]]
