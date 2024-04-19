@@ -30,4 +30,4 @@ Llama2-chat-hf | Conversation | Yes
 
 ## See also
 * [[GPT-4]]
-* [[LLaMA]]
+* [[LLaMA]] | [[LLaMA3]]
