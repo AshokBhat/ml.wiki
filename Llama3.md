@@ -14,4 +14,4 @@
 |[Meta-Llama-3-70b-instruct](https://huggingface.co/meta-llama/Meta-Llama-3-70B-instruct)| Instruct fine-tuned version of the base 70b model
 
 ## See also
-* [[LLaMa2]] | [[LLaMa]]
+* [[Llama2]] | [[Llama]]
