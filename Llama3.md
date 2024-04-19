@@ -6,6 +6,7 @@
 | Variants| Base (pre-trained) and instruct-tuned versions
 | New tokenizer| Vocabulary size 128,256 (from 32K tokens in LLaMa2).
 | Trained data| 15T token of data (~7x more than LLama2)
+| Context length|8K (2x more than LLama2)
 
 ## HF variants
 | Model | Description|
