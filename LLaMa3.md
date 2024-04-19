@@ -1,4 +1,9 @@
 ## About
+* Release: April, 2024
+* Two sizes: 8B and 70B parameters
+* Variants: Base (pre-trained) and instruct-tuned versions
+* New tokenizer: vocabulary size is 128,256 (from 32K tokens in LLaMa2).
+* Trained on 15 trillion tokens (~8x more than LLama2)
 
 ## HF variants
 | Model | Description|
