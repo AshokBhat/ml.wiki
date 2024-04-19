@@ -17,4 +17,4 @@
 * What are the potential applications of the LLaMA model?
 
 ## See also
-* [[GPT-4]] | [[LLaMA2]]
+* [[GPT-4]] | [[LLaMa2]] | [[LLaMa3]]
