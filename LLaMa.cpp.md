@@ -9,7 +9,7 @@
 | M2 Macbook Pro | 7B model | 16 token/second
 | 4GB Raspberry Pi | 7B model | 0.1 token/second.
 
-## vs Olama
+## vs [[Olama]]
 | Feature | Llama.cpp | Ollama |
 |---------|-----------|--------|
 | **Introduction** | An open-source, lightweight, and efficient implementation of the LLaMA language model developed by Meta | An optimized version of Llama.cpp, focusing on performance and efficiency |
