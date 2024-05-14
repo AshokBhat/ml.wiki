@@ -9,6 +9,19 @@
 | M2 Macbook Pro | 7B model | 16 token/second
 | 4GB Raspberry Pi | 7B model | 0.1 token/second.
 
+## vs Olama
+| Feature | Llama.cpp | Ollama |
+|---------|-----------|--------|
+| **Introduction** | An open-source, lightweight, and efficient implementation of the LLaMA language model developed by Meta | An optimized version of Llama.cpp, focusing on performance and efficiency |
+| **Creator** | Georgi Gerganov | Jeffrey Morgan |
+| **Release Date** | March 2023 | July 2023 |
+| **Primary Goal** | To provide faster inference and lower memory usage compared to the original Python implementation | To further optimize the performance and efficiency of Llama.cpp |
+| **Hardware Compatibility** | Runs on consumer-grade hardware without high-end GPUs or specialized hardware | Similar to Llama.cpp, with additional optimizations for consumer-grade hardware |
+| **Optimization Techniques** | Uses quantization techniques to reduce model size and memory footprint | Improved matrix multiplication, better caching and memory management, optimized data structures and algorithms |
+| **Model Support** | Initially started with Meta’s LLaMA, now supports 37 models | Built on Llama.cpp, maintains compatibility with it |
+| **Unique Features** | Popular among developers for experimenting on resource-constrained devices | Introduces Modelfiles similar to Dockerfiles, automatic model loading/unloading |
+| **Community and Contributions** | Grown by hundreds of contributors | Actively developed, inspired tools like localllm, lmstudio |
+
 ## vs PyTorch
 | Feature | PyTorch | LLama.cpp |
 |---------|---------|-----------|
