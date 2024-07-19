@@ -1,10 +1,14 @@
 ## About
 * Llama (Large Language Model Meta AI)
 * [[LLM]] Foundation Model by [[Meta]] 
-* Release: Feb 2023
-* Size: 7B, 13B, 65B
-* Performance: 13B model outperforms much larger [[GPT-3]] (175B model)
-* Trained on 1.4 trillion [[token]]s, drawn from publicly available data sources
+
+## History
+Name | Release date | Parameters | Training cost (petaFLOP-day) | Context length | Corpus size | Commercial viability?
+-- | -- | -- | -- | -- | -- | --
+LLaMA | February 24, 2023 | 7B <br>13B<br>33B<br>65B | 6,300 | 2048 | 1–1.4T | No
+Llama 2 | July 18, 2023 | 7B<br>13B<br>70B | 21,000 | 4096 | 2T | Yes
+Code Llama | August 24, 2023 | 7B<br>13B<br>33B<br>70B |  
+Llama 3 | April 18, 2024 | 8B<br>70B<br>400B+ (unreleased) | 100,000 | 8192 | 15T| Yes
 
 ## Inference implementation in C++
 * [[Llama.cpp]]
