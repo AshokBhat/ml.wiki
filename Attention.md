@@ -3,12 +3,12 @@
 * Allows models to focus on specific bits of the complex input before understanding the whole picture
 
 ### How do they work?
-* Similar to humans, attention models focus on a specific bit of complex input before trying to understand the rest.
-* Once a specific bit is reasonably understood, the focus shifts to the other parts to gain the big picture.
+* Attention models, like humans, focus on one part of complex input first.
+* Once that part is understood, they move on to the rest to get the whole picture
 
 ### Limitations
 * Higher computational cost
-* Interpretability:  Understanding how attention models arrive at their decisions can be difficult. 
+* Interpretability: It's hard to understand how attention models make their decisions
 
 ### Steps involved in an attention mechanism
        +-----------------+
