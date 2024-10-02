@@ -12,4 +12,4 @@ Llama 2   | Jul, 23 | 7B,13B,70B | 4K | 2T | Yes
 Llama     | Feb, 23 | 7B,13B,33B,65B | 2K | 1–1.4T | No
 
 ## See also
-* [[GPT-4]] | [[Llama2]] | [[Llama3]]
+* [[GPT-4]]
