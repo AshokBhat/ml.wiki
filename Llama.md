@@ -5,7 +5,7 @@
 ## Models
 Name | Release date | Parameters | Context length | Corpus size | Commercial viability?
 -- | -- | -- | -- | -- | --
-Llama 3.2 | Sep, 24 | 1B,3B,11B,90B | | |
+Llama 3.2 | Sep, 24 | 1B,3B,11B,90B | 128K | | Yes
 Llama 3.1 | Jul, 24 | 8B,70B,405B | 128K| >15T| Yes
 Llama 3   | Apr, 24 | 8B,70B | 8K| 15T| Yes
 Llama 2   | Jul, 23 | 7B,13B,70B | 4K | 2T | Yes
