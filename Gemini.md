@@ -1,5 +1,5 @@
 ## About
-* [[Multimodal]] [[LLM]]s family
+* [[Multimodal]] [[LLM]] family
 * By [[Google]]
 * Comprising Gemini Ultra, Gemini Pro, and Gemini Nano
 * Announced on Dec 23
