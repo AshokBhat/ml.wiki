@@ -1,5 +1,6 @@
 ## About
-* A family of [[multimodal]] LLMs by [[Google]].
+* [[multimodal]] LLMs family
+* By [[Google]]
 * Successor to LaMDA and [[PaLM]] 2
 * Comprising Gemini Ultra, Gemini Pro, and Gemini Nano
 * Announced on Dec 23
