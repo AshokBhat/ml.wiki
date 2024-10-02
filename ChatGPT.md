@@ -1,5 +1,5 @@
 ## About
-* AI chatbot developed by [[OpenAI]]
+* [[OpenAI]]'s AI chatbot
 * Launched on November 30, 2022
 * Based on GPT 3.5
 * Used [[RLHF]] to finetune.
