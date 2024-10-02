@@ -3,23 +3,13 @@
 * [[LLM]] Foundation Model by [[Meta]] 
 
 ## Models
-Name | Release date | Parameters | Training cost (petaFLOP-day) | Context length | Corpus size | Commercial viability?
--- | -- | -- | -- | -- | -- | --
-Llama 3.1 | Jul 23, 2024 | 8B<br>70B<br>405B |? | 128K| >15T| Yes
-Llama 3 | Apr 18, 2024 | 8B<br>70B | 100,000 | 8K| 15T| Yes
-Llama 2 | Jul 18, 2023 | 7B<br>13B<br>70B | 21,000 | 4K | 2T | Yes
-Code Llama | Aug 24, 2023 | 7B<br>13B<br>33B<br>70B |  
-LLaMA | Feb 24, 2023 | 7B <br>13B<br>33B<br>65B | 6,300 | 2K | 1–1.4T | No
-
-## Inference implementation in C++
-* [[Llama.cpp]]
-
-## Questions
-* What is the size of the Llama model?
-* What are the different tasks that the Llama model can be used for?
-* How does the LLaMA model compare to other large language models?
-* What are the advantages and disadvantages of the Llama model?
-* What are the potential applications of the Llama model?
+Name | Release date | Parameters | Context length | Corpus size | Commercial viability?
+-- | -- | -- | -- | -- | --
+Llama 3.2 | Sep, 24 |  | | |
+Llama 3.1 | Jul, 24 | 8B,70B,405B | 128K| >15T| Yes
+Llama 3   | Apr, 24 | 8B,70B | 8K| 15T| Yes
+Llama 2   | Jul, 23 | 7B,13B,70B | 4K | 2T | Yes
+Llama     | Feb, 23 | 7B,13B,33B,65B | 2K | 1–1.4T | No
 
 ## See also
 * [[GPT-4]] | [[Llama2]] | [[Llama3]]
