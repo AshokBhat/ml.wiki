@@ -20,7 +20,7 @@
 ## Arm support
 |PyPi Package | arm64 (Apple M1) | aarch64 | Notes
 |-|-|-|-|
-|jaxlib|✔️|Missing|
+|jaxlib|✔️|✔️|
 |jax|NA|NA| Not architecture-specific 
 
 ## See also
