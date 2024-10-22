@@ -16,6 +16,5 @@
 * What are the advantages and disadvantages of large language models?
 
 ## See also
-* [[ChatGPT]]
-* [[BERT]]
-* [[GPT]] | [[LLAMA]] | [[LLAMA2]]
+* [[GPT]] | [[ChatGPT]]
+* [[LLAMA]]
