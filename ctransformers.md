@@ -6,7 +6,6 @@
 * Performance Optimized for CPU and GPU usage.
 * Supports quantization
 * Easy Integration: Compatible with libraries like [[LangChain]].
-* Flexible Usage: Load and run models easily.
 
 # Installation
 * `pip install ctransformers`
