@@ -14,4 +14,4 @@
 * Eliminates the need for extra configuration files, simplifying the deployment process.
 
 ## See also
-* [[llama.cpp]]
+* [[llama.cpp]] | [[GGUF]]
