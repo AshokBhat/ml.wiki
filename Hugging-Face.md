@@ -1,12 +1,17 @@
 ## About
 * Goal: Become `GitHub of machine learning`
 * ML model hub and community - Contains models
-* $2 billion valuation (as of May 22)
-* $161 million raised (as of May 22)
+* $4.5 billion valuation (as of Aug 23)
+* $396 million raised (as of Aug 22)
+
+## Core offerings
+* Transformers Library: Free NLP library
+* Hugging Face Hub: A platform for sharing and collaborating on machine learning models, which hosts over 500,000 user-contributed models.
 
 ## Business model
-* Provide platforms and services for ML users
-* Inference and training on the cloud
+* Cloud based services
+* Subscription plans
+* Bespoke AI solutions for Enterprise 
 
 ## Transformers
 * Transformers: [[State-of-the-art]] [[Natural Language Processing]] for [[Pytorch]] and [[TensorFlow]] 2.0.
