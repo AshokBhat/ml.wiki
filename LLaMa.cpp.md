@@ -1,6 +1,7 @@
 ## About
 * [[LLaMa]] inference code in C++.
 * Allows running [[LLaMa]] locally on variety of hardware
+* Uses [[GGML]] library to perform efficient inference of large language models ([[LLM]]s).
 
 ## Performance
 |Device| Model| Performance|
@@ -10,7 +11,7 @@
 | 4GB Raspberry Pi | 7B model | 0.1 token/second.
 
 ## See also
-* [[LLaMa]]
+* [[LLaMa]] | [[GGML]]
 
 
 
