@@ -1,5 +1,4 @@
-## About
-* Large language model (LLM)
+## Large language model (LLM)
 * Excels at a wide range of tasks
 * [[Parameter]] count - Order of billions or more.
 * More resources (data, parameter size, computing power) devoted to them, better/more things they can do.
