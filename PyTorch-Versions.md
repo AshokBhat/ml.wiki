@@ -10,7 +10,8 @@
 |2.2 | Dec 2023 | Jan 2024 | Feb 2024 | Mar 2024|-|-|-|
 |2.3 | Mar 2024 | Apr 2024 | May 2024 | Jun 2024|-|-|-|
 |2.4 | May 2024 | Jul 2024 | Aug 2024 | Sep 2024|-|-|-|
-|2.5 | Aug 2024 | Oct 2024 | Nov 2024 | Dec 2024|-|-|-|
+|2.5 | Aug 2024 | Oct 2024 | Nov 2024 | Dec 2024|-|v3.5.x|-|
+|2.6 | Dec 2024 |  |  ||-|v3.6.x|-|
 
 * Release milestones - https://github.com/pytorch/pytorch/milestones
 * Release cadence - https://github.com/pytorch/pytorch/blob/main/RELEASE.md#release-cadence
