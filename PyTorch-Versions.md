@@ -2,15 +2,11 @@
 ### Master 
 |Version | Date | [[OpenBLAS]]  | [[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|
-|Tip | Jul 23 | TBC | 2.7.3| |
+|Tip | Dec 24 | TBC | 3.5.x| |
 
 ### Future Releases
 |Minor Version | Release branch cut | Release date | First patch release date | Second patch release date| [[OpenBLAS]]  | [[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|-|-|-|
-|2.2 | Dec 2023 | Jan 2024 | Feb 2024 | Mar 2024|-|-|-|
-|2.3 | Mar 2024 | Apr 2024 | May 2024 | Jun 2024|-|-|-|
-|2.4 | May 2024 | Jul 2024 | Aug 2024 | Sep 2024|-|-|-|
-|2.5 | Aug 2024 | Oct 2024 | Nov 2024 | Dec 2024|-|v3.5.x|-|
 |2.6 | Dec 2024 |  |  ||-|v3.6.x|-|
 
 * Release milestones - https://github.com/pytorch/pytorch/milestones
@@ -19,8 +15,12 @@
 ### Past releases
 |Version | Date | Notes| [[OpenBLAS]] | [[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|-|
-|2.1| 08/23 ||  || |
-|2.0| 03/23 ||  |2.7.3| |
+|2.5.0|  ||  || |
+|2.4.0|  ||  || |
+|2.3.0|  ||  || |
+|2.2.0|  ||  || |
+|2.1.0| 08/23 ||  || |
+|2.0.0| 03/23 ||  |2.7.3| |
 |1.13.0| 10/22 ||  |2.6.0| |
 |1.12.0| 06/22 |Channel Last support|  |2.6.0| |
 |1.11.0| 03/22 |-|  |2.5.2 | |
