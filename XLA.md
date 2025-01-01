@@ -7,9 +7,6 @@
 ## StableHLO
 * https://github.com/openxla/stablehlo
 
-## XLA Runtime
-* https://github.com/tensorflow/tensorflow/tree/master/tensorflow/compiler/xla/runtime
-
 ## Framework support
 |Framework | Description|
 |-|-|
