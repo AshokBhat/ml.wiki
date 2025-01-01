@@ -2,7 +2,6 @@
 * [[Python]] library for [[machine learning]] research
 * API similar to [[NumPy]] and [[SciPy]]
 * Uses [[XLA]] to compile and run your programs on [[GPU]]s and [[TPU]]s
-* [[Google]] research project, not an official Google product.
 
 ## Positioning
 * `NumPy on the CPU, GPU, and TPU`
