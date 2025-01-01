@@ -22,6 +22,14 @@
 |jaxlib|✔️|✔️|
 |jax|NA|NA| Not architecture-specific 
 
+## Examples
+`
+import jax.numpy as jnp
+array = jnp.array([1, 2, 3])
+squared_array = jnp.square(array)
+print("Squared array:", squared_array)
+`
+
 ## See also
 * [[TensorFlow]]
 * [[PyTorch]]
