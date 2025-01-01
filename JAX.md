@@ -22,13 +22,15 @@
 |jaxlib|✔️|✔️|
 |jax|NA|NA| Not architecture-specific 
 
-## Examples
-`
+## Example - Create an array and square its elements
+<pre>
 import jax.numpy as jnp
 array = jnp.array([1, 2, 3])
 squared_array = jnp.square(array)
 print("Squared array:", squared_array)
-`
+</pre>
+
+Output will be `Squared array: [1 4 9]`
 
 ## See also
 * [[TensorFlow]]
