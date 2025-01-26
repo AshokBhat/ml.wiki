@@ -13,3 +13,4 @@
 
 ## See also
 * [[GPT-2]] | [[GPT-3]] | [[GPT-4]]
+* [[DeepSeek]]
