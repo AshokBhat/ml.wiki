@@ -1,6 +1,5 @@
 ## About
-* For-profit AI organization, based in SFO
-* Investors: [[Microsoft]], Elon Musk
+* AI organization, based in SFO
 
 ## Models
 * [[ChatGPT]]
