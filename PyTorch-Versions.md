@@ -2,12 +2,12 @@
 ### Master 
 |Version | Date | [[OpenBLAS]]  | [[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|
-|Tip | Dec 24 | TBC | 3.5.x| |
+|Tip | Apr 25 | TBC | TBC | TBC |
 
 ### Future Releases
 |Minor Version | Release branch cut | Release date | First patch release date | Second patch release date| [[OpenBLAS]]  | [[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|-|-|-|
-|2.6 | Dec 2024 |  |  ||-|v3.6.x|-|
+|2.7 | Mar 2025 | Apr 2025 | TBC | TBC | TBC | TBC | TBC |
 
 * Release milestones - https://github.com/pytorch/pytorch/milestones
 * Release cadence - https://github.com/pytorch/pytorch/blob/main/RELEASE.md#release-cadence
@@ -15,9 +15,10 @@
 ### Past releases
 |Version | Date | Notes| [[OpenBLAS]] | [[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|-|
-|2.5.0|  ||  || |
-|2.4.0|  ||  || |
-|2.3.0|  ||  || |
+|2.6.0| Jan 29, 2025 |Python 3.13 support, FP16 on X86 CPUs| TBC | TBC | TBC |
+|2.5.0| Dec 9, 2024 |CuDNN SDPA backend, regional compilation| TBC | TBC | TBC |
+|2.4.0| Jul 24, 2024 |Python 3.12 support, libuv TCPStore| TBC | TBC | TBC |
+|2.3.0| Apr 24, 2024 |User-defined Triton kernels, Tensor Parallelism| TBC | TBC | TBC |
 |2.2.0|  ||  || |
 |2.1.0| 08/23 ||  || |
 |2.0.0| 03/23 ||  |2.7.3| |
