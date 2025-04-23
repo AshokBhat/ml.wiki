@@ -8,6 +8,10 @@
 |Minor Version | Release branch cut | Release date | First patch release date | Second patch release date| [[OpenBLAS]]  | [[oneDNN]]| [[NumPy]]|
 |-|-|-|-|-|-|-|-|
 |2.7 | Mar 2025 | Apr 2025 | TBC | TBC | TBC | TBC | TBC |
+|2.8 | Jun 2025 | Jul 2025 | (Aug 2025) | (Sep 2025)|
+|2.9 | Aug 2025 | Oct 2025 | (Nov 2025) | (Dec 2025)|
+|2.10 | Dec 2025 | Jan 2026 | (Feb 2026) | (Mar 2026)|
+|2.11 | Mar 2026 | Apr 2026 | (Jun 2026) | (Jul 2026)|
 
 * Release milestones - https://github.com/pytorch/pytorch/milestones
 * Release cadence - https://github.com/pytorch/pytorch/blob/main/RELEASE.md#release-cadence
