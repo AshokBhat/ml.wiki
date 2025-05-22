@@ -16,11 +16,11 @@
 
 
 ## MLPerf numbers (DLRMv2 99.99)
-|Version| Hardware | CPU | Cores | Offline(samples/s)|Server (samples/s)|
-|-|-|-|-|-|-|
-|5.0|1 Node, 2 socket, GR|Xeon 6787P|86 |12397|11788|
-|5.0|1 Node, 2 socket, GR|Xeon 6980P|128 |18686|18117|
-|4.1|1 Node, 2 socket, EMR|Xeon 8592+|64 |9830|9101|
-
+|Version| Hardware | Software| CPU | Cores | Offline(samples/s)|Server (samples/s)|
+|-|-|-|-|-|-|-|
+|5.0|1 Node, 2 socket, GR|PyTorch|Xeon 6787P|86 |12397|11788|
+|5.0|1 Node, 2 socket, GR|PyTorch|Xeon 6980P|128 |18686|18117|
+|4.1|1 Node, 2 socket, EMR|PyTorch|Xeon 8592+|64 |9830|9101|
+|5.0|GH200| TensorRT| Grace CPU||51970|50070|
 ## See also
 * [[Facebook]] 
