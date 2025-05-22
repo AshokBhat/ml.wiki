@@ -13,5 +13,13 @@
 | **Hardware Utilization**| Less demanding on memory bandwidth         | Requires higher memory bandwidth |
 
 
+
+
+## MLPerf numbers (DLRMv2 99.99)
+| Hardware | CPU | Cores | Offline(samples/s)|Server (samples/s)|
+|-|-|-|-|-|
+|1 Node, 2 socket, Granite Rapids|Xeon 6787P|86 |12397|11788|
+|1 Node, 2 socket, Granite Rapids|Xeon 6980P|128 |18686|18117|
+
 ## See also
 * [[Facebook]] 
