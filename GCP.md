@@ -6,7 +6,13 @@
 * https://cloud.google.com/products/ai
 
 ## Instances
-
+| VM Series | GPUs Attached                                           |
+|-----------|---------------------------------------------------------------|
+| A4        | NVIDIA B200                                                   |
+| A3        | NVIDIA H100 , NVIDIA H200 |
+| A2        | NVIDIA A100 |
+| G2        | NVIDIA L4                                                     |
+| N1        | NVIDIA T4, NVIDIA V100, NVIDIA P100, NVIDIA P4                |
 
 ## Financials
 | Year | Revenue        | Change  |
