@@ -2,3 +2,4 @@ Open issues
 * [RFC Enabling Arm Neoverse CI Runners](https://github.com/vllm-project/vllm/issues/17720)
 * [Request for Arm Hub docker image](https://github.com/vllm-project/vllm/issues/14656)
 * [Arm documentation improvement request](https://github.com/vllm-project/vllm/issues/19603)
+* https://github.com/vllm-project/vllm/issues/23508
