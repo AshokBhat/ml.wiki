@@ -5,5 +5,4 @@
 * Allowed it to learn the statistical relationships between images and text.
 
 ## See also
-* [[DALL-E]] | [[CM3Leon]] | [[MidJourney]]
-* [[Stable Diffusion]]
+
