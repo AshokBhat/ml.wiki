@@ -38,7 +38,7 @@
 
 ## ML Software
 * Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]] | [[JAX]]
-* [[Inference engine]]s: [[ArmNN]] | [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]
+* [[Inference engine]]s: [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]
 * Libraries: [[cuDNN]] | [[MKL-DNN]] | [[Arm Compute Library]] | [[XNNPACK]] | [[QNNPACK]]
 * [[BLAS]] libraries: [[Eigen]] | [[OpenBLAS]] | [[MKL]] | [[BLIS]] | [[cuBLAS]]
 * Compiler tech: [[MLIR]] | [[TensorFlow XLA | XLA]] | [[TVM]]
