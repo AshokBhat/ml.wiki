@@ -1,8 +1,7 @@
 ## About
 * Generative AI program 
 * Creates realistic and creative images from text.
-* Trained on a massive dataset of images and text
-* Allowed it to learn the statistical relationships between images and text.
+* Remains fully active and thriving as a leading AI image generation service in 2026.
 
 ## See also
 
