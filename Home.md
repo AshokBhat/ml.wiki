@@ -37,7 +37,7 @@
 * Data sets : [[MNIST]] | [[ImageNet]] | [[COCO]] | [[PASCAL VOC]] | [[CIFAR]]
 
 ## ML Software
-* Frameworks: [[TensorFlow]] | [[PyTorch]] | [[MXNET]] | [[Keras]] | [[ONNX]] | [[JAX]]
+* Frameworks: [[TensorFlow]] | [[PyTorch]] | [[vLLM]] | [[SGLang]] | [[ONNX]] | [[JAX]]
 * [[Inference engine]]s: [[OpenVINO]] | [[TensorRT]] | [[TensorFlow Lite]] | [[Core ML]]
 * Libraries: [[cuDNN]] | [[MKL-DNN]] | [[Arm Compute Library]] | [[XNNPACK]] | [[QNNPACK]]
 * [[BLAS]] libraries: [[Eigen]] | [[OpenBLAS]] | [[MKL]] | [[BLIS]] | [[cuBLAS]]
