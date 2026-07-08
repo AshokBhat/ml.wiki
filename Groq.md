@@ -1,16 +1,10 @@
 ## About
-* ML Accelerator company started in 2016
-* Started by ex-Googler Jonathan Ross who designed [[Tensor Processing Unit | TPU]]s
-* Raised $360 million so far, with $300 million raised in 2021.
+- **AI accelerator company founded in 2016**
+- **Founded by Jonathan Ross**, former Google engineer and lead architect of Google's TPU.
+- **Develops the Language Processing Unit (LPU)** for low-latency AI inference.
+- **Raised over $1.7B** in funding, including **$300M in 2021** and **$640M in 2024**.
+- **Signed a non-exclusive AI inference technology licensing agreement with NVIDIA in 2025**, while continuing to operate independently.
 
-## Product  
-![](https://www.linleygroup.com/mpr/h/2020/12245/Y1_Groq_T1.png)
-
-## Tensor Streaming Processor (TSP) Architecture
-![](https://www.linleygroup.com/mpr/h/2020/12245/Y1_Groq_F1.png)
-
-## Adoption
-* Argonne National Lab (https://venturebeat.com/2021/11/17/groq-accelerates-covid-drug-discovery-at-argonne-national-laboratory/)
 ## See Also  
-* [[Groq]] | [[Graphcore]] | [[SambaNova]] | [[Cerebras]] | [[Habana labs]]
+* [[Groq]] | [[Cerebras]] | [[Habana labs]]
 * [[NVIDIA]] | [[AMD]]
