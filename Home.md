@@ -54,5 +54,5 @@
 ## Companies
 * [[Google]] | [[Meta]] | [[Microsoft]] | [[Amazon]]
 * [[Arm]] | [[AMD]] | [[Intel]] | [[Nvidia]] 
-* [[Habana Labs]] | [[Groq]] | [[Graphcore]] | [[Sambanova]] | [[Cerebras]] | [[Qualcomm]]
+
 
