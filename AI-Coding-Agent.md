@@ -8,4 +8,4 @@
 
 ## See also
 - [[AI Agent]] | [[LLM]]
-- [[SWE-bench]]
+- [[SWEbench]]
