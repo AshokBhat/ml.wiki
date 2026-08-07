@@ -1,16 +1,18 @@
 ## About
-* LLMs by [[Anthropic]]
-* First model - Mar 23
+- Family of [[LLM]]s developed by [[Anthropic]]
+- First Claude model released in March 2023
+- Designed for reasoning, coding, agents, and general-purpose [[AI]] tasks
+- Powers [[Claude]] and [[Claude Code]]
+- Main model families: **Haiku**, **Sonnet**, and **Opus**
 
-## Claude 3
-* Released in March, 2024.
-* Context window - 200K
-
-Model | Cost (per million input tokens) | Cost (per million output tokens) | Primary Use Cases
--- |-- | -- | --
-Haiku |  $0.25 | $1.25 | Customer interactions, content moderation, cost-saving tasks.
-Sonnet | $3 | $15 | Efficient, high-throughput tasks such as knowledge retrieval, sales automation.
-Opus |  $15 | $75 | Complex analysis, longer tasks with multiple steps, higher-order math, and coding tasks.
+## Models
+- **Haiku** — fast and cost-efficient
+- **Sonnet** — balanced performance and cost
+- **Opus** — highest capability for complex tasks
+- **Claude Sonnet 5** — released June 2026
+- **Claude Opus 4.8** — released May 2026
 
 ## See also
-* [[GPT-4]]
+- [[Anthropic]] | [[Claude Code]]
+- [[GPT]] | [[Gemini]]
+- [[LLM]] | [[AI]]
