@@ -1,6 +1,6 @@
 ## About
 
-- British [[artificial intelligence]] researcher and entrepreneur
+- British AI researcher and entrepreneur
 - Co-founder and CEO of [[Google DeepMind]]
 - Co-founded [[DeepMind]] in 2010, acquired by [[Google]] in 2014
 - Known for work on [[AlphaGo]], [[AlphaFold]], and [[Gemini]]
@@ -11,4 +11,3 @@
 
 - [[Google DeepMind]] | [[DeepMind]]
 - [[AlphaGo]] | [[AlphaFold]] | [[Gemini]]
-- [[Artificial Intelligence]]
