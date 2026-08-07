@@ -1,5 +1,5 @@
 ## About
-- [[Artificial intelligence]] research company owned by [[Google]]
+- [[AI]] research company owned by [[Google]]
 - Formed in 2023 by combining [[DeepMind]] and Google Brain
 - Led by [[Demis Hassabis]]
 - Develops [[Gemini]], Google's family of multimodal AI models
