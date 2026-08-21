@@ -1,9 +1,6 @@
 ## About 
 * A [[convolutional neural network|CNN]]
 
-### Network
-![AlexNet CNN layers](http://jeremyjordan.me/content/images/2018/04/AlexNet-CNN-architecture-layers.png)
-
 ### Significance
 * Winner - 2012 [[ILSVRC]] [[classification]] 
 * First [[CNN]] to use [[GPU]]s for [[training]]. 
