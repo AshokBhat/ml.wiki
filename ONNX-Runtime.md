@@ -1,7 +1,7 @@
 ### About
 * Runtime that support inference and training with [[ONNX]] format
 * Github project
-* Backend - [[cuDNN]], [[ACL]], [[ArmNN]], [[OpenVINO]], [[TensorRT]],...
+* Backend - [[cuDNN]], [[OpenVINO]], [[TensorRT]],...
 
 ### Developers
 * [[Microsoft]] is primary developer
