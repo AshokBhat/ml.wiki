@@ -6,7 +6,6 @@
 ### Usage
 * [[ONNX Runtime]] backend (aka Execution Provider)
 * [[oneDNN]] backend
-* [[ArmNN]] backend
 * [[TVM]] 
 
 ## Contents
