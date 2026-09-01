@@ -15,6 +15,7 @@
 ## AGENTS.md
 * A simple, open format for guiding coding agents. 
 * Member of the [[Agentic AI Foundation|AAIF]].
+* https://github.com/agentsmd
 
 ## See also
 - [[LLM]] | [[MCP]] | [[AI Coding Agent]]
