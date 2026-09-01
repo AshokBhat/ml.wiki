@@ -12,6 +12,10 @@
 - Different skills can have their own `SKILL.md` files, such as skills for creating PDFs, spreadsheets, presentations, or documents
 - The file is generally used as instructions for the agent rather than being part of the final artifact produced for the user
 
+## AGENTS.md
+* A simple, open format for guiding coding agents. 
+* Member of the [[Agentic AI Foundation|AAIF]].
+
 ## See also
 - [[LLM]] | [[MCP]] | [[AI Coding Agent]]
 
