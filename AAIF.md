@@ -1,6 +1,4 @@
 ## Agentic AI Foundation
-## About
-
 * Focused on open standards and infrastructure for [[Agentic AI]]
 * Linux Foundation project
 * Launched in 2025 with support from organizations including [[Anthropic]], [[OpenAI]], and [[Block]]
