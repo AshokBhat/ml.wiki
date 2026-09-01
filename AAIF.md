@@ -10,5 +10,4 @@
 
 ## See also
 * [[Agentic AI]] | [[AI Agent]]
-* [[Linux Foundation]]
 * [[MCP]] | [[AGENTS.md]]
