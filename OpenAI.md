@@ -8,7 +8,7 @@
 | 2 | GPT-5.6 Sol | $4.00 | $0.40 | $20.00 | Complex professional work |
 | 3 | GPT-5.6 Terra | $2.00 | $0.20 | $12.00 | Strong cost/performance balance |
 | 4 | GPT-5.6 Luna | $0.20 | $0.02 | $1.20 | Fast, inexpensive, high-volume workloads |
-| 5 | GPT-5.6 Cyber | $12.50 | $1.25 | $75.00 | Authorized cybersecurity research |
+
 
 ## Programming language
 * [[Triton]]
