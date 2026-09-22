@@ -3,7 +3,7 @@
 * Formerly [[Facebook]]
 
 ## Key ML software
-* [[PyTorch]] | [[LLaMA]] | [[CM3Leon]]
+* [[PyTorch]] | [[LLaMA]] | [[Muse]]
 
 ### Accelerators
 * MTIA v1: Meta’s first-generation AI inference accelerator
