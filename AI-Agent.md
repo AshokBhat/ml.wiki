@@ -7,6 +7,7 @@
 ## SKILL.md
 - Tells AI agents how to perform a specific task.
 - Lists the tools, steps, and checks for consistent results.
+- Details in https://agentskills.io/specification
 
 ## AGENTS.md
 * A simple, open format for guiding coding agents. 
