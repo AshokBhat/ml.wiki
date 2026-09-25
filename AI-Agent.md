@@ -7,6 +7,7 @@
 ## SKILL.md
 - Tells AI agents how to perform a specific task.
 - Lists the tools, steps, and checks for consistent results.
+- Introduced by [[Anthropic]] in 2025
 - Details in https://agentskills.io/specification
 
 ## AGENTS.md
